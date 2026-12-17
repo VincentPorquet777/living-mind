@@ -1,0 +1,3 @@
+19:49:14 GPU NVIDIA GeForce RTX 3080, free VRAM 9.5 of 10.7 GB; mode pilot
+19:49:38   sleep zarn  seed 999: resolved at 60 steps (best wake 1.00, train 1.00, surprise loss 6.73, 17.8 s)
+19:50:56   sleep dovo  seed 999: set_aside at 320 steps (best wake 0.00, train 1.00, surprise loss 4.61, 74.8 s)

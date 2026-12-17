@@ -1,0 +1,4 @@
+19:47:50 GPU NVIDIA GeForce RTX 3080, free VRAM 9.5 of 10.7 GB; mode pilot
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  17%|#7        | 54/311 [00:00<00:00, 480.52it/s]Loading weights:  33%|###3      | 103/311 [00:00<00:00, 446.41it/s]Loading weights:  48%|####7     | 148/311 [00:00<00:00, 404.64it/s]Loading weights:  61%|######    | 189/311 [00:00<00:00, 398.44it/s]Loading weights:  74%|#######3  | 230/311 [00:00<00:00, 384.80it/s]Loading weights:  88%|########8 | 275/311 [00:00<00:00, 400.46it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 415.38it/s]
+19:48:09   sleep zarn  seed 999: resolved at 40 steps (best wake 1.00, train 0.94, surprise loss 6.86, 13.2 s)
+exit 0

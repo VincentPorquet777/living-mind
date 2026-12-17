@@ -1,0 +1,9 @@
+# install torch first: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+accelerate==1.16.0
+huggingface-hub==2.8.0
+matplotlib==3.11.2
+numpy==2.5.5
+peft==0.22.0
+safetensors==0.8.0
+tokenizers==0.23.3
+transformers==5.27.1
