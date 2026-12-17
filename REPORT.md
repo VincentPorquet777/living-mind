@@ -1,4 +1,4 @@
-# Sleep-time experiment: first reading (5 seeds, 17 Dec 2026)
+# Living Mind sleep-time experiment: first reading (5 seeds, 17 Dec 2026)
 
 **Question.** Does learning the two prerequisites first (`zarn`, then `mip`) make the third layer, `dovo`, cheaper to learn than learning it cold?
 

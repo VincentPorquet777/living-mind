@@ -1,6 +1,6 @@
-# Sleep-time experiment (Baby → Grow → Compress)
+# Living Mind: the sleep-time experiment
 
-A first test of two ideas from **Baby → Grow → Compress (BGC)**, a design for an AI that learns the way a mind does. It takes in a small amount of new material (a "drip"), then "sleeps" on it, training until it can work out fresh examples by itself, and only then wakes for the next drip.
+A first test of two ideas from **Living Mind**, a design for an AI that learns the way a mind does. It takes in a small amount of new material (a "drip"), then "sleeps" on it, training until it can work out fresh examples by itself, and only then wakes for the next drip.
 
 1. **Sleep time measures understanding.** If sleep ends only when the model can derive new examples, its length shows how new the drip was.
 2. **Bricks compound.** A skill should be cheaper to learn once the skills it is built from are already learned.
