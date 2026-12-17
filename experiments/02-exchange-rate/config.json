@@ -1,0 +1,69 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "vocab_size": 12,
+ "train_lens": [
+  4,
+  5
+ ],
+ "long_lens": [
+  6,
+  7
+ ],
+ "n_drip": 64,
+ "n_wake": 32,
+ "n_test": 128,
+ "n_long": 64,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "lora_dropout": 0.0,
+ "target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "lr": 0.0002,
+ "batch": 8,
+ "replay_frac": 0.25,
+ "check_every": 20,
+ "wake_acc": 0.9,
+ "patience_checks": 15,
+ "max_steps": 4000,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "pilot_seed": 999,
+ "vocab_words": [
+  "red",
+  "blue",
+  "green",
+  "gold",
+  "pink",
+  "grey",
+  "black",
+  "white",
+  "purple",
+  "orange",
+  "brown",
+  "silver"
+ ],
+ "arm": "B (cold dovo only)",
+ "drip_sizes": [
+  128,
+  256,
+  512,
+  1024,
+  2048
+ ],
+ "drip_sizes_if_needed": [
+  4096,
+  8192
+ ],
+ "target_acc": 0.81,
+ "deviation_from_01": "max_steps 1500 -> 4000 (brief); dovo drip size varies; first 64 drip examples identical to 01, extra ones drawn disjoint from every 01 set"
+}

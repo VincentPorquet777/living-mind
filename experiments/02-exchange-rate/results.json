@@ -1,0 +1,3109 @@
+{
+ "runs": {
+  "B-128-0": {
+   "arm": "B",
+   "drip": 128,
+   "seed": 0,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.646438880160286,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "set_aside",
+    "sleep_steps": 560,
+    "new_examples_seen": 4480,
+    "steps_run": 560,
+    "best_wake_acc": 0.8125,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6861
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6184
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5317
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4175
+     },
+     {
+      "step": 100,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.1912
+     },
+     {
+      "step": 120,
+      "acc": 0.125,
+      "work_acc": 0.125,
+      "loss": 0.085
+     },
+     {
+      "step": 140,
+      "acc": 0.1875,
+      "work_acc": 0.1875,
+      "loss": 0.0799
+     },
+     {
+      "step": 160,
+      "acc": 0.40625,
+      "work_acc": 0.40625,
+      "loss": 0.0108
+     },
+     {
+      "step": 180,
+      "acc": 0.34375,
+      "work_acc": 0.34375,
+      "loss": 0.006
+     },
+     {
+      "step": 200,
+      "acc": 0.40625,
+      "work_acc": 0.40625,
+      "loss": 0.0013
+     },
+     {
+      "step": 220,
+      "acc": 0.59375,
+      "work_acc": 0.59375,
+      "loss": 0.002
+     },
+     {
+      "step": 240,
+      "acc": 0.75,
+      "work_acc": 0.75,
+      "loss": 0.0003
+     },
+     {
+      "step": 260,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0003
+     },
+     {
+      "step": 280,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0002
+     },
+     {
+      "step": 300,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 320,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0001
+     },
+     {
+      "step": 340,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 360,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 380,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 400,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 420,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 440,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 460,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 480,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0001
+     },
+     {
+      "step": 500,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 520,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0001
+     },
+     {
+      "step": 540,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0001
+     },
+     {
+      "step": 560,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0001
+     }
+    ],
+    "seconds": 124.7,
+    "train_acc_at_wake": 1.0
+   },
+   "final": {
+    "test": {
+     "acc": 0.7421875,
+     "n": 128,
+     "work_acc": 0.7421875,
+     "examples": [
+      {
+       "prompt": "dovo: orange orange orange silver",
+       "want": "mip: grey blue blue blue\nanswer: blue blue blue grey",
+       "got": "mip: grey blue blue blue\nanswer: blue blue blue grey"
+      },
+      {
+       "prompt": "dovo: black gold pink orange",
+       "want": "mip: blue orange brown red\nanswer: orange brown red blue",
+       "got": "mip: blue orange brown red\nanswer: orange brown red blue"
+      },
+      {
+       "prompt": "dovo: orange pink black orange",
+       "want": "mip: blue red orange blue\nanswer: red orange blue blue",
+       "got": "mip: blue red orange blue\nanswer: red orange blue blue"
+      },
+      {
+       "prompt": "dovo: grey pink gold red white",
+       "want": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink",
+       "got": "mip: pink brown orange silver silver\nanswer: brown orange silver silver pink"
+      },
+      {
+       "prompt": "dovo: purple grey orange gold red",
+       "want": "mip: gold brown blue silver green\nanswer: brown blue silver green gold",
+       "got": "mip: gold brown blue silver green\nanswer: brown blue silver green gold"
+      },
+      {
+       "prompt": "dovo: white silver blue red red",
+       "want": "mip: gold gold black grey pink\nanswer: gold black grey pink gold",
+       "got": "mip: gold gold black grey pink\nanswer: gold black grey pink gold"
+      },
+      {
+       "prompt": "dovo: red black brown red brown",
+       "want": "mip: white gold white red gold\nanswer: gold white red gold white",
+       "got": "mip: white gold red white gold\nanswer: gold red white gold white"
+      },
+      {
+       "prompt": "dovo: grey orange green pink gold",
+       "want": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown",
+       "got": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver orange brown black purple gold",
+       "want": "mip: brown green red white blue grey\nanswer: green red white blue grey brown",
+       "got": "mip: green brown white blue grey brown\nanswer: brown white blue grey brown green"
+      },
+      {
+       "prompt": "dovo: blue green red orange blue pink pink",
+       "want": "mip: orange orange black blue gold purple black\nanswer: orange black blue gold purple black orange",
+       "got": "mip: black orange blue purple black purple\nanswer: orange blue purple black purple black"
+      },
+      {
+       "prompt": "dovo: grey orange grey grey gold red",
+       "want": "mip: gold brown silver silver blue silver\nanswer: brown silver silver blue silver gold",
+       "got": "mip: brown silver silver blue silver blue\nanswer: silver silver blue silver blue brown"
+      },
+      {
+       "prompt": "dovo: brown orange grey white grey brown",
+       "want": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white",
+       "got": "mip: silver pink blue silver white\nanswer: pink blue silver white silver"
+      },
+      {
+       "prompt": "dovo: black red blue red silver blue red",
+       "want": "mip: gold black grey gold black gold red\nanswer: black grey gold black gold red gold",
+       "got": "mip: black gold black gold grey gold\nanswer: gold black gold black grey gold"
+      },
+      {
+       "prompt": "dovo: silver pink black silver orange orange",
+       "want": "mip: blue blue grey red orange grey\nanswer: blue grey red orange grey blue",
+       "got": "mip: blue red red grey grey\nanswer: red red grey grey blue"
+      },
+      {
+       "prompt": "dovo: brown silver green pink red green",
+       "want": "mip: purple gold orange purple grey white\nanswer: gold orange purple grey white purple",
+       "got": "mip: purple gold purple grey white\nanswer: gold purple grey white purple"
+      },
+      {
+       "prompt": "dovo: white white grey brown orange orange",
+       "want": "mip: blue blue white silver pink pink\nanswer: blue white silver pink pink blue",
+       "got": "mip: blue gold silver silver pink\nanswer: gold silver silver pink blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-128-1": {
+   "arm": "B",
+   "drip": 128,
+   "seed": 1,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.627562149711277,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "set_aside",
+    "sleep_steps": 520,
+    "new_examples_seen": 4160,
+    "steps_run": 520,
+    "best_wake_acc": 0.875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6815
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6395
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.548
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4953
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.2093
+     },
+     {
+      "step": 120,
+      "acc": 0.1875,
+      "work_acc": 0.1875,
+      "loss": 0.1058
+     },
+     {
+      "step": 140,
+      "acc": 0.3125,
+      "work_acc": 0.3125,
+      "loss": 0.0293
+     },
+     {
+      "step": 160,
+      "acc": 0.3125,
+      "work_acc": 0.3125,
+      "loss": 0.0122
+     },
+     {
+      "step": 180,
+      "acc": 0.5625,
+      "work_acc": 0.5625,
+      "loss": 0.0025
+     },
+     {
+      "step": 200,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0008
+     },
+     {
+      "step": 220,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0006
+     },
+     {
+      "step": 240,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0002
+     },
+     {
+      "step": 260,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0002
+     },
+     {
+      "step": 280,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0002
+     },
+     {
+      "step": 300,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 320,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 340,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 360,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 380,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 400,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 420,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 440,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 460,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 480,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 500,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 520,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     }
+    ],
+    "seconds": 117.8,
+    "train_acc_at_wake": 1.0
+   },
+   "final": {
+    "test": {
+     "acc": 0.875,
+     "n": 128,
+     "work_acc": 0.875,
+     "examples": [
+      {
+       "prompt": "dovo: red pink black red black",
+       "want": "mip: green purple green black purple\nanswer: purple green black purple green",
+       "got": "mip: green purple green black purple\nanswer: purple green black purple green"
+      },
+      {
+       "prompt": "dovo: orange pink white orange white",
+       "want": "mip: gold silver gold black silver\nanswer: silver gold black silver gold",
+       "got": "mip: gold silver gold black silver\nanswer: silver gold black silver gold"
+      },
+      {
+       "prompt": "dovo: purple white pink black gold",
+       "want": "mip: white green black gold brown\nanswer: green black gold brown white",
+       "got": "mip: white green black gold brown\nanswer: green black gold brown white"
+      },
+      {
+       "prompt": "dovo: brown purple purple silver",
+       "want": "mip: red brown brown pink\nanswer: brown brown pink red",
+       "got": "mip: red brown brown pink\nanswer: brown brown pink red"
+      },
+      {
+       "prompt": "dovo: orange gold grey gold",
+       "want": "mip: white orange white silver\nanswer: orange white silver white",
+       "got": "mip: white orange white silver\nanswer: orange white silver white"
+      },
+      {
+       "prompt": "dovo: green grey green purple",
+       "want": "mip: brown blue orange blue\nanswer: blue orange blue brown",
+       "got": "mip: brown blue orange blue\nanswer: blue orange blue brown"
+      },
+      {
+       "prompt": "dovo: blue white gold pink",
+       "want": "mip: black white gold grey\nanswer: white gold grey black",
+       "got": "mip: black gold white grey\nanswer: gold white grey black"
+      },
+      {
+       "prompt": "dovo: grey brown purple silver",
+       "want": "mip: red brown pink orange\nanswer: brown pink orange red",
+       "got": "mip: red brown pink orange\nanswer: brown pink orange red"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: green gold grey orange green black silver",
+       "want": "mip: red green blue silver orange white blue\nanswer: green blue silver orange white blue red",
+       "got": "mip: blue silver orange white blue red\nanswer: silver orange white blue red blue"
+      },
+      {
+       "prompt": "dovo: green grey grey green silver green",
+       "want": "mip: blue red blue orange orange blue\nanswer: red blue orange orange blue blue",
+       "got": "mip: red blue orange orange blue red\nanswer: blue orange orange blue red red"
+      },
+      {
+       "prompt": "dovo: orange purple pink grey black orange brown",
+       "want": "mip: pink silver green orange black brown silver\nanswer: silver green orange black brown silver pink",
+       "got": "mip: green orange black brown silver\nanswer: orange black brown silver green"
+      },
+      {
+       "prompt": "dovo: green grey brown brown silver white brown",
+       "want": "mip: pink gold red pink pink orange blue\nanswer: gold red pink pink orange blue pink",
+       "got": "mip: gold pink pink orange blue red\nanswer: pink pink orange blue red gold"
+      },
+      {
+       "prompt": "dovo: brown white silver orange purple orange",
+       "want": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink silver",
+       "got": "mip: brown silver red gold pink\nanswer: silver red gold pink brown"
+      },
+      {
+       "prompt": "dovo: green gold pink black silver orange silver",
+       "want": "mip: red silver red green black white blue\nanswer: silver red green black white blue red",
+       "got": "mip: red green black white blue\nanswer: green black white blue red"
+      },
+      {
+       "prompt": "dovo: pink red green silver green white",
+       "want": "mip: gold blue red blue purple black\nanswer: blue red blue purple black gold",
+       "got": "mip: blue red purple blue black\nanswer: red purple blue black blue"
+      },
+      {
+       "prompt": "dovo: grey silver black orange orange purple orange",
+       "want": "mip: silver brown silver silver green red orange\nanswer: brown silver silver green red orange silver",
+       "got": "mip: silver silver green red orange\nanswer: silver green red orange silver"
+      }
+     ]
+    }
+   }
+  },
+  "B-128-2": {
+   "arm": "B",
+   "drip": 128,
+   "seed": 2,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.609765181107955,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 640,
+    "new_examples_seen": 5120,
+    "steps_run": 660,
+    "best_wake_acc": 0.90625,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6878
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5992
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4018
+     },
+     {
+      "step": 80,
+      "acc": 0.125,
+      "work_acc": 0.125,
+      "loss": 0.2388
+     },
+     {
+      "step": 100,
+      "acc": 0.3125,
+      "work_acc": 0.3125,
+      "loss": 0.0759
+     },
+     {
+      "step": 120,
+      "acc": 0.625,
+      "work_acc": 0.625,
+      "loss": 0.0143
+     },
+     {
+      "step": 140,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0014
+     },
+     {
+      "step": 160,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.001
+     },
+     {
+      "step": 180,
+      "acc": 0.71875,
+      "work_acc": 0.71875,
+      "loss": 0.0013
+     },
+     {
+      "step": 200,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0007
+     },
+     {
+      "step": 220,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 240,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.0001
+     },
+     {
+      "step": 260,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0001
+     },
+     {
+      "step": 280,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 300,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 320,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 340,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 360,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 380,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 400,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 420,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 440,
+      "acc": 0.90625,
+      "work_acc": 0.90625,
+      "loss": 0.0001
+     },
+     {
+      "step": 460,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 480,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 500,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0001
+     },
+     {
+      "step": 520,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 540,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 560,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 580,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0
+     },
+     {
+      "step": 600,
+      "acc": 0.90625,
+      "work_acc": 0.90625,
+      "loss": 0.0
+     },
+     {
+      "step": 620,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0
+     },
+     {
+      "step": 640,
+      "acc": 0.90625,
+      "work_acc": 0.90625,
+      "loss": 0.0
+     },
+     {
+      "step": 660,
+      "acc": 0.90625,
+      "work_acc": 0.90625,
+      "loss": 0.0
+     }
+    ],
+    "seconds": 150.4,
+    "train_acc_at_wake": 1.0
+   },
+   "final": {
+    "test": {
+     "acc": 0.9375,
+     "n": 128,
+     "work_acc": 0.9375,
+     "examples": [
+      {
+       "prompt": "dovo: red brown silver green",
+       "want": "mip: purple black grey blue\nanswer: black grey blue purple",
+       "got": "mip: purple black grey blue\nanswer: black grey blue purple"
+      },
+      {
+       "prompt": "dovo: green brown white orange blue",
+       "want": "mip: gold green red grey purple\nanswer: green red grey purple gold",
+       "got": "mip: gold green red grey purple\nanswer: green red grey purple gold"
+      },
+      {
+       "prompt": "dovo: gold gold brown white red",
+       "want": "mip: blue red grey pink pink\nanswer: red grey pink pink blue",
+       "got": "mip: blue red grey pink pink\nanswer: red grey pink pink blue"
+      },
+      {
+       "prompt": "dovo: green brown purple pink silver",
+       "want": "mip: black white brown grey purple\nanswer: white brown grey purple black",
+       "got": "mip: black white brown grey purple\nanswer: white brown grey purple black"
+      },
+      {
+       "prompt": "dovo: pink orange brown red brown",
+       "want": "mip: grey blue grey green white\nanswer: blue grey green white grey",
+       "got": "mip: grey blue grey green white\nanswer: blue grey green white grey"
+      },
+      {
+       "prompt": "dovo: blue pink green blue black",
+       "want": "mip: orange gold purple white gold\nanswer: gold purple white gold orange",
+       "got": "mip: orange gold purple white gold\nanswer: gold purple white gold orange"
+      },
+      {
+       "prompt": "dovo: red brown pink black",
+       "want": "mip: orange white grey blue\nanswer: white grey blue orange",
+       "got": "mip: orange white grey blue\nanswer: white grey blue orange"
+      },
+      {
+       "prompt": "dovo: pink brown blue purple",
+       "want": "mip: brown gold grey white\nanswer: gold grey white brown",
+       "got": "mip: brown gold grey white\nanswer: gold grey white brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver white green white black brown",
+       "want": "mip: grey orange red purple red black\nanswer: orange red purple red black grey",
+       "got": "mip: grey red purple red black black\nanswer: red purple red black black grey"
+      },
+      {
+       "prompt": "dovo: grey orange grey blue pink brown",
+       "want": "mip: grey white gold silver green silver\nanswer: white gold silver green silver grey",
+       "got": "mip: grey white silver green silver silver\nanswer: white silver green silver silver"
+      },
+      {
+       "prompt": "dovo: black grey red gold orange black",
+       "want": "mip: orange green pink blue silver orange\nanswer: green pink blue silver orange orange",
+       "got": "mip: orange pink blue silver orange\nanswer: pink blue silver orange orange"
+      },
+      {
+       "prompt": "dovo: orange blue orange orange purple silver gold",
+       "want": "mip: pink black brown green green gold green\nanswer: black brown green green gold green pink",
+       "got": "mip: brown green green gold green pink\nanswer: green green gold green pink brown"
+      },
+      {
+       "prompt": "dovo: silver white orange black blue white purple",
+       "want": "mip: brown red gold orange green red black\nanswer: red gold orange green red black brown",
+       "got": "mip: red orange green red black black\nanswer: orange green red black black red"
+      },
+      {
+       "prompt": "dovo: pink blue pink pink brown silver white",
+       "want": "mip: red black grey white white gold white\nanswer: black grey white white gold white red",
+       "got": "mip: black white gold white white brown\nanswer: white gold white brown brown black"
+      },
+      {
+       "prompt": "dovo: brown pink brown blue grey silver orange",
+       "want": "mip: green black silver gold grey white grey\nanswer: black silver gold grey white grey green",
+       "got": "mip: black gold grey white grey grey\nanswer: gold grey white grey black"
+      },
+      {
+       "prompt": "dovo: blue black red blue purple red",
+       "want": "mip: blue brown gold blue orange gold\nanswer: brown gold blue orange gold blue",
+       "got": "mip: blue blue gold orange gold gold\nanswer: blue gold orange gold blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-256-0": {
+   "arm": "B",
+   "drip": 256,
+   "seed": 0,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.646438880160286,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 240,
+    "new_examples_seen": 1920,
+    "steps_run": 260,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7069
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.563
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6223
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5628
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4113
+     },
+     {
+      "step": 120,
+      "acc": 0.21875,
+      "work_acc": 0.21875,
+      "loss": 0.1801
+     },
+     {
+      "step": 140,
+      "acc": 0.5625,
+      "work_acc": 0.5625,
+      "loss": 0.0695
+     },
+     {
+      "step": 160,
+      "acc": 0.75,
+      "work_acc": 0.75,
+      "loss": 0.1122
+     },
+     {
+      "step": 180,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0083
+     },
+     {
+      "step": 200,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0021
+     },
+     {
+      "step": 220,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0214
+     },
+     {
+      "step": 240,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0033
+     },
+     {
+      "step": 260,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0013
+     }
+    ],
+    "seconds": 60.7,
+    "train_acc_at_wake": 1.0
+   },
+   "final": {
+    "test": {
+     "acc": 1.0,
+     "n": 128,
+     "work_acc": 1.0,
+     "examples": [
+      {
+       "prompt": "dovo: orange orange orange silver",
+       "want": "mip: grey blue blue blue\nanswer: blue blue blue grey",
+       "got": "mip: grey blue blue blue\nanswer: blue blue blue grey"
+      },
+      {
+       "prompt": "dovo: black gold pink orange",
+       "want": "mip: blue orange brown red\nanswer: orange brown red blue",
+       "got": "mip: blue orange brown red\nanswer: orange brown red blue"
+      },
+      {
+       "prompt": "dovo: orange pink black orange",
+       "want": "mip: blue red orange blue\nanswer: red orange blue blue",
+       "got": "mip: blue red orange blue\nanswer: red orange blue blue"
+      },
+      {
+       "prompt": "dovo: grey pink gold red white",
+       "want": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink",
+       "got": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink"
+      },
+      {
+       "prompt": "dovo: purple grey orange gold red",
+       "want": "mip: gold brown blue silver green\nanswer: brown blue silver green gold",
+       "got": "mip: gold brown blue silver green\nanswer: brown blue silver green gold"
+      },
+      {
+       "prompt": "dovo: white silver blue red red",
+       "want": "mip: gold gold black grey pink\nanswer: gold black grey pink gold",
+       "got": "mip: gold gold black grey pink\nanswer: gold black grey pink gold"
+      },
+      {
+       "prompt": "dovo: red black brown red brown",
+       "want": "mip: white gold white red gold\nanswer: gold white red gold white",
+       "got": "mip: white gold white red gold\nanswer: gold white red gold white"
+      },
+      {
+       "prompt": "dovo: grey orange green pink gold",
+       "want": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown",
+       "got": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.015625,
+     "examples": [
+      {
+       "prompt": "dovo: silver orange brown black purple gold",
+       "want": "mip: brown green red white blue grey\nanswer: green red white blue grey brown",
+       "got": "mip: green red white blue grey gold\nanswer: red white blue grey gold green"
+      },
+      {
+       "prompt": "dovo: blue green red orange blue pink pink",
+       "want": "mip: orange orange black blue gold purple black\nanswer: orange black blue gold purple black orange",
+       "got": "mip: black orange blue gold black black\nanswer: orange blue gold black black black"
+      },
+      {
+       "prompt": "dovo: grey orange grey grey gold red",
+       "want": "mip: gold brown silver silver blue silver\nanswer: brown silver silver blue silver gold",
+       "got": "mip: gold silver silver blue silver red\nanswer: silver silver blue silver red gold"
+      },
+      {
+       "prompt": "dovo: brown orange grey white grey brown",
+       "want": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white",
+       "got": "mip: white pink silver blue white white\nanswer: pink silver blue white white"
+      },
+      {
+       "prompt": "dovo: black red blue red silver blue red",
+       "want": "mip: gold black grey gold black gold red\nanswer: black grey gold black gold red gold",
+       "got": "mip: gold gold black gold red red\nanswer: gold black gold red red gold"
+      },
+      {
+       "prompt": "dovo: silver pink black silver orange orange",
+       "want": "mip: blue blue grey red orange grey\nanswer: blue grey red orange grey blue",
+       "got": "mip: blue grey red orange grey grey\nanswer: grey red orange grey grey blue"
+      },
+      {
+       "prompt": "dovo: brown silver green pink red green",
+       "want": "mip: purple gold orange purple grey white\nanswer: gold orange purple grey white purple",
+       "got": "mip: gold orange purple grey white white\nanswer: orange purple grey white white gold"
+      },
+      {
+       "prompt": "dovo: white white grey brown orange orange",
+       "want": "mip: blue blue white silver pink pink\nanswer: blue white silver pink pink blue",
+       "got": "mip: blue white silver pink pink pink\nanswer: white silver pink pink blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-256-1": {
+   "arm": "B",
+   "drip": 256,
+   "seed": 1,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.627562149711277,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 240,
+    "new_examples_seen": 1920,
+    "steps_run": 260,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7284
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6994
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6253
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6742
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.414
+     },
+     {
+      "step": 120,
+      "acc": 0.15625,
+      "work_acc": 0.15625,
+      "loss": 0.1796
+     },
+     {
+      "step": 140,
+      "acc": 0.59375,
+      "work_acc": 0.59375,
+      "loss": 0.0398
+     },
+     {
+      "step": 160,
+      "acc": 0.5625,
+      "work_acc": 0.5625,
+      "loss": 0.027
+     },
+     {
+      "step": 180,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.005
+     },
+     {
+      "step": 200,
+      "acc": 0.9375,
+      "work_acc": 0.9375,
+      "loss": 0.0025
+     },
+     {
+      "step": 220,
+      "acc": 0.78125,
+      "work_acc": 0.78125,
+      "loss": 0.0339
+     },
+     {
+      "step": 240,
+      "acc": 0.9375,
+      "work_acc": 0.9375,
+      "loss": 0.0009
+     },
+     {
+      "step": 260,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0002
+     }
+    ],
+    "seconds": 60.8,
+    "train_acc_at_wake": 1.0
+   },
+   "final": {
+    "test": {
+     "acc": 0.984375,
+     "n": 128,
+     "work_acc": 0.984375,
+     "examples": [
+      {
+       "prompt": "dovo: red pink black red black",
+       "want": "mip: green purple green black purple\nanswer: purple green black purple green",
+       "got": "mip: green purple green black purple\nanswer: purple green black purple green"
+      },
+      {
+       "prompt": "dovo: orange pink white orange white",
+       "want": "mip: gold silver gold black silver\nanswer: silver gold black silver gold",
+       "got": "mip: gold gold black black silver\nanswer: gold black black silver gold"
+      },
+      {
+       "prompt": "dovo: purple white pink black gold",
+       "want": "mip: white green black gold brown\nanswer: green black gold brown white",
+       "got": "mip: white green black gold brown\nanswer: green black gold brown white"
+      },
+      {
+       "prompt": "dovo: brown purple purple silver",
+       "want": "mip: red brown brown pink\nanswer: brown brown pink red",
+       "got": "mip: red brown brown pink\nanswer: brown brown pink red"
+      },
+      {
+       "prompt": "dovo: orange gold grey gold",
+       "want": "mip: white orange white silver\nanswer: orange white silver white",
+       "got": "mip: white orange white silver\nanswer: orange white silver white"
+      },
+      {
+       "prompt": "dovo: green grey green purple",
+       "want": "mip: brown blue orange blue\nanswer: blue orange blue brown",
+       "got": "mip: brown brown orange blue\nanswer: brown orange blue brown"
+      },
+      {
+       "prompt": "dovo: blue white gold pink",
+       "want": "mip: black white gold grey\nanswer: white gold grey black",
+       "got": "mip: black white gold grey\nanswer: white gold grey black"
+      },
+      {
+       "prompt": "dovo: grey brown purple silver",
+       "want": "mip: red brown pink orange\nanswer: brown pink orange red",
+       "got": "mip: red brown pink orange\nanswer: brown pink orange red"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: green gold grey orange green black silver",
+       "want": "mip: red green blue silver orange white blue\nanswer: green blue silver orange white blue red",
+       "got": "mip: green silver orange white blue orange blue\nanswer: silver orange white blue orange blue"
+      },
+      {
+       "prompt": "dovo: green grey grey green silver green",
+       "want": "mip: blue red blue orange orange blue\nanswer: red blue orange orange blue blue",
+       "got": "mip: blue red orange orange blue blue\nanswer: red orange orange blue blue blue"
+      },
+      {
+       "prompt": "dovo: orange purple pink grey black orange brown",
+       "want": "mip: pink silver green orange black brown silver\nanswer: silver green orange black brown silver pink",
+       "got": "mip: silver orange black brown silver\nanswer: orange black brown silver silver"
+      },
+      {
+       "prompt": "dovo: green grey brown brown silver white brown",
+       "want": "mip: pink gold red pink pink orange blue\nanswer: gold red pink pink orange blue pink",
+       "got": "mip: gold pink pink orange blue pink\nanswer: pink pink orange blue pink gold"
+      },
+      {
+       "prompt": "dovo: brown white silver orange purple orange",
+       "want": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink silver",
+       "got": "mip: silver red silver gold pink\nanswer: red silver gold pink silver"
+      },
+      {
+       "prompt": "dovo: green gold pink black silver orange silver",
+       "want": "mip: red silver red green black white blue\nanswer: silver red green black white blue red",
+       "got": "mip: red green black white blue\nanswer: green black white blue red"
+      },
+      {
+       "prompt": "dovo: pink red green silver green white",
+       "want": "mip: gold blue red blue purple black\nanswer: blue red blue purple black gold",
+       "got": "mip: gold red blue purple black\nanswer: red blue purple black gold"
+      },
+      {
+       "prompt": "dovo: grey silver black orange orange purple orange",
+       "want": "mip: silver brown silver silver green red orange\nanswer: brown silver silver green red orange silver",
+       "got": "mip: silver silver green red red orange silver\nanswer: silver green red red silver silver"
+      }
+     ]
+    }
+   }
+  },
+  "B-256-2": {
+   "arm": "B",
+   "drip": 256,
+   "seed": 2,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.609765181107955,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 180,
+    "new_examples_seen": 1440,
+    "steps_run": 200,
+    "best_wake_acc": 0.96875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6939
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6499
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5503
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4156
+     },
+     {
+      "step": 100,
+      "acc": 0.40625,
+      "work_acc": 0.40625,
+      "loss": 0.1233
+     },
+     {
+      "step": 120,
+      "acc": 0.65625,
+      "work_acc": 0.65625,
+      "loss": 0.1087
+     },
+     {
+      "step": 140,
+      "acc": 0.5625,
+      "work_acc": 0.5625,
+      "loss": 0.0256
+     },
+     {
+      "step": 160,
+      "acc": 0.875,
+      "work_acc": 0.9375,
+      "loss": 0.009
+     },
+     {
+      "step": 180,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0038
+     },
+     {
+      "step": 200,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0017
+     }
+    ],
+    "seconds": 46.9,
+    "train_acc_at_wake": 0.9921875
+   },
+   "final": {
+    "test": {
+     "acc": 0.9609375,
+     "n": 128,
+     "work_acc": 0.96875,
+     "examples": [
+      {
+       "prompt": "dovo: red brown silver green",
+       "want": "mip: purple black grey blue\nanswer: black grey blue purple",
+       "got": "mip: purple black grey blue\nanswer: black grey blue purple"
+      },
+      {
+       "prompt": "dovo: green brown white orange blue",
+       "want": "mip: gold green red grey purple\nanswer: green red grey purple gold",
+       "got": "mip: gold green red grey purple\nanswer: green red grey purple gold"
+      },
+      {
+       "prompt": "dovo: gold gold brown white red",
+       "want": "mip: blue red grey pink pink\nanswer: red grey pink pink blue",
+       "got": "mip: blue red grey pink pink\nanswer: red grey pink pink blue"
+      },
+      {
+       "prompt": "dovo: green brown purple pink silver",
+       "want": "mip: black white brown grey purple\nanswer: white brown grey purple black",
+       "got": "mip: black white brown grey purple\nanswer: white brown grey purple black"
+      },
+      {
+       "prompt": "dovo: pink orange brown red brown",
+       "want": "mip: grey blue grey green white\nanswer: blue grey green white grey",
+       "got": "mip: grey blue grey white white\nanswer: blue grey white white grey"
+      },
+      {
+       "prompt": "dovo: blue pink green blue black",
+       "want": "mip: orange gold purple white gold\nanswer: gold purple white gold orange",
+       "got": "mip: orange gold purple white gold\nanswer: gold purple white gold orange"
+      },
+      {
+       "prompt": "dovo: red brown pink black",
+       "want": "mip: orange white grey blue\nanswer: white grey blue orange",
+       "got": "mip: orange white grey blue\nanswer: white grey blue orange"
+      },
+      {
+       "prompt": "dovo: pink brown blue purple",
+       "want": "mip: brown gold grey white\nanswer: gold grey white brown",
+       "got": "mip: brown gold grey white\nanswer: gold grey white brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver white green white black brown",
+       "want": "mip: grey orange red purple red black\nanswer: orange red purple red black grey",
+       "got": "mip: orange red purple red black\nanswer: red purple red black orange"
+      },
+      {
+       "prompt": "dovo: grey orange grey blue pink brown",
+       "want": "mip: grey white gold silver green silver\nanswer: white gold silver green silver grey",
+       "got": "mip: grey white silver green silver\nanswer: white silver green silver grey"
+      },
+      {
+       "prompt": "dovo: black grey red gold orange black",
+       "want": "mip: orange green pink blue silver orange\nanswer: green pink blue silver orange orange",
+       "got": "mip: orange pink blue silver orange\nanswer: pink blue silver orange orange"
+      },
+      {
+       "prompt": "dovo: orange blue orange orange purple silver gold",
+       "want": "mip: pink black brown green green gold green\nanswer: black brown green green gold green pink",
+       "got": "mip: black green green gold green\nanswer: green green gold green black"
+      },
+      {
+       "prompt": "dovo: silver white orange black blue white purple",
+       "want": "mip: brown red gold orange green red black\nanswer: red gold orange green red black brown",
+       "got": "mip: gold orange green red black black\nanswer: orange green red black black"
+      },
+      {
+       "prompt": "dovo: pink blue pink pink brown silver white",
+       "want": "mip: red black grey white white gold white\nanswer: black grey white white gold white red",
+       "got": "mip: grey white white gold white white\nanswer: white white gold white white"
+      },
+      {
+       "prompt": "dovo: brown pink brown blue grey silver orange",
+       "want": "mip: green black silver gold grey white grey\nanswer: black silver gold grey white grey green",
+       "got": "mip: silver green grey white grey grey\nanswer: green grey white grey grey"
+      },
+      {
+       "prompt": "dovo: blue black red blue purple red",
+       "want": "mip: blue brown gold blue orange gold\nanswer: brown gold blue orange gold blue",
+       "got": "mip: blue brown blue orange gold\nanswer: brown blue orange gold blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-512-0": {
+   "arm": "B",
+   "drip": 512,
+   "seed": 0,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.646438880160286,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 260,
+    "new_examples_seen": 2080,
+    "steps_run": 280,
+    "best_wake_acc": 0.96875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6932
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7193
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6585
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6704
+     },
+     {
+      "step": 100,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.5133
+     },
+     {
+      "step": 120,
+      "acc": 0.0625,
+      "work_acc": 0.0625,
+      "loss": 0.4403
+     },
+     {
+      "step": 140,
+      "acc": 0.3125,
+      "work_acc": 0.3125,
+      "loss": 0.1625
+     },
+     {
+      "step": 160,
+      "acc": 0.21875,
+      "work_acc": 0.21875,
+      "loss": 0.1899
+     },
+     {
+      "step": 180,
+      "acc": 0.78125,
+      "work_acc": 0.8125,
+      "loss": 0.0096
+     },
+     {
+      "step": 200,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0139
+     },
+     {
+      "step": 220,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0428
+     },
+     {
+      "step": 240,
+      "acc": 0.875,
+      "work_acc": 0.90625,
+      "loss": 0.0046
+     },
+     {
+      "step": 260,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0007
+     },
+     {
+      "step": 280,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0003
+     }
+    ],
+    "seconds": 66.0,
+    "train_acc_at_wake": 0.9921875
+   },
+   "final": {
+    "test": {
+     "acc": 0.9765625,
+     "n": 128,
+     "work_acc": 0.984375,
+     "examples": [
+      {
+       "prompt": "dovo: orange orange orange silver",
+       "want": "mip: grey blue blue blue\nanswer: blue blue blue grey",
+       "got": "mip: grey blue blue blue\nanswer: blue blue black grey"
+      },
+      {
+       "prompt": "dovo: black gold pink orange",
+       "want": "mip: blue orange brown red\nanswer: orange brown red blue",
+       "got": "mip: blue orange brown red\nanswer: orange brown red blue"
+      },
+      {
+       "prompt": "dovo: orange pink black orange",
+       "want": "mip: blue red orange blue\nanswer: red orange blue blue",
+       "got": "mip: blue red orange blue\nanswer: red orange blue blue"
+      },
+      {
+       "prompt": "dovo: grey pink gold red white",
+       "want": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink",
+       "got": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink"
+      },
+      {
+       "prompt": "dovo: purple grey orange gold red",
+       "want": "mip: gold brown blue silver green\nanswer: brown blue silver green gold",
+       "got": "mip: gold brown blue silver green\nanswer: brown blue silver green gold"
+      },
+      {
+       "prompt": "dovo: white silver blue red red",
+       "want": "mip: gold gold black grey pink\nanswer: gold black grey pink gold",
+       "got": "mip: gold gold black grey pink\nanswer: gold black grey pink gold"
+      },
+      {
+       "prompt": "dovo: red black brown red brown",
+       "want": "mip: white gold white red gold\nanswer: gold white red gold white",
+       "got": "mip: white gold white red gold\nanswer: gold white red gold white"
+      },
+      {
+       "prompt": "dovo: grey orange green pink gold",
+       "want": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown",
+       "got": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver orange brown black purple gold",
+       "want": "mip: brown green red white blue grey\nanswer: green red white blue grey brown",
+       "got": "mip: brown red white blue grey\nanswer: red white blue grey brown"
+      },
+      {
+       "prompt": "dovo: blue green red orange blue pink pink",
+       "want": "mip: orange orange black blue gold purple black\nanswer: orange black blue gold purple black orange",
+       "got": "mip: orange blue gold purple black orange\nanswer: blue gold purple black orange"
+      },
+      {
+       "prompt": "dovo: grey orange grey grey gold red",
+       "want": "mip: gold brown silver silver blue silver\nanswer: brown silver silver blue silver gold",
+       "got": "mip: brown silver silver blue silver\nanswer: silver silver blue silver brown"
+      },
+      {
+       "prompt": "dovo: brown orange grey white grey brown",
+       "want": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white",
+       "got": "mip: white pink silver blue white\nanswer: pink silver blue white white"
+      },
+      {
+       "prompt": "dovo: black red blue red silver blue red",
+       "want": "mip: gold black grey gold black gold red\nanswer: black grey gold black gold red gold",
+       "got": "mip: grey gold black gold gold\nanswer: gold black gold gold grey"
+      },
+      {
+       "prompt": "dovo: silver pink black silver orange orange",
+       "want": "mip: blue blue grey red orange grey\nanswer: blue grey red orange grey blue",
+       "got": "mip: blue grey red orange grey\nanswer: grey red orange grey blue"
+      },
+      {
+       "prompt": "dovo: brown silver green pink red green",
+       "want": "mip: purple gold orange purple grey white\nanswer: gold orange purple grey white purple",
+       "got": "mip: purple orange purple grey white\nanswer: orange purple grey white purple"
+      },
+      {
+       "prompt": "dovo: white white grey brown orange orange",
+       "want": "mip: blue blue white silver pink pink\nanswer: blue white silver pink pink blue",
+       "got": "mip: blue white silver pink pink\nanswer: white silver pink pink blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-512-1": {
+   "arm": "B",
+   "drip": 512,
+   "seed": 1,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.627562149711277,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 220,
+    "new_examples_seen": 1760,
+    "steps_run": 240,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7213
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.678
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6594
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5436
+     },
+     {
+      "step": 100,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.5341
+     },
+     {
+      "step": 120,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.3306
+     },
+     {
+      "step": 140,
+      "acc": 0.5625,
+      "work_acc": 0.5625,
+      "loss": 0.0738
+     },
+     {
+      "step": 160,
+      "acc": 0.65625,
+      "work_acc": 0.65625,
+      "loss": 0.0793
+     },
+     {
+      "step": 180,
+      "acc": 0.96875,
+      "work_acc": 1.0,
+      "loss": 0.0018
+     },
+     {
+      "step": 200,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0029
+     },
+     {
+      "step": 220,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0377
+     },
+     {
+      "step": 240,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0006
+     }
+    ],
+    "seconds": 56.9,
+    "train_acc_at_wake": 0.998046875
+   },
+   "final": {
+    "test": {
+     "acc": 0.96875,
+     "n": 128,
+     "work_acc": 0.96875,
+     "examples": [
+      {
+       "prompt": "dovo: red pink black red black",
+       "want": "mip: green purple green black purple\nanswer: purple green black purple green",
+       "got": "mip: green purple green black purple\nanswer: purple green black purple green"
+      },
+      {
+       "prompt": "dovo: orange pink white orange white",
+       "want": "mip: gold silver gold black silver\nanswer: silver gold black silver gold",
+       "got": "mip: gold silver gold black silver\nanswer: silver gold black silver gold"
+      },
+      {
+       "prompt": "dovo: purple white pink black gold",
+       "want": "mip: white green black gold brown\nanswer: green black gold brown white",
+       "got": "mip: white green black gold brown\nanswer: green black gold brown white"
+      },
+      {
+       "prompt": "dovo: brown purple purple silver",
+       "want": "mip: red brown brown pink\nanswer: brown brown pink red",
+       "got": "mip: red brown brown pink\nanswer: brown brown pink red"
+      },
+      {
+       "prompt": "dovo: orange gold grey gold",
+       "want": "mip: white orange white silver\nanswer: orange white silver white",
+       "got": "mip: white orange silver silver\nanswer: orange silver silver white"
+      },
+      {
+       "prompt": "dovo: green grey green purple",
+       "want": "mip: brown blue orange blue\nanswer: blue orange blue brown",
+       "got": "mip: brown blue orange blue\nanswer: blue orange blue brown"
+      },
+      {
+       "prompt": "dovo: blue white gold pink",
+       "want": "mip: black white gold grey\nanswer: white gold grey black",
+       "got": "mip: black white gold grey\nanswer: white gold grey black"
+      },
+      {
+       "prompt": "dovo: grey brown purple silver",
+       "want": "mip: red brown pink orange\nanswer: brown pink orange red",
+       "got": "mip: red brown pink orange\nanswer: brown pink orange red"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.03125,
+     "n": 64,
+     "work_acc": 0.046875,
+     "examples": [
+      {
+       "prompt": "dovo: green gold grey orange green black silver",
+       "want": "mip: red green blue silver orange white blue\nanswer: green blue silver orange white blue red",
+       "got": "mip: green blue silver orange blue blue\nanswer: blue silver orange blue green"
+      },
+      {
+       "prompt": "dovo: green grey grey green silver green",
+       "want": "mip: blue red blue orange orange blue\nanswer: red blue orange orange blue blue",
+       "got": "mip: blue red orange orange blue blue\nanswer: red orange orange blue blue blue"
+      },
+      {
+       "prompt": "dovo: orange purple pink grey black orange brown",
+       "want": "mip: pink silver green orange black brown silver\nanswer: silver green orange black brown silver pink",
+       "got": "mip: green orange silver brown silver silver\nanswer: orange silver brown silver green"
+      },
+      {
+       "prompt": "dovo: green grey brown brown silver white brown",
+       "want": "mip: pink gold red pink pink orange blue\nanswer: gold red pink pink orange blue pink",
+       "got": "mip: gold pink pink orange blue blue\nanswer: pink pink orange blue blue gold"
+      },
+      {
+       "prompt": "dovo: brown white silver orange purple orange",
+       "want": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink silver",
+       "got": "mip: silver brown silver gold pink black\nanswer: brown silver gold pink black silver"
+      },
+      {
+       "prompt": "dovo: green gold pink black silver orange silver",
+       "want": "mip: red silver red green black white blue\nanswer: silver red green black white blue red",
+       "got": "mip: silver green black black blue blue\nanswer: green black black blue blue silver"
+      },
+      {
+       "prompt": "dovo: pink red green silver green white",
+       "want": "mip: gold blue red blue purple black\nanswer: blue red blue purple black gold",
+       "got": "mip: gold blue red blue black black\nanswer: blue red blue black black gold"
+      },
+      {
+       "prompt": "dovo: grey silver black orange orange purple orange",
+       "want": "mip: silver brown silver silver green red orange\nanswer: brown silver silver green red orange silver",
+       "got": "mip: silver silver green green orange orange\nanswer: silver green green orange orange silver"
+      }
+     ]
+    }
+   }
+  },
+  "B-512-2": {
+   "arm": "B",
+   "drip": 512,
+   "seed": 2,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.609765181107955,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 180,
+    "new_examples_seen": 1440,
+    "steps_run": 200,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7357
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6656
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5597
+     },
+     {
+      "step": 80,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.4381
+     },
+     {
+      "step": 100,
+      "acc": 0.21875,
+      "work_acc": 0.21875,
+      "loss": 0.1502
+     },
+     {
+      "step": 120,
+      "acc": 0.5,
+      "work_acc": 0.53125,
+      "loss": 0.1212
+     },
+     {
+      "step": 140,
+      "acc": 0.84375,
+      "work_acc": 0.84375,
+      "loss": 0.0586
+     },
+     {
+      "step": 160,
+      "acc": 0.78125,
+      "work_acc": 0.875,
+      "loss": 0.0611
+     },
+     {
+      "step": 180,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.0049
+     },
+     {
+      "step": 200,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0052
+     }
+    ],
+    "seconds": 46.5,
+    "train_acc_at_wake": 0.986328125
+   },
+   "final": {
+    "test": {
+     "acc": 0.984375,
+     "n": 128,
+     "work_acc": 0.984375,
+     "examples": [
+      {
+       "prompt": "dovo: red brown silver green",
+       "want": "mip: purple black grey blue\nanswer: black grey blue purple",
+       "got": "mip: purple black grey blue\nanswer: black grey blue purple"
+      },
+      {
+       "prompt": "dovo: green brown white orange blue",
+       "want": "mip: gold green red grey purple\nanswer: green red grey purple gold",
+       "got": "mip: gold green red grey purple\nanswer: green red grey purple gold"
+      },
+      {
+       "prompt": "dovo: gold gold brown white red",
+       "want": "mip: blue red grey pink pink\nanswer: red grey pink pink blue",
+       "got": "mip: blue red grey pink pink\nanswer: red grey pink pink blue"
+      },
+      {
+       "prompt": "dovo: green brown purple pink silver",
+       "want": "mip: black white brown grey purple\nanswer: white brown grey purple black",
+       "got": "mip: black white brown grey purple\nanswer: white brown grey purple black"
+      },
+      {
+       "prompt": "dovo: pink orange brown red brown",
+       "want": "mip: grey blue grey green white\nanswer: blue grey green white grey",
+       "got": "mip: grey blue grey green white\nanswer: blue grey green white grey"
+      },
+      {
+       "prompt": "dovo: blue pink green blue black",
+       "want": "mip: orange gold purple white gold\nanswer: gold purple white gold orange",
+       "got": "mip: orange gold purple white gold\nanswer: gold purple white gold orange"
+      },
+      {
+       "prompt": "dovo: red brown pink black",
+       "want": "mip: orange white grey blue\nanswer: white grey blue orange",
+       "got": "mip: orange white grey blue\nanswer: white grey blue orange"
+      },
+      {
+       "prompt": "dovo: pink brown blue purple",
+       "want": "mip: brown gold grey white\nanswer: gold grey white brown",
+       "got": "mip: brown gold grey white\nanswer: gold grey white brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver white green white black brown",
+       "want": "mip: grey orange red purple red black\nanswer: orange red purple red black grey",
+       "got": "mip: orange red purple red black\nanswer: red purple red black orange"
+      },
+      {
+       "prompt": "dovo: grey orange grey blue pink brown",
+       "want": "mip: grey white gold silver green silver\nanswer: white gold silver green silver grey",
+       "got": "mip: grey gold silver green silver\nanswer: gold silver green silver grey"
+      },
+      {
+       "prompt": "dovo: black grey red gold orange black",
+       "want": "mip: orange green pink blue silver orange\nanswer: green pink blue silver orange orange",
+       "got": "mip: green pink blue silver orange\nanswer: pink blue silver orange green"
+      },
+      {
+       "prompt": "dovo: orange blue orange orange purple silver gold",
+       "want": "mip: pink black brown green green gold green\nanswer: black brown green green gold green pink",
+       "got": "mip: brown green green gold green\nanswer: green green gold green brown"
+      },
+      {
+       "prompt": "dovo: silver white orange black blue white purple",
+       "want": "mip: brown red gold orange green red black\nanswer: red gold orange green red black brown",
+       "got": "mip: gold orange green red black\nanswer: orange green red black gold"
+      },
+      {
+       "prompt": "dovo: pink blue pink pink brown silver white",
+       "want": "mip: red black grey white white gold white\nanswer: black grey white white gold white red",
+       "got": "mip: black white white gold white\nanswer: white white gold white black"
+      },
+      {
+       "prompt": "dovo: brown pink brown blue grey silver orange",
+       "want": "mip: green black silver gold grey white grey\nanswer: black silver gold grey white grey green",
+       "got": "mip: silver gold grey white grey\nanswer: gold grey white grey silver"
+      },
+      {
+       "prompt": "dovo: blue black red blue purple red",
+       "want": "mip: blue brown gold blue orange gold\nanswer: brown gold blue orange gold blue",
+       "got": "mip: brown gold blue orange gold\nanswer: gold blue orange gold brown"
+      }
+     ]
+    }
+   }
+  },
+  "B-1024-0": {
+   "arm": "B",
+   "drip": 1024,
+   "seed": 0,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.646438880160286,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 200,
+    "new_examples_seen": 1600,
+    "steps_run": 220,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6885
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5901
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6173
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6355
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.554
+     },
+     {
+      "step": 120,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.4022
+     },
+     {
+      "step": 140,
+      "acc": 0.09375,
+      "work_acc": 0.125,
+      "loss": 0.2169
+     },
+     {
+      "step": 160,
+      "acc": 0.625,
+      "work_acc": 0.625,
+      "loss": 0.0626
+     },
+     {
+      "step": 180,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.11
+     },
+     {
+      "step": 200,
+      "acc": 0.90625,
+      "work_acc": 0.90625,
+      "loss": 0.0278
+     },
+     {
+      "step": 220,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0061
+     }
+    ],
+    "seconds": 51.1,
+    "train_acc_at_wake": 0.9951171875
+   },
+   "final": {
+    "test": {
+     "acc": 0.9921875,
+     "n": 128,
+     "work_acc": 0.9921875,
+     "examples": [
+      {
+       "prompt": "dovo: orange orange orange silver",
+       "want": "mip: grey blue blue blue\nanswer: blue blue blue grey",
+       "got": "mip: grey blue blue blue\nanswer: blue blue blue grey"
+      },
+      {
+       "prompt": "dovo: black gold pink orange",
+       "want": "mip: blue orange brown red\nanswer: orange brown red blue",
+       "got": "mip: blue orange brown red\nanswer: orange brown red blue"
+      },
+      {
+       "prompt": "dovo: orange pink black orange",
+       "want": "mip: blue red orange blue\nanswer: red orange blue blue",
+       "got": "mip: blue red orange blue\nanswer: red orange blue blue"
+      },
+      {
+       "prompt": "dovo: grey pink gold red white",
+       "want": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink",
+       "got": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink"
+      },
+      {
+       "prompt": "dovo: purple grey orange gold red",
+       "want": "mip: gold brown blue silver green\nanswer: brown blue silver green gold",
+       "got": "mip: gold brown blue silver green\nanswer: brown blue silver green gold"
+      },
+      {
+       "prompt": "dovo: white silver blue red red",
+       "want": "mip: gold gold black grey pink\nanswer: gold black grey pink gold",
+       "got": "mip: gold gold black grey pink\nanswer: gold black grey pink gold"
+      },
+      {
+       "prompt": "dovo: red black brown red brown",
+       "want": "mip: white gold white red gold\nanswer: gold white red gold white",
+       "got": "mip: white gold white red gold\nanswer: gold white red gold white"
+      },
+      {
+       "prompt": "dovo: grey orange green pink gold",
+       "want": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown",
+       "got": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.03125,
+     "n": 64,
+     "work_acc": 0.03125,
+     "examples": [
+      {
+       "prompt": "dovo: silver orange brown black purple gold",
+       "want": "mip: brown green red white blue grey\nanswer: green red white blue grey brown",
+       "got": "mip: brown red white blue grey\nanswer: red white blue grey brown"
+      },
+      {
+       "prompt": "dovo: blue green red orange blue pink pink",
+       "want": "mip: orange orange black blue gold purple black\nanswer: orange black blue gold purple black orange",
+       "got": "mip: orange blue gold purple blue black\nanswer: blue gold purple blue black orange"
+      },
+      {
+       "prompt": "dovo: grey orange grey grey gold red",
+       "want": "mip: gold brown silver silver blue silver\nanswer: brown silver silver blue silver gold",
+       "got": "mip: gold silver silver blue silver\nanswer: silver silver blue silver gold"
+      },
+      {
+       "prompt": "dovo: brown orange grey white grey brown",
+       "want": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white",
+       "got": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white"
+      },
+      {
+       "prompt": "dovo: black red blue red silver blue red",
+       "want": "mip: gold black grey gold black gold red\nanswer: black grey gold black gold red gold",
+       "got": "mip: black gold black gold red red\nanswer: gold black gold red red black"
+      },
+      {
+       "prompt": "dovo: silver pink black silver orange orange",
+       "want": "mip: blue blue grey red orange grey\nanswer: blue grey red orange grey blue",
+       "got": "mip: blue blue red orange orange\nanswer: blue red orange orange blue"
+      },
+      {
+       "prompt": "dovo: brown silver green pink red green",
+       "want": "mip: purple gold orange purple grey white\nanswer: gold orange purple grey white purple",
+       "got": "mip: purple orange purple grey white\nanswer: orange purple grey white purple"
+      },
+      {
+       "prompt": "dovo: white white grey brown orange orange",
+       "want": "mip: blue blue white silver pink pink\nanswer: blue white silver pink pink blue",
+       "got": "mip: blue white silver pink pink pink\nanswer: white silver pink pink pink"
+      }
+     ]
+    }
+   }
+  },
+  "B-1024-1": {
+   "arm": "B",
+   "drip": 1024,
+   "seed": 1,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.627562149711277,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 140,
+    "new_examples_seen": 1120,
+    "steps_run": 160,
+    "best_wake_acc": 0.96875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.687
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6764
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6032
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.552
+     },
+     {
+      "step": 100,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.4236
+     },
+     {
+      "step": 120,
+      "acc": 0.46875,
+      "work_acc": 0.5,
+      "loss": 0.1091
+     },
+     {
+      "step": 140,
+      "acc": 0.9375,
+      "work_acc": 0.9375,
+      "loss": 0.0506
+     },
+     {
+      "step": 160,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.012
+     }
+    ],
+    "seconds": 38.3,
+    "train_acc_at_wake": 0.9423828125
+   },
+   "final": {
+    "test": {
+     "acc": 0.96875,
+     "n": 128,
+     "work_acc": 0.9921875,
+     "examples": [
+      {
+       "prompt": "dovo: red pink black red black",
+       "want": "mip: green purple green black purple\nanswer: purple green black purple green",
+       "got": "mip: green purple green black purple\nanswer: purple green black purple green"
+      },
+      {
+       "prompt": "dovo: orange pink white orange white",
+       "want": "mip: gold silver gold black silver\nanswer: silver gold black silver gold",
+       "got": "mip: gold silver gold black silver\nanswer: silver gold black silver gold"
+      },
+      {
+       "prompt": "dovo: purple white pink black gold",
+       "want": "mip: white green black gold brown\nanswer: green black gold brown white",
+       "got": "mip: white green black gold brown\nanswer: green black gold brown white"
+      },
+      {
+       "prompt": "dovo: brown purple purple silver",
+       "want": "mip: red brown brown pink\nanswer: brown brown pink red",
+       "got": "mip: red brown brown pink\nanswer: brown brown pink red"
+      },
+      {
+       "prompt": "dovo: orange gold grey gold",
+       "want": "mip: white orange white silver\nanswer: orange white silver white",
+       "got": "mip: white orange white silver\nanswer: orange white silver white"
+      },
+      {
+       "prompt": "dovo: green grey green purple",
+       "want": "mip: brown blue orange blue\nanswer: blue orange blue brown",
+       "got": "mip: brown blue orange blue\nanswer: blue orange blue brown"
+      },
+      {
+       "prompt": "dovo: blue white gold pink",
+       "want": "mip: black white gold grey\nanswer: white gold grey black",
+       "got": "mip: black white gold grey\nanswer: white gold grey black"
+      },
+      {
+       "prompt": "dovo: grey brown purple silver",
+       "want": "mip: red brown pink orange\nanswer: brown pink orange red",
+       "got": "mip: red brown pink orange\nanswer: brown pink orange red"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.015625,
+     "examples": [
+      {
+       "prompt": "dovo: green gold grey orange green black silver",
+       "want": "mip: red green blue silver orange white blue\nanswer: green blue silver orange white blue red",
+       "got": "mip: red blue silver orange white grey\nanswer: blue silver orange white grey red"
+      },
+      {
+       "prompt": "dovo: green grey grey green silver green",
+       "want": "mip: blue red blue orange orange blue\nanswer: red blue orange orange blue blue",
+       "got": "mip: blue red orange orange blue\nanswer: red orange orange blue blue"
+      },
+      {
+       "prompt": "dovo: orange purple pink grey black orange brown",
+       "want": "mip: pink silver green orange black brown silver\nanswer: silver green orange black brown silver pink",
+       "got": "mip: silver orange black brown silver green\nanswer: orange black brown silver green"
+      },
+      {
+       "prompt": "dovo: green grey brown brown silver white brown",
+       "want": "mip: pink gold red pink pink orange blue\nanswer: gold red pink pink orange blue pink",
+       "got": "mip: pink red pink orange blue pink\nanswer: red pink orange blue pink"
+      },
+      {
+       "prompt": "dovo: brown white silver orange purple orange",
+       "want": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink silver",
+       "got": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink"
+      },
+      {
+       "prompt": "dovo: green gold pink black silver orange silver",
+       "want": "mip: red silver red green black white blue\nanswer: silver red green black white blue red",
+       "got": "mip: red black green black white blue\nanswer: black green black white blue red"
+      },
+      {
+       "prompt": "dovo: pink red green silver green white",
+       "want": "mip: gold blue red blue purple black\nanswer: blue red blue purple black gold",
+       "got": "mip: gold blue red blue black\nanswer: blue red blue black gold"
+      },
+      {
+       "prompt": "dovo: grey silver black orange orange purple orange",
+       "want": "mip: silver brown silver silver green red orange\nanswer: brown silver silver green red orange silver",
+       "got": "mip: brown silver green red orange silver\nanswer: silver green red orange silver brown"
+      }
+     ]
+    }
+   }
+  },
+  "B-1024-2": {
+   "arm": "B",
+   "drip": 1024,
+   "seed": 2,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.609765181107955,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 200,
+    "new_examples_seen": 1600,
+    "steps_run": 220,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7268
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6239
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6223
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5613
+     },
+     {
+      "step": 100,
+      "acc": 0.09375,
+      "work_acc": 0.09375,
+      "loss": 0.2411
+     },
+     {
+      "step": 120,
+      "acc": 0.53125,
+      "work_acc": 0.53125,
+      "loss": 0.0706
+     },
+     {
+      "step": 140,
+      "acc": 0.6875,
+      "work_acc": 0.75,
+      "loss": 0.1264
+     },
+     {
+      "step": 160,
+      "acc": 0.65625,
+      "work_acc": 0.71875,
+      "loss": 0.025
+     },
+     {
+      "step": 180,
+      "acc": 0.78125,
+      "work_acc": 0.8125,
+      "loss": 0.0075
+     },
+     {
+      "step": 200,
+      "acc": 0.9375,
+      "work_acc": 0.9375,
+      "loss": 0.0013
+     },
+     {
+      "step": 220,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0079
+     }
+    ],
+    "seconds": 51.4,
+    "train_acc_at_wake": 0.984375
+   },
+   "final": {
+    "test": {
+     "acc": 0.984375,
+     "n": 128,
+     "work_acc": 1.0,
+     "examples": [
+      {
+       "prompt": "dovo: red brown silver green",
+       "want": "mip: purple black grey blue\nanswer: black grey blue purple",
+       "got": "mip: purple black grey blue\nanswer: black grey blue purple"
+      },
+      {
+       "prompt": "dovo: green brown white orange blue",
+       "want": "mip: gold green red grey purple\nanswer: green red grey purple gold",
+       "got": "mip: gold green red grey purple\nanswer: green red grey purple gold"
+      },
+      {
+       "prompt": "dovo: gold gold brown white red",
+       "want": "mip: blue red grey pink pink\nanswer: red grey pink pink blue",
+       "got": "mip: blue red grey pink pink\nanswer: red grey pink pink blue"
+      },
+      {
+       "prompt": "dovo: green brown purple pink silver",
+       "want": "mip: black white brown grey purple\nanswer: white brown grey purple black",
+       "got": "mip: black white brown grey purple\nanswer: white brown grey purple black"
+      },
+      {
+       "prompt": "dovo: pink orange brown red brown",
+       "want": "mip: grey blue grey green white\nanswer: blue grey green white grey",
+       "got": "mip: grey blue grey green white\nanswer: blue grey green white grey"
+      },
+      {
+       "prompt": "dovo: blue pink green blue black",
+       "want": "mip: orange gold purple white gold\nanswer: gold purple white gold orange",
+       "got": "mip: orange gold purple white gold\nanswer: gold purple white gold orange"
+      },
+      {
+       "prompt": "dovo: red brown pink black",
+       "want": "mip: orange white grey blue\nanswer: white grey blue orange",
+       "got": "mip: orange white grey blue\nanswer: white grey blue orange"
+      },
+      {
+       "prompt": "dovo: pink brown blue purple",
+       "want": "mip: brown gold grey white\nanswer: gold grey white brown",
+       "got": "mip: brown gold grey white\nanswer: gold grey white brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver white green white black brown",
+       "want": "mip: grey orange red purple red black\nanswer: orange red purple red black grey",
+       "got": "mip: grey orange red purple black\nanswer: orange red purple black grey"
+      },
+      {
+       "prompt": "dovo: grey orange grey blue pink brown",
+       "want": "mip: grey white gold silver green silver\nanswer: white gold silver green silver grey",
+       "got": "mip: white gold silver green silver\nanswer: gold silver green silver white"
+      },
+      {
+       "prompt": "dovo: black grey red gold orange black",
+       "want": "mip: orange green pink blue silver orange\nanswer: green pink blue silver orange orange",
+       "got": "mip: green pink blue silver orange black\nanswer: pink blue silver orange black green"
+      },
+      {
+       "prompt": "dovo: orange blue orange orange purple silver gold",
+       "want": "mip: pink black brown green green gold green\nanswer: black brown green green gold green pink",
+       "got": "mip: brown green green green green black\nanswer: green green green green black brown"
+      },
+      {
+       "prompt": "dovo: silver white orange black blue white purple",
+       "want": "mip: brown red gold orange green red black\nanswer: red gold orange green red black brown",
+       "got": "mip: brown orange green red black silver\nanswer: orange green red black silver brown"
+      },
+      {
+       "prompt": "dovo: pink blue pink pink brown silver white",
+       "want": "mip: red black grey white white gold white\nanswer: black grey white white gold white red",
+       "got": "mip: grey white white gold white white\nanswer: white white gold white white grey"
+      },
+      {
+       "prompt": "dovo: brown pink brown blue grey silver orange",
+       "want": "mip: green black silver gold grey white grey\nanswer: black silver gold grey white grey green",
+       "got": "mip: silver green gold white grey grey\nanswer: green gold white grey grey silver"
+      },
+      {
+       "prompt": "dovo: blue black red blue purple red",
+       "want": "mip: blue brown gold blue orange gold\nanswer: brown gold blue orange gold blue",
+       "got": "mip: brown gold blue orange gold\nanswer: gold blue orange gold brown"
+      }
+     ]
+    }
+   }
+  },
+  "B-2048-0": {
+   "arm": "B",
+   "drip": 2048,
+   "seed": 0,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.646438880160286,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 220,
+    "new_examples_seen": 1760,
+    "steps_run": 240,
+    "best_wake_acc": 0.96875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7285
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6548
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6654
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6371
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5721
+     },
+     {
+      "step": 120,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.4958
+     },
+     {
+      "step": 140,
+      "acc": 0.1875,
+      "work_acc": 0.1875,
+      "loss": 0.3029
+     },
+     {
+      "step": 160,
+      "acc": 0.40625,
+      "work_acc": 0.40625,
+      "loss": 0.2105
+     },
+     {
+      "step": 180,
+      "acc": 0.875,
+      "work_acc": 0.875,
+      "loss": 0.0822
+     },
+     {
+      "step": 200,
+      "acc": 0.6875,
+      "work_acc": 0.9375,
+      "loss": 0.006
+     },
+     {
+      "step": 220,
+      "acc": 0.96875,
+      "work_acc": 0.96875,
+      "loss": 0.009
+     },
+     {
+      "step": 240,
+      "acc": 0.9375,
+      "work_acc": 0.9375,
+      "loss": 0.0003
+     }
+    ],
+    "seconds": 55.8,
+    "train_acc_at_wake": 0.94384765625
+   },
+   "final": {
+    "test": {
+     "acc": 0.953125,
+     "n": 128,
+     "work_acc": 0.953125,
+     "examples": [
+      {
+       "prompt": "dovo: orange orange orange silver",
+       "want": "mip: grey blue blue blue\nanswer: blue blue blue grey",
+       "got": "mip: grey blue blue blue\nanswer: blue blue blue grey"
+      },
+      {
+       "prompt": "dovo: black gold pink orange",
+       "want": "mip: blue orange brown red\nanswer: orange brown red blue",
+       "got": "mip: blue orange red red\nanswer: orange red red blue"
+      },
+      {
+       "prompt": "dovo: orange pink black orange",
+       "want": "mip: blue red orange blue\nanswer: red orange blue blue",
+       "got": "mip: blue red orange blue\nanswer: red orange blue blue"
+      },
+      {
+       "prompt": "dovo: grey pink gold red white",
+       "want": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink",
+       "got": "mip: pink gold brown orange silver\nanswer: gold brown orange silver pink"
+      },
+      {
+       "prompt": "dovo: purple grey orange gold red",
+       "want": "mip: gold brown blue silver green\nanswer: brown blue silver green gold",
+       "got": "mip: gold brown blue silver green\nanswer: brown blue silver green gold"
+      },
+      {
+       "prompt": "dovo: white silver blue red red",
+       "want": "mip: gold gold black grey pink\nanswer: gold black grey pink gold",
+       "got": "mip: gold gold black grey pink\nanswer: gold black grey pink gold"
+      },
+      {
+       "prompt": "dovo: red black brown red brown",
+       "want": "mip: white gold white red gold\nanswer: gold white red gold white",
+       "got": "mip: white gold white red gold\nanswer: gold white red gold white"
+      },
+      {
+       "prompt": "dovo: grey orange green pink gold",
+       "want": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown",
+       "got": "mip: brown orange purple blue silver\nanswer: orange purple blue silver brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver orange brown black purple gold",
+       "want": "mip: brown green red white blue grey\nanswer: green red white blue grey brown",
+       "got": "mip: green red white blue grey\nanswer: red white blue grey green"
+      },
+      {
+       "prompt": "dovo: blue green red orange blue pink pink",
+       "want": "mip: orange orange black blue gold purple black\nanswer: orange black blue gold purple black orange",
+       "got": "mip: orange blue gold purple black orange\nanswer: blue gold purple black orange"
+      },
+      {
+       "prompt": "dovo: grey orange grey grey gold red",
+       "want": "mip: gold brown silver silver blue silver\nanswer: brown silver silver blue silver gold",
+       "got": "mip: brown silver silver blue silver grey\nanswer: silver silver blue silver grey"
+      },
+      {
+       "prompt": "dovo: brown orange grey white grey brown",
+       "want": "mip: white silver pink silver blue white\nanswer: silver pink silver blue white white",
+       "got": "mip: silver pink silver blue white\nanswer: pink silver blue white silver"
+      },
+      {
+       "prompt": "dovo: black red blue red silver blue red",
+       "want": "mip: gold black grey gold black gold red\nanswer: black grey gold black gold red gold",
+       "got": "mip: grey gold black gold red black\nanswer: gold black gold red black"
+      },
+      {
+       "prompt": "dovo: silver pink black silver orange orange",
+       "want": "mip: blue blue grey red orange grey\nanswer: blue grey red orange grey blue",
+       "got": "mip: blue grey red orange grey\nanswer: grey red orange grey blue"
+      },
+      {
+       "prompt": "dovo: brown silver green pink red green",
+       "want": "mip: purple gold orange purple grey white\nanswer: gold orange purple grey white purple",
+       "got": "mip: purple orange purple grey white\nanswer: orange purple grey white purple"
+      },
+      {
+       "prompt": "dovo: white white grey brown orange orange",
+       "want": "mip: blue blue white silver pink pink\nanswer: blue white silver pink pink blue",
+       "got": "mip: blue white silver pink pink\nanswer: white silver pink pink blue"
+      }
+     ]
+    }
+   }
+  },
+  "B-2048-1": {
+   "arm": "B",
+   "drip": 2048,
+   "seed": 1,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.627562149711277,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 200,
+    "new_examples_seen": 1600,
+    "steps_run": 220,
+    "best_wake_acc": 0.96875,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7412
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.7583
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6153
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6994
+     },
+     {
+      "step": 100,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.5199
+     },
+     {
+      "step": 120,
+      "acc": 0.03125,
+      "work_acc": 0.03125,
+      "loss": 0.3901
+     },
+     {
+      "step": 140,
+      "acc": 0.53125,
+      "work_acc": 0.53125,
+      "loss": 0.0954
+     },
+     {
+      "step": 160,
+      "acc": 0.75,
+      "work_acc": 0.9375,
+      "loss": 0.0175
+     },
+     {
+      "step": 180,
+      "acc": 0.8125,
+      "work_acc": 0.84375,
+      "loss": 0.0484
+     },
+     {
+      "step": 200,
+      "acc": 0.96875,
+      "work_acc": 1.0,
+      "loss": 0.0803
+     },
+     {
+      "step": 220,
+      "acc": 0.96875,
+      "work_acc": 1.0,
+      "loss": 0.0006
+     }
+    ],
+    "seconds": 50.8,
+    "train_acc_at_wake": 0.984375
+   },
+   "final": {
+    "test": {
+     "acc": 1.0,
+     "n": 128,
+     "work_acc": 1.0,
+     "examples": [
+      {
+       "prompt": "dovo: red pink black red black",
+       "want": "mip: green purple green black purple\nanswer: purple green black purple green",
+       "got": "mip: green purple green black purple\nanswer: purple green black purple green"
+      },
+      {
+       "prompt": "dovo: orange pink white orange white",
+       "want": "mip: gold silver gold black silver\nanswer: silver gold black silver gold",
+       "got": "mip: gold silver gold black silver\nanswer: silver gold black silver gold"
+      },
+      {
+       "prompt": "dovo: purple white pink black gold",
+       "want": "mip: white green black gold brown\nanswer: green black gold brown white",
+       "got": "mip: white green black gold brown\nanswer: green black gold brown white"
+      },
+      {
+       "prompt": "dovo: brown purple purple silver",
+       "want": "mip: red brown brown pink\nanswer: brown brown pink red",
+       "got": "mip: red brown brown pink\nanswer: brown brown pink red"
+      },
+      {
+       "prompt": "dovo: orange gold grey gold",
+       "want": "mip: white orange white silver\nanswer: orange white silver white",
+       "got": "mip: white orange white silver\nanswer: orange white silver white"
+      },
+      {
+       "prompt": "dovo: green grey green purple",
+       "want": "mip: brown blue orange blue\nanswer: blue orange blue brown",
+       "got": "mip: brown blue orange blue\nanswer: blue orange blue brown"
+      },
+      {
+       "prompt": "dovo: blue white gold pink",
+       "want": "mip: black white gold grey\nanswer: white gold grey black",
+       "got": "mip: black white gold grey\nanswer: white gold grey black"
+      },
+      {
+       "prompt": "dovo: grey brown purple silver",
+       "want": "mip: red brown pink orange\nanswer: brown pink orange red",
+       "got": "mip: red brown pink orange\nanswer: brown pink orange red"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: green gold grey orange green black silver",
+       "want": "mip: red green blue silver orange white blue\nanswer: green blue silver orange white blue red",
+       "got": "mip: green silver orange white blue blue\nanswer: silver orange white blue blue green"
+      },
+      {
+       "prompt": "dovo: green grey grey green silver green",
+       "want": "mip: blue red blue orange orange blue\nanswer: red blue orange orange blue blue",
+       "got": "mip: blue red orange orange blue\nanswer: red orange orange blue blue"
+      },
+      {
+       "prompt": "dovo: orange purple pink grey black orange brown",
+       "want": "mip: pink silver green orange black brown silver\nanswer: silver green orange black brown silver pink",
+       "got": "mip: green orange black brown silver silver\nanswer: orange black brown silver silver"
+      },
+      {
+       "prompt": "dovo: green grey brown brown silver white brown",
+       "want": "mip: pink gold red pink pink orange blue\nanswer: gold red pink pink orange blue pink",
+       "got": "mip: pink red pink orange blue orange\nanswer: red pink orange blue orange pink"
+      },
+      {
+       "prompt": "dovo: brown white silver orange purple orange",
+       "want": "mip: silver brown silver red gold pink\nanswer: brown silver red gold pink silver",
+       "got": "mip: silver brown red gold pink\nanswer: brown red gold pink silver"
+      },
+      {
+       "prompt": "dovo: green gold pink black silver orange silver",
+       "want": "mip: red silver red green black white blue\nanswer: silver red green black white blue red",
+       "got": "mip: silver red black white blue green\nanswer: red black white blue green silver"
+      },
+      {
+       "prompt": "dovo: pink red green silver green white",
+       "want": "mip: gold blue red blue purple black\nanswer: blue red blue purple black gold",
+       "got": "mip: blue red blue purple purple black\nanswer: red blue purple purple black blue"
+      },
+      {
+       "prompt": "dovo: grey silver black orange orange purple orange",
+       "want": "mip: silver brown silver silver green red orange\nanswer: brown silver silver green red orange silver",
+       "got": "mip: silver silver green red red orange\nanswer: silver green red red orange silver"
+      }
+     ]
+    }
+   }
+  },
+  "B-2048-2": {
+   "arm": "B",
+   "drip": 2048,
+   "seed": 2,
+   "sleep": {
+    "layer": "dovo",
+    "replay_from": [],
+    "replay_per_batch": 0,
+    "new_per_batch": 8,
+    "surprise_loss": 4.609765181107955,
+    "surprise_acc": 0.0,
+    "surprise_work_acc": 0.0,
+    "outcome": "resolved",
+    "sleep_steps": 140,
+    "new_examples_seen": 1120,
+    "steps_run": 160,
+    "best_wake_acc": 1.0,
+    "checks": [
+     {
+      "step": 20,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6796
+     },
+     {
+      "step": 40,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6776
+     },
+     {
+      "step": 60,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.6572
+     },
+     {
+      "step": 80,
+      "acc": 0.0,
+      "work_acc": 0.0,
+      "loss": 0.4523
+     },
+     {
+      "step": 100,
+      "acc": 0.21875,
+      "work_acc": 0.21875,
+      "loss": 0.231
+     },
+     {
+      "step": 120,
+      "acc": 0.8125,
+      "work_acc": 0.8125,
+      "loss": 0.159
+     },
+     {
+      "step": 140,
+      "acc": 0.96875,
+      "work_acc": 1.0,
+      "loss": 0.004
+     },
+     {
+      "step": 160,
+      "acc": 1.0,
+      "work_acc": 1.0,
+      "loss": 0.0046
+     }
+    ],
+    "seconds": 36.8,
+    "train_acc_at_wake": 0.9609375
+   },
+   "final": {
+    "test": {
+     "acc": 0.9453125,
+     "n": 128,
+     "work_acc": 0.96875,
+     "examples": [
+      {
+       "prompt": "dovo: red brown silver green",
+       "want": "mip: purple black grey blue\nanswer: black grey blue purple",
+       "got": "mip: purple black grey blue\nanswer: black grey blue purple"
+      },
+      {
+       "prompt": "dovo: green brown white orange blue",
+       "want": "mip: gold green red grey purple\nanswer: green red grey purple gold",
+       "got": "mip: gold green red grey purple\nanswer: green red grey purple gold"
+      },
+      {
+       "prompt": "dovo: gold gold brown white red",
+       "want": "mip: blue red grey pink pink\nanswer: red grey pink pink blue",
+       "got": "mip: blue red grey pink pink\nanswer: red grey pink pink blue"
+      },
+      {
+       "prompt": "dovo: green brown purple pink silver",
+       "want": "mip: black white brown grey purple\nanswer: white brown grey purple black",
+       "got": "mip: black white brown grey purple\nanswer: white brown grey purple black"
+      },
+      {
+       "prompt": "dovo: pink orange brown red brown",
+       "want": "mip: grey blue grey green white\nanswer: blue grey green white grey",
+       "got": "mip: grey blue grey green white\nanswer: blue grey green white grey"
+      },
+      {
+       "prompt": "dovo: blue pink green blue black",
+       "want": "mip: orange gold purple white gold\nanswer: gold purple white gold orange",
+       "got": "mip: orange gold purple white gold\nanswer: gold purple white gold orange"
+      },
+      {
+       "prompt": "dovo: red brown pink black",
+       "want": "mip: orange white grey blue\nanswer: white grey blue orange",
+       "got": "mip: orange white grey grey\nanswer: white grey grey orange"
+      },
+      {
+       "prompt": "dovo: pink brown blue purple",
+       "want": "mip: brown gold grey white\nanswer: gold grey white brown",
+       "got": "mip: brown gold grey white\nanswer: gold grey white brown"
+      }
+     ]
+    },
+    "long": {
+     "acc": 0.0,
+     "n": 64,
+     "work_acc": 0.0,
+     "examples": [
+      {
+       "prompt": "dovo: silver white green white black brown",
+       "want": "mip: grey orange red purple red black\nanswer: orange red purple red black grey",
+       "got": "mip: grey red purple red black\nanswer: red purple red black grey"
+      },
+      {
+       "prompt": "dovo: grey orange grey blue pink brown",
+       "want": "mip: grey white gold silver green silver\nanswer: white gold silver green silver grey",
+       "got": "mip: grey gold silver green silver\nanswer: gold silver green silver grey"
+      },
+      {
+       "prompt": "dovo: black grey red gold orange black",
+       "want": "mip: orange green pink blue silver orange\nanswer: green pink blue silver orange orange",
+       "got": "mip: orange pink blue silver orange\nanswer: pink blue silver orange orange"
+      },
+      {
+       "prompt": "dovo: orange blue orange orange purple silver gold",
+       "want": "mip: pink black brown green green gold green\nanswer: black brown green green gold green pink",
+       "got": "mip: black green green gold green green\nanswer: green gold green green purple"
+      },
+      {
+       "prompt": "dovo: silver white orange black blue white purple",
+       "want": "mip: brown red gold orange green red black\nanswer: red gold orange green red black brown",
+       "got": "mip: red gold green red black black\nanswer: green red black black black red"
+      },
+      {
+       "prompt": "dovo: pink blue pink pink brown silver white",
+       "want": "mip: red black grey white white gold white\nanswer: black grey white white gold white red",
+       "got": "mip: red grey white gold white white\nanswer: grey white gold white white"
+      },
+      {
+       "prompt": "dovo: brown pink brown blue grey silver orange",
+       "want": "mip: green black silver gold grey white grey\nanswer: black silver gold grey white grey green",
+       "got": "mip: black gold grey white grey grey\nanswer: gold grey white grey grey"
+      },
+      {
+       "prompt": "dovo: blue black red blue purple red",
+       "want": "mip: blue brown gold blue orange gold\nanswer: brown gold blue orange gold blue",
+       "got": "mip: brown gold blue orange gold\nanswer: blue orange gold gold brown"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
