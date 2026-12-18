@@ -1,0 +1,19 @@
+{
+ "frozen": true,
+ "frozen_at": "2026-12-18 00:49 (local time)",
+ "from_attempt": "a05-numbered-600",
+ "recipe": {
+  "train_lens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "format": "idx",
+  "offset_max": 60,
+  "offset_fresh": true,
+  "pos_line": true,
+  "min_steps": 600,
+  "skip_early_checks": true
+ }
+}

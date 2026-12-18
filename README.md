@@ -15,6 +15,7 @@ Each idea in that design is tested by a small, honest experiment. Experiments ar
 |---|---|---|---|
 | 01 | [Sleep time](experiments/01-sleep-time/) | Is a skill easier to learn once the skills it builds on are learned? | Yes, strongly, at trained lengths: with the prerequisites learned first the model learned the new skill (69–93%); cold or after unrelated training it only memorised (0–2%). It did not carry over to longer sequences. |
 | 02 | [Exchange rate](experiments/02-exchange-rate/) | How much more data does a cold model need to match the in-order one? | About 2× the new skill's own data (128 examples against 64). Counting the earlier layers' examples too, the in-order model saw more in all (192). More data never helped on longer sequences (0–3% at 6–7 words, even with 2,048 examples). |
+| 03 | [A rule, not a length](experiments/03-rule-not-lengths/) | Can a better way of teaching and sleeping make the in-order model's skill work on longer inputs (6–7 words) it never trains on? | Not met at confirmation (the in-order model reached 70% on 2 of 5 fresh seeds). But writing the working with position numbers lifted 6–7 words from 0% to 70–80% on average in every arm, cold included; without the numbers, 0%. The earlier layers were not needed for it. |
 
 ## How this repo is organised
 

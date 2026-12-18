@@ -1,0 +1,90 @@
+{
+ "a01-baseline": {
+  "changes": {}
+ },
+ "a02-lens2to5": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "a03-numbered": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "format": "idx",
+   "offset_max": 60,
+   "offset_fresh": true,
+   "pos_line": true
+  }
+ },
+ "a04-numbered-300": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "format": "idx",
+   "offset_max": 60,
+   "offset_fresh": true,
+   "pos_line": true,
+   "min_steps": 300
+  }
+ },
+ "ablate-no-numbers": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_steps": 600,
+   "skip_early_checks": true
+  },
+  "note": "the frozen recipe (a05) with the numbered working removed: 01's working format; lengths 2-5 and the 600-step minimum sleep kept"
+ },
+ "a05-numbered-600": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "format": "idx",
+   "offset_max": 60,
+   "offset_fresh": true,
+   "pos_line": true,
+   "min_steps": 600,
+   "skip_early_checks": true
+  }
+ },
+ "r2-a06-countdown": {
+  "changes": {
+   "train_lens": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "format": "idx",
+   "offset_max": 60,
+   "offset_fresh": true,
+   "pos_line": true,
+   "min_steps": 600,
+   "skip_early_checks": true,
+   "count_line": true
+  }
+ }
+}
