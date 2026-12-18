@@ -1,0 +1,176 @@
+19:54:23 GPU NVIDIA GeForce RTX 3080, free VRAM 9.5 of 10.7 GB; mode main
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  15%|#5        | 48/311 [00:00<00:00, 462.99it/s]Loading weights:  31%|###       | 95/311 [00:00<00:00, 387.33it/s]Loading weights:  43%|####3     | 135/311 [00:00<00:00, 368.88it/s]Loading weights:  56%|#####5    | 173/311 [00:00<00:00, 360.44it/s]Loading weights:  68%|######7   | 210/311 [00:00<00:00, 348.68it/s]Loading weights:  79%|#######8  | 245/311 [00:00<00:00, 343.61it/s]Loading weights:  90%|######### | 280/311 [00:00<00:00, 334.23it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 355.89it/s]
+19:55:00   sleep zarn  seed 50: resolved at 100 steps (best wake 0.97, train 1.00, surprise loss 6.58, 29.9 s)
+19:55:39   sleep mip   seed 50: resolved at 120 steps (best wake 0.97, train 1.00, surprise loss 4.92, 37.2 s)
+19:55:49 seed 50: prerequisites {'zarn': 1.0, 'mip': 0.96875}; dovo before short 0.22, test 0.00, long 0.00, long89 0.00
+19:56:24   P   seed 50 round 1: short 0.08, test 0.51, long 0.00, long89 0.00
+19:56:57   P   seed 50 round 2: short 0.19, test 0.66, long 0.00, long89 0.00
+19:57:35   P   seed 50 round 3: short 0.16, test 0.66, long 0.00, long89 0.00
+19:58:09   P   seed 50 round 4: short 0.11, test 0.66, long 0.00, long89 0.00
+19:58:12   P   seed 50 done in 143.6 s; zarn 1.00, mip 0.99
+19:58:47   D   seed 50 round 1: short 0.17, test 0.48, long 0.00, long89 0.00 | own answers wrong 1.00
+19:59:21   D   seed 50 round 2: short 0.12, test 0.65, long 0.00, long89 0.00 | own answers wrong 0.62
+19:59:55   D   seed 50 round 3: short 0.06, test 0.80, long 0.00, long89 0.00 | own answers wrong 0.50
+20:00:30   D   seed 50 round 4: short 0.05, test 0.47, long 0.00, long89 0.00 | own answers wrong 0.56
+20:00:33   D   seed 50 done in 141.1 s; zarn 0.94, mip 0.98
+20:01:12   R   seed 50 round 1: short 0.17, test 0.70, long 0.00, long89 0.00
+20:01:46   R   seed 50 round 2: short 0.92, test 0.91, long 0.00, long89 0.00
+20:02:19   R   seed 50 round 3: short 0.92, test 0.80, long 0.00, long89 0.00
+20:02:52   R   seed 50 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+20:02:55   R   seed 50 done in 142.0 s; zarn 0.95, mip 0.93
+20:03:34   S   seed 50 round 1: short 0.89, test 0.64, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3], wrong 0.56 vs others 0.93
+20:04:14   S   seed 50 round 2: short 0.75, test 0.87, long 0.00, long89 0.00 | chose lens [3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.88 vs others 0.27
+20:04:56   S   seed 50 round 3: short 0.97, test 0.93, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 5, 5, 5], wrong 0.75 vs others 0.18
+20:05:35   S   seed 50 round 4: short 0.84, test 0.96, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.38 vs others 0.00
+20:05:39   S   seed 50 done in 163.6 s; zarn 0.98, mip 0.95
+20:06:16   R64 seed 50 round 1: short 0.95, test 0.85, long 0.00, long89 0.00
+20:06:49   R64 seed 50 round 2: short 1.00, test 1.00, long 0.00, long89 0.00
+20:07:23   R64 seed 50 round 3: short 1.00, test 1.00, long 0.00, long89 0.00
+20:07:59   R64 seed 50 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+20:08:03   R64 seed 50 done in 144.2 s; zarn 1.00, mip 1.00
+20:08:43   S64 seed 50 round 1: short 0.98, test 0.64, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 5, 5, 5], wrong 0.72 vs others 0.97
+20:09:21   S64 seed 50 round 2: short 0.97, test 0.96, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.47 vs others 0.14
+20:10:02   S64 seed 50 round 3: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.09 vs others 0.00
+20:10:41   S64 seed 50 round 4: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.00 vs others 0.00
+20:10:45   S64 seed 50 done in 161.9 s; zarn 1.00, mip 0.94
+20:10:45 elapsed 16.4 min
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   7%|6         | 21/311 [00:00<00:01, 199.61it/s]Loading weights:  16%|#6        | 50/311 [00:00<00:01, 239.51it/s]Loading weights:  25%|##5       | 79/311 [00:00<00:00, 259.66it/s]Loading weights:  35%|###5      | 109/311 [00:00<00:00, 261.92it/s]Loading weights:  46%|####5     | 142/311 [00:00<00:00, 276.58it/s]Loading weights:  55%|#####5    | 172/311 [00:00<00:00, 281.25it/s]Loading weights:  65%|######4   | 201/311 [00:00<00:00, 283.41it/s]Loading weights:  74%|#######3  | 230/311 [00:00<00:00, 285.37it/s]Loading weights:  83%|########3 | 259/311 [00:00<00:00, 285.69it/s]Loading weights:  93%|#########2| 288/311 [00:01<00:00, 280.72it/s]Loading weights: 100%|##########| 311/311 [00:01<00:00, 280.32it/s]
+20:11:08   sleep zarn  seed 51: resolved at 60 steps (best wake 0.94, train 1.00, surprise loss 6.55, 19.4 s)
+20:12:03   sleep mip   seed 51: resolved at 200 steps (best wake 0.91, train 1.00, surprise loss 4.49, 53.9 s)
+20:12:13 seed 51: prerequisites {'zarn': 0.984375, 'mip': 0.921875}; dovo before short 0.36, test 0.00, long 0.06, long89 0.00
+20:12:46   P   seed 51 round 1: short 0.19, test 0.90, long 0.00, long89 0.00
+20:13:20   P   seed 51 round 2: short 0.05, test 0.86, long 0.00, long89 0.00
+20:13:54   P   seed 51 round 3: short 0.09, test 0.96, long 0.00, long89 0.00
+20:14:27   P   seed 51 round 4: short 0.09, test 0.96, long 0.00, long89 0.00
+20:14:31   P   seed 51 done in 138.0 s; zarn 1.00, mip 0.98
+20:15:07   D   seed 51 round 1: short 0.03, test 0.41, long 0.03, long89 0.00 | own answers wrong 1.00
+20:15:41   D   seed 51 round 2: short 0.06, test 0.63, long 0.00, long89 0.00 | own answers wrong 0.75
+20:16:15   D   seed 51 round 3: short 0.16, test 0.56, long 0.00, long89 0.00 | own answers wrong 0.38
+20:16:50   D   seed 51 round 4: short 0.19, test 0.76, long 0.00, long89 0.00 | own answers wrong 0.81
+20:16:54   D   seed 51 done in 143.1 s; zarn 0.95, mip 0.92
+20:17:29   R   seed 51 round 1: short 0.50, test 0.80, long 0.00, long89 0.00
+20:18:05   R   seed 51 round 2: short 0.64, test 0.91, long 0.00, long89 0.00
+20:18:37   R   seed 51 round 3: short 0.88, test 0.92, long 0.00, long89 0.00
+20:19:10   R   seed 51 round 4: short 0.98, test 0.98, long 0.00, long89 0.00
+20:19:14   R   seed 51 done in 139.8 s; zarn 0.99, mip 0.78
+20:19:54   S   seed 51 round 1: short 0.69, test 0.74, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 5], wrong 0.88 vs others 0.82
+20:20:34   S   seed 51 round 2: short 0.98, test 0.72, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 5, 5, 5, 5], wrong 0.81 vs others 0.19
+20:21:15   S   seed 51 round 3: short 0.89, test 0.94, long 0.00, long89 0.00 | chose lens [2, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.62 vs others 0.08
+20:21:53   S   seed 51 round 4: short 1.00, test 0.99, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5], wrong 0.44 vs others 0.04
+20:21:57   S   seed 51 done in 163.0 s; zarn 1.00, mip 0.99
+20:22:34   R64 seed 51 round 1: short 0.95, test 0.81, long 0.00, long89 0.00
+20:23:07   R64 seed 51 round 2: short 0.94, test 0.98, long 0.00, long89 0.00
+20:23:40   R64 seed 51 round 3: short 0.97, test 0.98, long 0.00, long89 0.00
+20:24:13   R64 seed 51 round 4: short 0.95, test 0.84, long 0.00, long89 0.00
+20:24:16   R64 seed 51 done in 139.5 s; zarn 0.92, mip 0.71
+20:24:57   S64 seed 51 round 1: short 0.84, test 0.73, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5], wrong 0.84 vs others 0.82
+20:25:36   S64 seed 51 round 2: short 0.98, test 0.92, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.44 vs others 0.09
+20:26:16   S64 seed 51 round 3: short 0.95, test 0.98, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.22 vs others 0.00
+20:26:56   S64 seed 51 round 4: short 1.00, test 0.93, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5], wrong 0.23 vs others 0.00
+20:27:00   S64 seed 51 done in 164.1 s; zarn 0.95, mip 0.98
+20:27:00 elapsed 32.6 min
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  11%|#         | 33/311 [00:00<00:00, 299.97it/s]Loading weights:  24%|##4       | 76/311 [00:00<00:00, 354.35it/s]Loading weights:  37%|###6      | 114/311 [00:00<00:00, 360.55it/s]Loading weights:  50%|####9     | 154/311 [00:00<00:00, 371.22it/s]Loading weights:  63%|######3   | 196/311 [00:00<00:00, 374.90it/s]Loading weights:  76%|#######5  | 236/311 [00:00<00:00, 379.42it/s]Loading weights:  88%|########8 | 274/311 [00:00<00:00, 375.92it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 374.09it/s]
+20:27:23   sleep zarn  seed 52: resolved at 60 steps (best wake 1.00, train 1.00, surprise loss 6.61, 19.6 s)
+20:27:48   sleep mip   seed 52: resolved at 80 steps (best wake 0.94, train 1.00, surprise loss 5.37, 23.7 s)
+20:27:59 seed 52: prerequisites {'zarn': 0.9765625, 'mip': 0.9453125}; dovo before short 0.27, test 0.00, long 0.00, long89 0.00
+20:28:32   P   seed 52 round 1: short 0.05, test 0.62, long 0.00, long89 0.00
+20:29:06   P   seed 52 round 2: short 0.06, test 0.78, long 0.00, long89 0.00
+20:29:40   P   seed 52 round 3: short 0.08, test 0.80, long 0.00, long89 0.00
+20:30:13   P   seed 52 round 4: short 0.08, test 0.81, long 0.00, long89 0.00
+20:30:17   P   seed 52 done in 138.3 s; zarn 0.99, mip 0.99
+20:30:51   D   seed 52 round 1: short 0.17, test 0.57, long 0.00, long89 0.00 | own answers wrong 0.94
+20:31:26   D   seed 52 round 2: short 0.05, test 0.45, long 0.00, long89 0.00 | own answers wrong 0.62
+20:32:02   D   seed 52 round 3: short 0.11, test 0.73, long 0.00, long89 0.00 | own answers wrong 0.50
+20:32:38   D   seed 52 round 4: short 0.08, test 0.66, long 0.00, long89 0.00 | own answers wrong 0.62
+20:32:42   D   seed 52 done in 145.0 s; zarn 0.98, mip 0.98
+20:33:17   R   seed 52 round 1: short 0.25, test 0.73, long 0.00, long89 0.00
+20:33:51   R   seed 52 round 2: short 0.69, test 0.83, long 0.00, long89 0.00
+20:34:27   R   seed 52 round 3: short 0.92, test 0.97, long 0.00, long89 0.00
+20:35:03   R   seed 52 round 4: short 0.94, test 0.88, long 0.00, long89 0.00
+20:35:06   R   seed 52 done in 144.5 s; zarn 0.99, mip 0.80
+20:35:46   S   seed 52 round 1: short 0.59, test 0.50, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3], wrong 0.94 vs others 0.95
+20:36:27   S   seed 52 round 2: short 0.94, test 0.77, long 0.00, long89 0.00 | chose lens [2, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.94 vs others 0.42
+20:37:07   S   seed 52 round 3: short 0.97, test 0.88, long 0.00, long89 0.00 | chose lens [2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.69 vs others 0.17
+20:37:47   S   seed 52 round 4: short 0.98, test 0.98, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.44 vs others 0.03
+20:37:50   S   seed 52 done in 163.4 s; zarn 1.00, mip 0.94
+20:38:23   R64 seed 52 round 1: short 0.88, test 0.84, long 0.00, long89 0.00
+20:38:56   R64 seed 52 round 2: short 0.94, test 0.66, long 0.00, long89 0.00
+20:39:29   R64 seed 52 round 3: short 1.00, test 0.99, long 0.00, long89 0.00
+20:40:02   R64 seed 52 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+20:40:06   R64 seed 52 done in 136.0 s; zarn 1.00, mip 1.00
+20:40:46   S64 seed 52 round 1: short 0.95, test 0.86, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 5, 5, 5, 5, 5], wrong 0.88 vs others 0.97
+20:41:26   S64 seed 52 round 2: short 1.00, test 0.90, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.22 vs others 0.00
+20:42:05   S64 seed 52 round 3: short 0.95, test 0.95, long 0.00, long89 0.00 | chose lens [2, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.19 vs others 0.01
+20:42:44   S64 seed 52 round 4: short 0.98, test 0.96, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.17 vs others 0.00
+20:42:48   S64 seed 52 done in 161.6 s; zarn 1.00, mip 0.98
+20:42:48 elapsed 48.4 min
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|9         | 30/311 [00:00<00:00, 292.11it/s]Loading weights:  21%|##        | 65/311 [00:00<00:00, 319.47it/s]Loading weights:  32%|###2      | 100/311 [00:00<00:00, 322.26it/s]Loading weights:  44%|####3     | 136/311 [00:00<00:00, 332.78it/s]Loading weights:  55%|#####4    | 171/311 [00:00<00:00, 337.09it/s]Loading weights:  67%|######7   | 209/311 [00:00<00:00, 345.83it/s]Loading weights:  78%|#######8  | 244/311 [00:00<00:00, 336.71it/s]Loading weights:  90%|######### | 280/311 [00:00<00:00, 337.97it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 340.55it/s]
+20:43:09   sleep zarn  seed 53: resolved at 60 steps (best wake 0.97, train 1.00, surprise loss 6.62, 18.5 s)
+20:43:49   sleep mip   seed 53: resolved at 140 steps (best wake 0.91, train 1.00, surprise loss 5.74, 38.8 s)
+20:43:59 seed 53: prerequisites {'zarn': 0.984375, 'mip': 0.96875}; dovo before short 0.11, test 0.00, long 0.02, long89 0.00
+20:44:33   P   seed 53 round 1: short 0.33, test 0.72, long 0.00, long89 0.00
+20:45:07   P   seed 53 round 2: short 0.16, test 0.80, long 0.00, long89 0.00
+20:45:41   P   seed 53 round 3: short 0.03, test 0.72, long 0.00, long89 0.00
+20:46:14   P   seed 53 round 4: short 0.06, test 0.91, long 0.00, long89 0.00
+20:46:17   P   seed 53 done in 138.7 s; zarn 1.00, mip 0.98
+20:46:56   D   seed 53 round 1: short 0.05, test 0.62, long 0.00, long89 0.00 | own answers wrong 0.94
+20:47:35   D   seed 53 round 2: short 0.06, test 0.84, long 0.00, long89 0.00 | own answers wrong 0.56
+20:48:14   D   seed 53 round 3: short 0.06, test 0.88, long 0.00, long89 0.00 | own answers wrong 0.56
+20:48:51   D   seed 53 round 4: short 0.03, test 0.92, long 0.00, long89 0.00 | own answers wrong 0.56
+20:48:54   D   seed 53 done in 157.0 s; zarn 0.99, mip 0.56
+20:49:31   R   seed 53 round 1: short 0.91, test 0.73, long 0.00, long89 0.00
+20:50:06   R   seed 53 round 2: short 0.97, test 0.91, long 0.00, long89 0.00
+20:50:44   R   seed 53 round 3: short 1.00, test 0.84, long 0.00, long89 0.00
+20:51:20   R   seed 53 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+20:51:23   R   seed 53 done in 148.7 s; zarn 1.00, mip 1.00
+20:52:05   S   seed 53 round 1: short 0.58, test 0.70, long 0.00, long89 0.00 | chose lens [2, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.88 vs others 0.96
+20:52:44   S   seed 53 round 2: short 0.81, test 0.86, long 0.00, long89 0.00 | chose lens [2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5], wrong 0.69 vs others 0.30
+20:53:25   S   seed 53 round 3: short 0.98, test 0.95, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 5, 5], wrong 0.56 vs others 0.09
+20:54:05   S   seed 53 round 4: short 1.00, test 0.99, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 4, 5, 5, 5, 5], wrong 0.19 vs others 0.00
+20:54:09   S   seed 53 done in 165.5 s; zarn 1.00, mip 0.98
+20:54:43   R64 seed 53 round 1: short 0.97, test 0.84, long 0.00, long89 0.00
+20:55:19   R64 seed 53 round 2: short 0.91, test 0.93, long 0.00, long89 0.00
+20:55:52   R64 seed 53 round 3: short 1.00, test 0.99, long 0.00, long89 0.00
+20:56:25   R64 seed 53 round 4: short 1.00, test 0.99, long 0.00, long89 0.00
+20:56:29   R64 seed 53 done in 140.2 s; zarn 1.00, mip 0.97
+20:57:08   S64 seed 53 round 1: short 0.78, test 0.71, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.92 vs others 0.97
+20:57:46   S64 seed 53 round 2: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.48 vs others 0.11
+20:58:25   S64 seed 53 round 3: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.00 vs others 0.00
+20:59:05   S64 seed 53 round 4: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.00 vs others 0.00
+20:59:09   S64 seed 53 done in 159.7 s; zarn 1.00, mip 0.98
+20:59:09 elapsed 64.8 min
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  14%|#3        | 42/311 [00:00<00:00, 410.68it/s]Loading weights:  27%|##7       | 84/311 [00:00<00:00, 376.37it/s]Loading weights:  39%|###9      | 122/311 [00:00<00:00, 372.95it/s]Loading weights:  51%|#####1    | 160/311 [00:00<00:00, 360.71it/s]Loading weights:  64%|######3   | 198/311 [00:00<00:00, 355.22it/s]Loading weights:  76%|#######6  | 237/311 [00:00<00:00, 359.04it/s]Loading weights:  89%|########8 | 276/311 [00:00<00:00, 356.30it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 370.55it/s]
+20:59:43   sleep zarn  seed 54: resolved at 120 steps (best wake 0.97, train 1.00, surprise loss 6.52, 30.9 s)
+21:00:04   sleep mip   seed 54: resolved at 60 steps (best wake 1.00, train 1.00, surprise loss 5.36, 20.3 s)
+21:00:14 seed 54: prerequisites {'zarn': 0.9921875, 'mip': 0.9609375}; dovo before short 0.06, test 0.00, long 0.00, long89 0.00
+21:00:49   P   seed 54 round 1: short 0.09, test 0.65, long 0.00, long89 0.00
+21:01:24   P   seed 54 round 2: short 0.09, test 0.64, long 0.00, long89 0.00
+21:01:59   P   seed 54 round 3: short 0.08, test 0.65, long 0.00, long89 0.00
+21:02:35   P   seed 54 round 4: short 0.08, test 0.67, long 0.00, long89 0.00
+21:02:39   P   seed 54 done in 144.9 s; zarn 1.00, mip 0.97
+21:03:18   D   seed 54 round 1: short 0.06, test 0.26, long 0.00, long89 0.00 | own answers wrong 1.00
+21:03:55   D   seed 54 round 2: short 0.08, test 0.36, long 0.00, long89 0.00 | own answers wrong 0.75
+21:04:34   D   seed 54 round 3: short 0.02, test 0.49, long 0.00, long89 0.00 | own answers wrong 0.81
+21:05:16   D   seed 54 round 4: short 0.00, test 0.49, long 0.00, long89 0.00 | own answers wrong 0.69
+21:05:20   D   seed 54 done in 160.9 s; zarn 1.00, mip 0.95
+21:05:59   R   seed 54 round 1: short 0.16, test 0.28, long 0.00, long89 0.00
+21:06:36   R   seed 54 round 2: short 0.72, test 0.80, long 0.00, long89 0.00
+21:07:10   R   seed 54 round 3: short 1.00, test 0.91, long 0.00, long89 0.00
+21:07:45   R   seed 54 round 4: short 1.00, test 0.92, long 0.00, long89 0.00
+21:07:48   R   seed 54 done in 148.7 s; zarn 1.00, mip 0.94
+21:08:29   S   seed 54 round 1: short 0.53, test 0.38, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 4, 5], wrong 0.94 vs others 0.98
+21:09:11   S   seed 54 round 2: short 0.94, test 0.70, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5], wrong 0.81 vs others 0.51
+21:09:57   S   seed 54 round 3: short 0.39, test 0.48, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5], wrong 0.69 vs others 0.13
+21:10:42   S   seed 54 round 4: short 0.95, test 0.89, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5], wrong 0.75 vs others 0.51
+21:10:46   S   seed 54 done in 177.5 s; zarn 0.99, mip 0.20
+21:11:21   R64 seed 54 round 1: short 0.91, test 0.68, long 0.00, long89 0.00
+21:11:56   R64 seed 54 round 2: short 0.97, test 0.93, long 0.00, long89 0.00
+21:12:31   R64 seed 54 round 3: short 1.00, test 0.99, long 0.00, long89 0.00
+21:13:05   R64 seed 54 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+21:13:09   R64 seed 54 done in 142.8 s; zarn 1.00, mip 0.98
+21:13:48   S64 seed 54 round 1: short 0.84, test 0.80, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.98 vs others 0.98
+21:14:27   S64 seed 54 round 2: short 0.98, test 0.95, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.64 vs others 0.10
+21:15:09   S64 seed 54 round 3: short 1.00, test 0.96, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.20 vs others 0.00
+21:15:49   S64 seed 54 round 4: short 1.00, test 0.89, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.02 vs others 0.00
+21:15:53   S64 seed 54 done in 163.7 s; zarn 0.98, mip 0.56
+21:15:53 elapsed 81.5 min

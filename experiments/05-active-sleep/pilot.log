@@ -1,0 +1,35 @@
+19:38:03 GPU NVIDIA GeForce RTX 3080, free VRAM 9.5 of 10.7 GB; mode pilot
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  18%|#7        | 55/311 [00:00<00:00, 532.14it/s]Loading weights:  35%|###5      | 109/311 [00:00<00:00, 473.86it/s]Loading weights:  50%|#####     | 157/311 [00:00<00:00, 413.49it/s]Loading weights:  64%|######4   | 200/311 [00:00<00:00, 390.36it/s]Loading weights:  77%|#######7  | 240/311 [00:00<00:00, 386.13it/s]Loading weights:  90%|########9 | 279/311 [00:00<00:00, 376.67it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 405.04it/s]
+19:38:30   sleep zarn  seed 59: resolved at 60 steps (best wake 0.94, train 1.00, surprise loss 6.47, 19.6 s)
+19:39:02   sleep mip   seed 59: resolved at 100 steps (best wake 0.91, train 1.00, surprise loss 4.88, 31.1 s)
+19:39:13 seed 59: prerequisites {'zarn': 1.0, 'mip': 0.9140625}; dovo before short 0.06, test 0.00, long 0.05, long89 0.00
+19:39:45   P   seed 59 round 1: short 0.06, test 0.87, long 0.00, long89 0.00
+19:40:20   P   seed 59 round 2: short 0.05, test 0.91, long 0.00, long89 0.00
+19:40:54   P   seed 59 round 3: short 0.06, test 0.91, long 0.00, long89 0.00
+19:41:31   P   seed 59 round 4: short 0.05, test 0.91, long 0.00, long89 0.00
+19:41:34   P   seed 59 done in 141.7 s; zarn 1.00, mip 0.98
+19:42:09   D   seed 59 round 1: short 0.05, test 0.86, long 0.00, long89 0.00 | own answers wrong 1.00
+19:42:46   D   seed 59 round 2: short 0.02, test 0.95, long 0.00, long89 0.00 | own answers wrong 0.56
+19:43:20   D   seed 59 round 3: short 0.03, test 0.93, long 0.00, long89 0.00 | own answers wrong 0.44
+19:43:54   D   seed 59 round 4: short 0.03, test 0.95, long 0.00, long89 0.00 | own answers wrong 0.44
+19:43:57   D   seed 59 done in 143.0 s; zarn 0.99, mip 0.99
+19:44:30   R   seed 59 round 1: short 0.55, test 0.78, long 0.00, long89 0.00
+19:45:07   R   seed 59 round 2: short 0.30, test 0.86, long 0.00, long89 0.00
+19:45:40   R   seed 59 round 3: short 0.77, test 0.88, long 0.00, long89 0.00
+19:46:13   R   seed 59 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+19:46:17   R   seed 59 done in 139.4 s; zarn 1.00, mip 1.00
+19:46:56   S   seed 59 round 1: short 0.69, test 0.62, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3], wrong 0.94 vs others 0.97
+19:47:37   S   seed 59 round 2: short 0.91, test 0.95, long 0.00, long89 0.00 | chose lens [3, 3, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 1.00 vs others 0.31
+19:48:16   S   seed 59 round 3: short 0.98, test 0.97, long 0.00, long89 0.00 | chose lens [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5], wrong 0.44 vs others 0.01
+19:48:56   S   seed 59 round 4: short 1.00, test 1.00, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 5, 5, 5], wrong 0.31 vs others 0.00
+19:48:59   S   seed 59 done in 162.7 s; zarn 0.99, mip 1.00
+19:49:33   R64 seed 59 round 1: short 0.94, test 0.88, long 0.00, long89 0.00
+19:50:07   R64 seed 59 round 2: short 0.78, test 0.97, long 0.00, long89 0.00
+19:50:40   R64 seed 59 round 3: short 1.00, test 1.00, long 0.00, long89 0.00
+19:51:14   R64 seed 59 round 4: short 1.00, test 1.00, long 0.00, long89 0.00
+19:51:17   R64 seed 59 done in 137.6 s; zarn 1.00, mip 1.00
+19:51:57   S64 seed 59 round 1: short 0.95, test 0.84, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5], wrong 0.92 vs others 0.98
+19:52:37   S64 seed 59 round 2: short 0.94, test 0.85, long 0.00, long89 0.00 | chose lens [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.33 vs others 0.03
+19:53:17   S64 seed 59 round 3: short 0.88, test 0.90, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.39 vs others 0.01
+19:53:57   S64 seed 59 round 4: short 1.00, test 0.99, long 0.00, long89 0.00 | chose lens [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], wrong 0.47 vs others 0.01
+19:54:00   S64 seed 59 done in 163.1 s; zarn 1.00, mip 1.00

@@ -1,0 +1,49 @@
+{
+ "settings": {
+  "steps_per_round": 150,
+  "rounds": 4,
+  "n_candidates": 256,
+  "cand_lens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "checks_per_round": 16,
+  "checks_per_round_big": 64,
+  "practice_frac": 0.5,
+  "n_short": 64,
+  "short_lens": [
+   2,
+   3
+  ],
+  "seeds": [
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "pilot_seed": 59,
+  "arms": [
+   "P",
+   "D",
+   "R",
+   "S"
+  ],
+  "arms_big": [
+   "R64",
+   "S64"
+  ],
+  "max_train_words": 5
+ },
+ "frozen_at": "2026-12-18 19:56 UK, after pilot seed 59 (all six arms ran; 16 min per seed on the RTX 3080). Nothing changed from the defaults written before the pilot.",
+ "world": "experiment 01's frozen config (world01.json) and recipe (sleeplib.py = 01's run.py, unchanged): Qwen3-0.6B, LoRA r16, lr 2e-4, batch 8 (P: 6 drip + 2 replay; D/R/S: 3 drip + 1 replay + 4 practice).",
+ "choices_not_in_brief": [
+  "D and R take the same random 16 (or 64) candidates per seed and round; every arm sees the same 256 candidates per round",
+  "S confidence = mean log-probability per token of its greedy output including the end token, computed by a forward pass",
+  "D trains on its own output up to its answer line; a pool item with a line of 6+ colour words would be refused (counted)",
+  "candidates exclude every test set of every layer (zarn, mip, dovo; all lengths)",
+  "each arm: a fresh AdamW at the start of dovo, kept across the 4 rounds"
+ ]
+}
