@@ -136,3 +136,16 @@ done a05-more 00:48:20
 03:41:51 explore r2-a06-countdown: seeds [13, 14] arms ['A']
 03:41:51 arm A seed 13
 Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  18%|#8        | 57/311 [00:00<00:00, 547.28it/s]Loading weights:  36%|###6      | 112/311 [00:00<00:00, 462.90it/s]Loading weights:  51%|#####1    | 160/311 [00:00<00:00, 417.78it/s]Loading weights:  65%|######5   | 203/311 [00:00<00:00, 396.04it/s]Loading weights:  78%|#######8  | 244/311 [00:00<00:00, 395.66it/s]Loading weights:  91%|#########1| 284/311 [00:00<00:00, 386.27it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 415.98it/s]
+03:44:23   sleep zarn  seed 13: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.36, checks 0, 132.0 s)
+03:46:50   sleep mip   seed 13: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.91, checks 0, 127.4 s)
+03:51:25   sleep dovo  seed 13: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.42, checks 0, 178.5 s)
+03:54:55   final A seed 13: dovo 0.99 / 6-7 0.83 / 8-9 0.11; mip 0.99 / 6-7 0.72
+03:54:55 elapsed 13.1 min
+03:54:55 arm A seed 14
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   9%|9         | 28/311 [00:00<00:01, 267.77it/s]Loading weights:  22%|##1       | 67/311 [00:00<00:00, 338.31it/s]Loading weights:  34%|###4      | 107/311 [00:00<00:00, 362.00it/s]Loading weights:  46%|####6     | 144/311 [00:00<00:00, 359.47it/s]Loading weights:  60%|#####9    | 186/311 [00:00<00:00, 374.45it/s]Loading weights:  72%|#######2  | 225/311 [00:00<00:00, 368.56it/s]Loading weights:  85%|########5 | 265/311 [00:00<00:00, 371.21it/s]Loading weights:  98%|#########8| 306/311 [00:00<00:00, 382.29it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 373.36it/s]
+03:57:09   sleep zarn  seed 14: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.50, checks 0, 120.4 s)
+03:59:40   sleep mip   seed 14: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.97, checks 0, 128.6 s)
+04:04:14   sleep dovo  seed 14: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.47, checks 0, 180.0 s)
+04:07:52   final A seed 14: dovo 1.00 / 6-7 0.67 / 8-9 0.41; mip 0.98 / 6-7 0.53
+04:07:52 elapsed 26.0 min
+done r2-a06 04:07:53

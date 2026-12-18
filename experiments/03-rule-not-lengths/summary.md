@@ -18,6 +18,8 @@
 | a05-numbered-600 | A | 12 | 1.00 | 0.88 | 0.52 | 1.00 | 0.92 | zarn 580, mip 580, dovo 580 | 0 |
 | a05-numbered-600 | A | 13 | 1.00 | 0.70 | 0.47 | 1.00 | 0.75 | zarn 580, mip 580, dovo 580 | 0 |
 | a05-numbered-600 | A | 14 | 1.00 | 0.91 | 0.64 | 1.00 | 0.94 | zarn 580, mip 580, dovo 580 | 0 |
+| r2-a06-countdown | A | 13 | 0.99 | 0.83 | 0.11 | 0.99 | 0.72 | zarn 580, mip 580, dovo 580 | 0 |
+| r2-a06-countdown | A | 14 | 1.00 | 0.67 | 0.41 | 0.98 | 0.53 | zarn 580, mip 580, dovo 580 | 0 |
 
 ## ablate
 
@@ -48,3 +50,18 @@
 | round1 | C | 22 | 1.00 | 0.78 | 0.11 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
 | round1 | C | 23 | 0.98 | 0.80 | 0.42 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
 | round1 | C | 24 | 0.99 | 0.80 | 0.14 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
+| round2 | A | 30 | 0.99 | 0.84 | 0.34 | 0.99 | 0.56 | zarn 580, mip 580, dovo 580 | 0 |
+| round2 | A | 31 | 1.00 | 0.97 | 0.59 | 0.98 | 0.88 | zarn 580, mip 580, dovo 580 | 0 |
+| round2 | A | 32 | 1.00 | 0.97 | 0.36 | 1.00 | 0.83 | zarn 580, mip 580, dovo 580 | 0 |
+| round2 | A | 33 | 1.00 | 0.91 | 0.55 | 0.99 | 0.70 | zarn 580, mip 580, dovo 580 | 0 |
+| round2 | A | 34 | 1.00 | 0.89 | 0.47 | 1.00 | 0.86 | zarn 580, mip 580, dovo 580 | 0 |
+| round2 | B | 30 | 0.98 | 0.78 | 0.48 | nan | nan | dovo 580 | 0 |
+| round2 | B | 31 | 0.98 | 0.66 | 0.12 | nan | nan | dovo 580 | 0 |
+| round2 | B | 32 | 1.00 | 0.86 | 0.30 | nan | nan | dovo 580 | 0 |
+| round2 | B | 33 | 0.95 | 0.67 | 0.03 | nan | nan | dovo 580 | 0 |
+| round2 | B | 34 | 1.00 | 0.83 | 0.42 | nan | nan | dovo 580 | 0 |
+| round2 | C | 30 | 0.99 | 0.88 | 0.45 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
+| round2 | C | 31 | 0.99 | 0.62 | 0.27 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
+| round2 | C | 32 | 0.99 | 0.83 | 0.38 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
+| round2 | C | 33 | 1.00 | 0.70 | 0.42 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |
+| round2 | C | 34 | 1.00 | 0.92 | 0.42 | nan | nan | kesh 580, lub 580, dovo 580 | 0 |

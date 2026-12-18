@@ -90,4 +90,25 @@ Budget for this round: the same as round 1 (12 attempts or 3 hours of exploring)
 
 **Changed:** as a05 (the frozen recipe), plus one extra working line before each reversal. The line holds only the position numbers, counting down, for example `back: 8 7 6 5 4 3`. The reversal line (`mip:`) then writes the words in that order.
 **Why:** the reversal is still where long inputs break (seed 23 above). Counting down a list of plain numbers is a simpler step than reversing words, many of which repeat. Once the numbers are written out, the reversal becomes a look-up for each number. No colour words are added, so the 6-word rule is untouched. Screened on seeds 13 and 14, as a05 was.
-**Result:** _pending_
+**Result (seeds 13, 14):** `dovo` 99% and 100% at 4–5 words; 6–7 words **83% and 67%** (a05: 70% and 91%); 8–9 words 11% and 41% (a05: 47% and 64%). `mip` at 6–7: 72% and 53% (a05: 75% and 94%). The countdown fixed the skipped-number error but brought a new one. The model often does not stop counting at the first word's number: it starts at 2 and counts `8 7 6 5 4 3 2 1`, or runs on to 0. It then adds an extra word to the reversal. Some plain mapping slips remain as before. Not better than a05, and worse at 8–9 words.
+
+## End of round 2 exploring (04:08, one attempt)
+
+No round-2 attempt beat the frozen recipe. The remaining errors are scattered copying slips, and the seed-to-seed spread (66–100% for one recipe) is larger than any gain two screening seeds could show. So round 2 stops here. `config.json` stays as frozen at 00:49 (a05), unchanged. The single round-2 confirmation runs that same recipe on seeds 30–34, arms A, B and C. This is a second, independent reading of the round-1 result, not a test of a new recipe.
+
+
+## Confirmation, round 2 (seeds 30–34, the same frozen a05): goal met
+
+`dovo` at 6–7 words, seeds 30 / 31 / 32 / 33 / 34:
+- **A in order:** 84, 97, 97, 91, 89. 5 of 5 at or above 70%, and 99–100% at 4–5 words. **The goal is met in round 2.**
+- B cold: 78, 66, 86, 67, 83 (3 of 5).
+- C unrelated warm-up: 88, 62, 83, 70, 92 (4 of 5).
+
+At 8–9 words: A 34, 59, 36, 55, 47; B 48, 12, 30, 3, 42; C 45, 27, 38, 42, 42.
+
+The recipe was the same as in round 1, so the two rounds differ only in their seeds. Over all 10 confirmation seeds, at 6–7 words:
+- A passes on 7 of 10 (mean 81%);
+- B passes on 7 of 10 (mean 76%);
+- C passes on 9 of 10 (mean 79%).
+
+The arms are within a few points of each other, and the spread between seeds is much larger than the spread between arms.

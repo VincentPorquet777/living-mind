@@ -1,0 +1,97 @@
+04:08:27 confirm round2: seeds [30, 31, 32, 33, 34] arms ['A', 'B', 'C']
+04:08:27 arm A seed 30
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  17%|#7        | 53/311 [00:00<00:00, 521.93it/s]Loading weights:  34%|###4      | 106/311 [00:00<00:00, 416.74it/s]Loading weights:  48%|####7     | 149/311 [00:00<00:00, 400.44it/s]Loading weights:  61%|######1   | 190/311 [00:00<00:00, 391.26it/s]Loading weights:  74%|#######3  | 230/311 [00:00<00:00, 387.77it/s]Loading weights:  86%|########6 | 269/311 [00:00<00:00, 361.48it/s]Loading weights:  98%|#########8| 306/311 [00:00<00:00, 346.01it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 379.86it/s]
+04:10:53   sleep zarn  seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.54, checks 0, 126.9 s)
+04:13:21   sleep mip   seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.67, checks 0, 129.6 s)
+04:17:16   sleep dovo  seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.63, checks 0, 150.7 s)
+04:20:12   final A seed 30: dovo 0.99 / 6-7 0.84 / 8-9 0.34; mip 0.99 / 6-7 0.56
+04:20:12 elapsed 11.7 min
+04:20:12 arm B seed 30
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|9         | 31/311 [00:00<00:00, 307.64it/s]Loading weights:  21%|##        | 65/311 [00:00<00:00, 321.09it/s]Loading weights:  35%|###5      | 110/311 [00:00<00:00, 372.57it/s]Loading weights:  48%|####7     | 148/311 [00:00<00:00, 365.44it/s]Loading weights:  60%|######    | 188/311 [00:00<00:00, 370.94it/s]Loading weights:  73%|#######2  | 226/311 [00:00<00:00, 343.29it/s]Loading weights:  84%|########3 | 261/311 [00:00<00:00, 340.15it/s]Loading weights:  95%|#########5| 296/311 [00:00<00:00, 333.28it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 348.72it/s]
+04:23:22   sleep dovo  seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.01, checks 0, 163.0 s)
+04:25:19   final B seed 30: dovo 0.98 / 6-7 0.78 / 8-9 0.48
+04:25:19 elapsed 16.9 min
+04:25:19 arm C seed 30
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  15%|#5        | 47/311 [00:00<00:00, 467.45it/s]Loading weights:  30%|###       | 94/311 [00:00<00:00, 452.83it/s]Loading weights:  45%|####5     | 140/311 [00:00<00:00, 455.78it/s]Loading weights:  60%|#####9    | 186/311 [00:00<00:00, 454.65it/s]Loading weights:  75%|#######4  | 232/311 [00:00<00:00, 449.25it/s]Loading weights:  90%|######### | 280/311 [00:00<00:00, 455.55it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 464.53it/s]
+04:27:36   sleep kesh  seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.50, checks 0, 121.7 s)
+04:29:50   sleep lub   seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.54, checks 0, 117.9 s)
+04:33:45   sleep dovo  seed 30: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.97, checks 0, 149.2 s)
+04:35:43   final C seed 30: dovo 0.99 / 6-7 0.88 / 8-9 0.45
+04:35:43 elapsed 27.3 min
+04:35:43 arm A seed 31
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   8%|7         | 24/311 [00:00<00:01, 233.98it/s]Loading weights:  21%|##        | 64/311 [00:00<00:00, 311.54it/s]Loading weights:  34%|###3      | 105/311 [00:00<00:00, 350.13it/s]Loading weights:  47%|####6     | 145/311 [00:00<00:00, 362.51it/s]Loading weights:  60%|#####9    | 186/311 [00:00<00:00, 361.99it/s]Loading weights:  74%|#######3  | 229/311 [00:00<00:00, 383.14it/s]Loading weights:  86%|########6 | 268/311 [00:00<00:00, 378.70it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 371.08it/s]
+04:38:00   sleep zarn  seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.38, checks 0, 122.6 s)
+04:40:24   sleep mip   seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.61, checks 0, 126.2 s)
+04:44:15   sleep dovo  seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.43, checks 0, 146.9 s)
+04:47:14   final A seed 31: dovo 1.00 / 6-7 0.97 / 8-9 0.59; mip 0.98 / 6-7 0.88
+04:47:14 elapsed 38.8 min
+04:47:14 arm B seed 31
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  15%|#4        | 46/311 [00:00<00:00, 457.59it/s]Loading weights:  30%|##9       | 92/311 [00:00<00:00, 448.40it/s]Loading weights:  44%|####4     | 137/311 [00:00<00:00, 432.24it/s]Loading weights:  58%|#####8    | 181/311 [00:00<00:00, 419.90it/s]Loading weights:  73%|#######2  | 227/311 [00:00<00:00, 415.53it/s]Loading weights:  88%|########7 | 273/311 [00:00<00:00, 424.79it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 438.46it/s]
+04:50:11   sleep dovo  seed 31: resolved at 580 steps (best wake 0.97, train 1.00, surprise loss 2.13, checks 0, 152.6 s)
+04:52:08   final B seed 31: dovo 0.98 / 6-7 0.66 / 8-9 0.12
+04:52:08 elapsed 43.7 min
+04:52:08 arm C seed 31
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  11%|#         | 34/311 [00:00<00:00, 329.69it/s]Loading weights:  25%|##5       | 79/311 [00:00<00:00, 395.42it/s]Loading weights:  39%|###9      | 122/311 [00:00<00:00, 403.67it/s]Loading weights:  54%|#####4    | 169/311 [00:00<00:00, 421.23it/s]Loading weights:  69%|######9   | 215/311 [00:00<00:00, 431.90it/s]Loading weights:  84%|########3 | 261/311 [00:00<00:00, 441.06it/s]Loading weights:  98%|#########8| 306/311 [00:00<00:00, 442.84it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 432.65it/s]
+04:54:31   sleep kesh  seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.46, checks 0, 127.9 s)
+04:56:46   sleep lub   seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.41, checks 0, 119.7 s)
+05:00:42   sleep dovo  seed 31: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.23, checks 0, 149.2 s)
+05:02:44   final C seed 31: dovo 0.99 / 6-7 0.62 / 8-9 0.27
+05:02:44 elapsed 54.3 min
+05:02:44 arm A seed 32
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  16%|#5        | 49/311 [00:00<00:00, 480.32it/s]Loading weights:  32%|###1      | 98/311 [00:00<00:00, 483.55it/s]Loading weights:  48%|####7     | 148/311 [00:00<00:00, 474.85it/s]Loading weights:  63%|######3   | 196/311 [00:00<00:00, 464.21it/s]Loading weights:  78%|#######8  | 243/311 [00:00<00:00, 446.56it/s]Loading weights:  94%|#########3| 291/311 [00:00<00:00, 456.58it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 466.54it/s]
+05:05:01   sleep zarn  seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.34, checks 0, 123.0 s)
+05:07:26   sleep mip   seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.47, checks 0, 127.3 s)
+05:11:18   sleep dovo  seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.45, checks 0, 146.0 s)
+05:14:19   final A seed 32: dovo 1.00 / 6-7 0.97 / 8-9 0.36; mip 1.00 / 6-7 0.83
+05:14:19 elapsed 65.9 min
+05:14:19 arm B seed 32
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  14%|#4        | 44/311 [00:00<00:00, 431.65it/s]Loading weights:  29%|##8       | 89/311 [00:00<00:00, 435.84it/s]Loading weights:  44%|####4     | 137/311 [00:00<00:00, 443.40it/s]Loading weights:  60%|######    | 187/311 [00:00<00:00, 464.27it/s]Loading weights:  75%|#######5  | 234/311 [00:00<00:00, 455.94it/s]Loading weights:  90%|######### | 281/311 [00:00<00:00, 449.37it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 460.62it/s]
+05:17:27   sleep dovo  seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.98, checks 0, 162.1 s)
+05:19:30   final B seed 32: dovo 1.00 / 6-7 0.86 / 8-9 0.30
+05:19:30 elapsed 71.0 min
+05:19:30 arm C seed 32
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|#         | 32/311 [00:00<00:00, 283.34it/s]Loading weights:  24%|##4       | 75/311 [00:00<00:00, 355.21it/s]Loading weights:  39%|###8      | 120/311 [00:00<00:00, 388.86it/s]Loading weights:  51%|#####1    | 160/311 [00:00<00:00, 391.92it/s]Loading weights:  64%|######4   | 200/311 [00:00<00:00, 392.71it/s]Loading weights:  78%|#######8  | 243/311 [00:00<00:00, 397.42it/s]Loading weights:  91%|#########1| 284/311 [00:00<00:00, 398.94it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 396.20it/s]
+05:21:49   sleep kesh  seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.40, checks 0, 124.7 s)
+05:24:14   sleep lub   seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.44, checks 0, 128.1 s)
+05:28:11   sleep dovo  seed 32: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.12, checks 0, 149.2 s)
+05:30:10   final C seed 32: dovo 0.99 / 6-7 0.83 / 8-9 0.38
+05:30:10 elapsed 81.7 min
+05:30:10 arm A seed 33
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   9%|8         | 27/311 [00:00<00:01, 264.54it/s]Loading weights:  21%|##        | 65/311 [00:00<00:00, 322.37it/s]Loading weights:  32%|###2      | 100/311 [00:00<00:00, 334.68it/s]Loading weights:  44%|####4     | 138/311 [00:00<00:00, 351.58it/s]Loading weights:  57%|#####6    | 177/311 [00:00<00:00, 353.23it/s]Loading weights:  69%|######9   | 215/311 [00:00<00:00, 360.80it/s]Loading weights:  82%|########1 | 254/311 [00:00<00:00, 360.25it/s]Loading weights:  94%|#########3| 291/311 [00:00<00:00, 361.59it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 359.98it/s]
+05:32:34   sleep zarn  seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.43, checks 0, 127.6 s)
+05:35:12   sleep mip   seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.58, checks 0, 139.9 s)
+05:39:27   sleep dovo  seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.44, checks 0, 168.0 s)
+05:42:26   final A seed 33: dovo 1.00 / 6-7 0.91 / 8-9 0.55; mip 0.99 / 6-7 0.70
+05:42:26 elapsed 94.0 min
+05:42:26 arm B seed 33
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   6%|6         | 20/311 [00:00<00:01, 195.00it/s]Loading weights:  21%|##        | 64/311 [00:00<00:00, 335.26it/s]Loading weights:  32%|###2      | 101/311 [00:00<00:00, 340.90it/s]Loading weights:  44%|####3     | 136/311 [00:00<00:00, 312.42it/s]Loading weights:  54%|#####4    | 168/311 [00:00<00:00, 296.61it/s]Loading weights:  64%|######3   | 198/311 [00:00<00:00, 272.79it/s]Loading weights:  74%|#######3  | 229/311 [00:00<00:00, 274.34it/s]Loading weights:  85%|########5 | 265/311 [00:00<00:00, 296.80it/s]Loading weights:  96%|#########5| 298/311 [00:01<00:00, 305.25it/s]Loading weights: 100%|##########| 311/311 [00:01<00:00, 306.39it/s]
+05:45:36   sleep dovo  seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.00, checks 0, 163.2 s)
+05:47:47   final B seed 33: dovo 0.95 / 6-7 0.67 / 8-9 0.03
+05:47:47 elapsed 99.3 min
+05:47:47 arm C seed 33
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  14%|#3        | 43/311 [00:00<00:00, 395.06it/s]Loading weights:  28%|##7       | 87/311 [00:00<00:00, 409.96it/s]Loading weights:  42%|####2     | 131/311 [00:00<00:00, 410.46it/s]Loading weights:  56%|#####6    | 175/311 [00:00<00:00, 417.58it/s]Loading weights:  70%|######9   | 217/311 [00:00<00:00, 393.65it/s]Loading weights:  83%|########2 | 257/311 [00:00<00:00, 373.99it/s]Loading weights:  95%|#########4| 295/311 [00:00<00:00, 369.66it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 388.10it/s]
+05:50:07   sleep kesh  seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.47, checks 0, 124.3 s)
+05:52:25   sleep lub   seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.38, checks 0, 121.8 s)
+05:56:25   sleep dovo  seed 33: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.43, checks 0, 153.8 s)
+05:58:13   final C seed 33: dovo 1.00 / 6-7 0.70 / 8-9 0.42
+05:58:13 elapsed 109.8 min
+05:58:13 arm A seed 34
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  11%|#         | 34/311 [00:00<00:00, 319.07it/s]Loading weights:  23%|##2       | 70/311 [00:00<00:00, 338.41it/s]Loading weights:  33%|###3      | 104/311 [00:00<00:00, 333.12it/s]Loading weights:  44%|####4     | 138/311 [00:00<00:00, 319.94it/s]Loading weights:  55%|#####4    | 171/311 [00:00<00:00, 308.52it/s]Loading weights:  65%|######4   | 202/311 [00:00<00:00, 280.66it/s]Loading weights:  76%|#######5  | 235/311 [00:00<00:00, 291.96it/s]Loading weights:  87%|########6 | 270/311 [00:00<00:00, 307.54it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 319.48it/s]
+06:00:34   sleep zarn  seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.47, checks 0, 124.9 s)
+06:03:04   sleep mip   seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.57, checks 0, 131.1 s)
+06:07:12   sleep dovo  seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 0.52, checks 0, 159.6 s)
+06:10:14   final A seed 34: dovo 1.00 / 6-7 0.89 / 8-9 0.47; mip 1.00 / 6-7 0.86
+06:10:14 elapsed 121.8 min
+06:10:14 arm B seed 34
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  14%|#3        | 42/311 [00:00<00:00, 364.70it/s]Loading weights:  27%|##7       | 85/311 [00:00<00:00, 400.31it/s]Loading weights:  41%|####      | 126/311 [00:00<00:00, 355.23it/s]Loading weights:  52%|#####2    | 163/311 [00:00<00:00, 321.08it/s]Loading weights:  63%|######3   | 196/311 [00:00<00:00, 302.31it/s]Loading weights:  73%|#######2  | 227/311 [00:00<00:00, 290.19it/s]Loading weights:  85%|########4 | 263/311 [00:00<00:00, 301.33it/s]Loading weights:  96%|#########6| 300/311 [00:00<00:00, 320.20it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 328.88it/s]
+06:13:31   sleep dovo  seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.11, checks 0, 169.4 s)
+06:15:37   final B seed 34: dovo 1.00 / 6-7 0.83 / 8-9 0.42
+06:15:38 elapsed 127.2 min
+06:15:38 arm C seed 34
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|#         | 32/311 [00:00<00:00, 296.20it/s]Loading weights:  24%|##4       | 75/311 [00:00<00:00, 362.81it/s]Loading weights:  36%|###6      | 112/311 [00:00<00:00, 363.19it/s]Loading weights:  48%|####7     | 149/311 [00:00<00:00, 358.05it/s]Loading weights:  60%|######    | 187/311 [00:00<00:00, 362.35it/s]Loading weights:  72%|#######2  | 224/311 [00:00<00:00, 357.14it/s]Loading weights:  84%|########3 | 260/311 [00:00<00:00, 355.75it/s]Loading weights:  95%|#########5| 296/311 [00:00<00:00, 345.25it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 357.33it/s]
+06:17:58   sleep kesh  seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.61, checks 0, 125.4 s)
+06:20:17   sleep lub   seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 1.27, checks 0, 122.7 s)
+06:24:28   sleep dovo  seed 34: resolved at 580 steps (best wake 1.00, train 1.00, surprise loss 2.05, checks 0, 161.2 s)
+06:26:31   final C seed 34: dovo 1.00 / 6-7 0.92 / 8-9 0.42
+06:26:31 elapsed 138.1 min
+done confirm2 06:26:32
