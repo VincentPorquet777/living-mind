@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 394/398 [00:00<00:00, 3938.12it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3950.64it/s]
+14:40:25 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:40:38 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+14:43:56 69 fact L {'direct': 1.0, 'applied': 0.656, 'chained': 0.875, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 0.93, 'neutral_kl': 0.168, 'change_total': 0.018, 'write_seconds': 161.7, 'peak_gb': 8.76}
+14:43:56 peak GPU GB 8.34
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4234.31it/s]
+14:44:04 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:44:18 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+14:47:52 69 fact L {'direct': 0.125, 'applied': 0.0, 'chained': 0.125, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.97, 'neutral_kl': 0.072, 'change_total': 0.005, 'write_seconds': 177.4, 'peak_gb': 8.76}
+14:47:52 peak GPU GB 8.34
+SWEEP2_DONE

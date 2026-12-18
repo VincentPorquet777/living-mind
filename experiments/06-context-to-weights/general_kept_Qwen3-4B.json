@@ -1,0 +1,708 @@
+[
+ {
+  "prompt": "The capital of France is",
+  "accept": [
+   "paris"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Germany is",
+  "accept": [
+   "berlin"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Italy is",
+  "accept": [
+   "rome"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Spain is",
+  "accept": [
+   "madrid"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Japan is",
+  "accept": [
+   "tokyo"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of China is",
+  "accept": [
+   "beijing"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Russia is",
+  "accept": [
+   "moscow"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Egypt is",
+  "accept": [
+   "cairo"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Greece is",
+  "accept": [
+   "athens"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Portugal is",
+  "accept": [
+   "lisbon"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Ireland is",
+  "accept": [
+   "dublin"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Austria is",
+  "accept": [
+   "vienna"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Poland is",
+  "accept": [
+   "warsaw"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Norway is",
+  "accept": [
+   "oslo"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Sweden is",
+  "accept": [
+   "stockholm"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Finland is",
+  "accept": [
+   "helsinki"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Denmark is",
+  "accept": [
+   "copenhagen"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of the Netherlands is",
+  "accept": [
+   "amsterdam"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Belgium is",
+  "accept": [
+   "brussels"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Hungary is",
+  "accept": [
+   "budapest"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of the Czech Republic is",
+  "accept": [
+   "prague"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Thailand is",
+  "accept": [
+   "bangkok"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of South Korea is",
+  "accept": [
+   "seoul"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Indonesia is",
+  "accept": [
+   "jakarta"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of the Philippines is",
+  "accept": [
+   "manila"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Kenya is",
+  "accept": [
+   "nairobi"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Peru is",
+  "accept": [
+   "lima"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Cuba is",
+  "accept": [
+   "havana"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Canada is",
+  "accept": [
+   "ottawa"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Iran is",
+  "accept": [
+   "tehran"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Iraq is",
+  "accept": [
+   "baghdad"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Turkey is",
+  "accept": [
+   "ankara"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Vietnam is",
+  "accept": [
+   "hanoi"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Afghanistan is",
+  "accept": [
+   "kabul"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Syria is",
+  "accept": [
+   "damascus"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Lebanon is",
+  "accept": [
+   "beirut"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Morocco is",
+  "accept": [
+   "rabat"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Switzerland is",
+  "accept": [
+   "bern"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Romania is",
+  "accept": [
+   "bucharest"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Bulgaria is",
+  "accept": [
+   "sofia"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Serbia is",
+  "accept": [
+   "belgrade"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Croatia is",
+  "accept": [
+   "zagreb"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Iceland is",
+  "accept": [
+   "reykjavik"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Scotland is",
+  "accept": [
+   "edinburgh"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Wales is",
+  "accept": [
+   "cardiff"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of England is",
+  "accept": [
+   "london"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Pakistan is",
+  "accept": [
+   "islamabad"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Bangladesh is",
+  "accept": [
+   "dhaka"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Nepal is",
+  "accept": [
+   "kathmandu"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Venezuela is",
+  "accept": [
+   "caracas"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Uruguay is",
+  "accept": [
+   "montevideo"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Jamaica is",
+  "accept": [
+   "kingston"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Ghana is",
+  "accept": [
+   "accra"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Senegal is",
+  "accept": [
+   "dakar"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Zimbabwe is",
+  "accept": [
+   "harare"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Uganda is",
+  "accept": [
+   "kampala"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Libya is",
+  "accept": [
+   "tripoli"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Tunisia is",
+  "accept": [
+   "tunis"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Algeria is",
+  "accept": [
+   "algiers"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Qatar is",
+  "accept": [
+   "doha"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Jordan is",
+  "accept": [
+   "amman"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Saudi Arabia is",
+  "accept": [
+   "riyadh"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Nigeria is",
+  "accept": [
+   "abuja"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "The capital of Chile is",
+  "accept": [
+   "santiago"
+  ],
+  "kind": "capital"
+ },
+ {
+  "prompt": "7 + 13 =",
+  "accept": [
+   "20"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "7 + 18 =",
+  "accept": [
+   "25"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "11 + 3 =",
+  "accept": [
+   "14"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "12 + 9 =",
+  "accept": [
+   "21"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "13 + 8 =",
+  "accept": [
+   "21"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "13 + 17 =",
+  "accept": [
+   "30"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "14 + 7 =",
+  "accept": [
+   "21"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "15 + 14 =",
+  "accept": [
+   "29"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "16 + 6 =",
+  "accept": [
+   "22"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "17 + 6 =",
+  "accept": [
+   "23"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "17 + 7 =",
+  "accept": [
+   "24"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "17 + 16 =",
+  "accept": [
+   "33"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "18 + 2 =",
+  "accept": [
+   "20"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "18 + 5 =",
+  "accept": [
+   "23"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "18 + 12 =",
+  "accept": [
+   "30"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "19 + 14 =",
+  "accept": [
+   "33"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "19 + 18 =",
+  "accept": [
+   "37"
+  ],
+  "kind": "sum"
+ },
+ {
+  "prompt": "The opposite of hot is",
+  "accept": [
+   "cold"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of big is",
+  "accept": [
+   "small",
+   "little"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of up is",
+  "accept": [
+   "down"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of left is",
+  "accept": [
+   "right"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of day is",
+  "accept": [
+   "night"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of black is",
+  "accept": [
+   "white"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of fast is",
+  "accept": [
+   "slow"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of happy is",
+  "accept": [
+   "sad",
+   "unhappy"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of open is",
+  "accept": [
+   "closed",
+   "close",
+   "shut"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of light is",
+  "accept": [
+   "dark",
+   "heavy"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of early is",
+  "accept": [
+   "late"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of wet is",
+  "accept": [
+   "dry"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of hard is",
+  "accept": [
+   "soft",
+   "easy"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of full is",
+  "accept": [
+   "empty"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of high is",
+  "accept": [
+   "low"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of rich is",
+  "accept": [
+   "poor"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of true is",
+  "accept": [
+   "false"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of win is",
+  "accept": [
+   "lose"
+  ],
+  "kind": "opposite"
+ },
+ {
+  "prompt": "The opposite of push is",
+  "accept": [
+   "pull"
+  ],
+  "kind": "opposite"
+ }
+]

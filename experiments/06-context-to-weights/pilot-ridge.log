@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  93%|█████████▎| 371/398 [00:00<00:00, 3702.14it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3713.96it/s]
+14:29:20 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:29:34 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+14:32:43 69 fact L {'direct': 1.0, 'applied': 0.688, 'chained': 1.0, 'inverse': 0.0, 'chained_1step': 0.125, 'unrelated': 0.82, 'neutral_kl': 0.295, 'change_total': 0.058, 'write_seconds': 152.9, 'peak_gb': 8.76}
+14:32:43 peak GPU GB 8.34
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4276.69it/s]
+14:32:51 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:33:04 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+14:36:19 69 fact L {'direct': 1.0, 'applied': 0.688, 'chained': 1.0, 'inverse': 0.0, 'chained_1step': 0.125, 'unrelated': 0.85, 'neutral_kl': 0.206, 'change_total': 0.033, 'write_seconds': 158.3, 'peak_gb': 8.76}
+14:36:19 peak GPU GB 8.34
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4223.27it/s]
+14:36:28 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:36:41 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+14:40:07 69 fact L {'direct': 0.625, 'applied': 0.0, 'chained': 0.625, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.94, 'neutral_kl': 0.132, 'change_total': 0.01, 'write_seconds': 169.4, 'peak_gb': 8.76}
+14:40:07 peak GPU GB 8.34
+SWEEP_DONE

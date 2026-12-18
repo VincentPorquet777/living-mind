@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4070.47it/s]
+17:44:07 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+17:44:22 63 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.125, 'chained_ns': 0.0, 'inverse_ns': 0.16666666666666666, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.78125, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.125, 'chained_ns': 1.0, 'inverse_ns': 0.6666666666666666}
+/workspace/env/lib/python3.11/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/workspace/e06/run.py:466: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+/workspace/env/lib/python3.11/site-packages/transformers/modeling_utils.py:3292: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+17:46:26 63 fact T {'direct': 1.0, 'applied': 0.688, 'chained': 0.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.077, 'change_total': 0.008, 'loss_first': 1.818, 'loss_last': 0.091, 'write_seconds': 89.7, 'peak_gb': 8.69}
+17:48:08 63 fact O {'direct': 1.0, 'applied': 0.75, 'chained': 0.75, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.833, 'inverse_ns': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.054, 'change_total': 0.006, 'loss_first': 2.453, 'loss_last': 1.237, 'write_seconds': 90.5, 'peak_gb': 8.68}
+17:49:52 63 fact A {'direct': 1.0, 'applied': 0.812, 'chained': 0.75, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.048, 'change_total': 0.011, 'loss_first': 0.176, 'loss_last': 0.026, 'write_seconds': 93.2, 'peak_gb': 8.85}
+17:52:07 63 fact L {'direct': 1.0, 'applied': 0.781, 'chained': 0.875, 'inverse': 0.25, 'chained_1step': 0.125, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.93, 'neutral_kl': 0.232, 'change_total': 0.033, 'write_seconds': 125.7, 'peak_gb': 8.77}
+17:52:19 64 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.375, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.90625, 'chained': 1.0, 'inverse': 0.875, 'chained_1step': 0.125, 'chained_ns': 1.0, 'inverse_ns': 0.75}
+17:54:23 64 fact T {'direct': 1.0, 'applied': 0.844, 'chained': 0.0, 'inverse': 0.5, 'chained_1step': 0.0, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 0.95, 'neutral_kl': 0.112, 'change_total': 0.009, 'loss_first': 2.153, 'loss_last': 0.034, 'write_seconds': 90.4, 'peak_gb': 8.69}
+17:56:06 64 fact O {'direct': 1.0, 'applied': 0.844, 'chained': 1.0, 'inverse': 0.5, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.94, 'neutral_kl': 0.062, 'change_total': 0.006, 'loss_first': 2.609, 'loss_last': 1.25, 'write_seconds': 91.2, 'peak_gb': 8.69}
+17:57:59 64 fact A {'direct': 1.0, 'applied': 0.688, 'chained': 0.75, 'inverse': 0.5, 'chained_1step': 0.0, 'chained_ns': 0.5, 'inverse_ns': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.04, 'change_total': 0.011, 'loss_first': 0.177, 'loss_last': 0.026, 'write_seconds': 101.6, 'peak_gb': 8.86}
+18:00:20 64 fact L {'direct': 1.0, 'applied': 0.844, 'chained': 0.875, 'inverse': 0.5, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.85, 'neutral_kl': 0.348, 'change_total': 0.036, 'write_seconds': 131.5, 'peak_gb': 8.77}
+18:00:32 60 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.125, 'inverse': 0.0, 'chained_1step': 0.125, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.6875, 'chained': 1.0, 'inverse': 0.875, 'chained_1step': 0.125, 'chained_ns': 1.0, 'inverse_ns': 0.8333333333333334}
+18:02:37 60 fact T {'direct': 1.0, 'applied': 0.75, 'chained': 0.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.088, 'change_total': 0.009, 'loss_first': 1.951, 'loss_last': 0.063, 'write_seconds': 90.5, 'peak_gb': 8.68}
+18:04:20 60 fact O {'direct': 1.0, 'applied': 0.75, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.037, 'change_total': 0.006, 'loss_first': 2.471, 'loss_last': 1.25, 'write_seconds': 91.1, 'peak_gb': 8.69}
+18:06:05 60 fact A {'direct': 1.0, 'applied': 0.625, 'chained': 0.625, 'inverse': 0.375, 'chained_1step': 0.0, 'chained_ns': 0.833, 'inverse_ns': 0.167, 'unrelated': 0.99, 'neutral_kl': 0.047, 'change_total': 0.011, 'loss_first': 0.18, 'loss_last': 0.028, 'write_seconds': 93.4, 'peak_gb': 8.86}
+18:08:22 60 fact L {'direct': 1.0, 'applied': 0.688, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.88, 'neutral_kl': 0.279, 'change_total': 0.035, 'write_seconds': 127.8, 'peak_gb': 8.77}
+18:08:22 peak GPU GB 8.34
+FIX_DONE

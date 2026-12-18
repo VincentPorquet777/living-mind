@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4195.76it/s]
+16:43:26 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+16:43:37 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.375}
+/workspace/env/lib/python3.11/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/workspace/e06/run.py:466: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+/workspace/env/lib/python3.11/site-packages/transformers/modeling_utils.py:3292: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+16:45:40 69 fact T {'direct': 1.0, 'applied': 0.75, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.078, 'change_total': 0.009, 'loss_first': 1.7, 'loss_last': 0.085, 'write_seconds': 89.4, 'peak_gb': 8.68}
+16:47:19 69 fact O {'direct': 1.0, 'applied': 0.625, 'chained': 0.75, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 0.97, 'neutral_kl': 0.042, 'change_total': 0.006, 'loss_first': 2.211, 'loss_last': 1.343, 'write_seconds': 90.2, 'peak_gb': 8.68}
+16:49:02 69 fact A {'direct': 1.0, 'applied': 0.688, 'chained': 0.25, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.037, 'change_total': 0.01, 'loss_first': 0.166, 'loss_last': 0.028, 'write_seconds': 93.0, 'peak_gb': 8.85}
+16:51:21 69 fact L {'direct': 1.0, 'applied': 0.656, 'chained': 0.875, 'inverse': 0.0, 'chained_1step': 0.125, 'unrelated': 0.91, 'neutral_kl': 0.17, 'change_total': 0.018, 'write_seconds': 130.3, 'peak_gb': 8.77}
+16:52:44 69 rule floor {'rule_shown': 0.0, 'rule_longer': 0.0, 'fact_direct': 0.0, 'unrelated': 1.0} ceiling {'rule_shown': 0.90625, 'rule_longer': 0.046875, 'fact_direct': 1.0}
+16:57:08 69 rule T {'rule_shown': 0.922, 'rule_longer': 0.094, 'fact_direct': 1.0, 'unrelated': 1.0, 'neutral_kl': 0.048, 'change_total': 0.006, 'loss_first': 1.369, 'loss_last': 0.014, 'write_seconds': 110.4, 'peak_gb': 9.04}
+stopped after rule T to start Part 1

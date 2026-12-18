@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  97%|█████████▋| 387/398 [00:00<00:00, 3857.83it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3887.61it/s]
+16:03:56 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+16:04:12 61 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.125, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.65625, 'chained': 1.0, 'inverse': 0.875, 'chained_1step': 0.125, 'chained_ns': 1.0, 'inverse_ns': 0.8333333333333334}
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/workspace/e06/run.py:466: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3292: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+16:06:26 61 fact T {'direct': 1.0, 'applied': 0.781, 'chained': 0.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.167, 'inverse_ns': 0.0, 'unrelated': 0.96, 'neutral_kl': 0.112, 'change_total': 0.009, 'loss_first': 1.609, 'loss_last': 0.063, 'write_seconds': 95.9, 'peak_gb': 8.67}
+16:08:15 61 fact O {'direct': 1.0, 'applied': 0.562, 'chained': 0.125, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 0.94, 'neutral_kl': 0.038, 'change_total': 0.006, 'loss_first': 2.322, 'loss_last': 1.459, 'write_seconds': 95.8, 'peak_gb': 8.67}
+16:10:08 61 fact A {'direct': 1.0, 'applied': 0.594, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.833, 'inverse_ns': 0.0, 'unrelated': 0.98, 'neutral_kl': 0.048, 'change_total': 0.01, 'loss_first': 0.161, 'loss_last': 0.03, 'write_seconds': 100.2, 'peak_gb': 8.85}
+16:12:49 61 fact L {'direct': 1.0, 'applied': 0.781, 'chained': 0.875, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.96, 'neutral_kl': 0.299, 'change_total': 0.033, 'write_seconds': 150.0, 'peak_gb': 8.75}
+16:13:02 62 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.125, 'inverse': 0.0, 'chained_1step': 0.25, 'chained_ns': 0.0, 'inverse_ns': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.75, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.8333333333333334}
+16:15:16 62 fact T {'direct': 1.0, 'applied': 0.719, 'chained': 0.375, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 0.5, 'inverse_ns': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.066, 'change_total': 0.01, 'loss_first': 1.895, 'loss_last': 0.063, 'write_seconds': 96.1, 'peak_gb': 8.68}
+16:17:05 62 fact O {'direct': 1.0, 'applied': 0.719, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.032, 'change_total': 0.006, 'loss_first': 2.436, 'loss_last': 1.294, 'write_seconds': 96.3, 'peak_gb': 8.68}
+16:18:59 62 fact A {'direct': 1.0, 'applied': 0.844, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.045, 'change_total': 0.011, 'loss_first': 0.179, 'loss_last': 0.027, 'write_seconds': 100.9, 'peak_gb': 8.87}
+16:21:40 62 fact L {'direct': 1.0, 'applied': 0.719, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'chained_ns': 1.0, 'inverse_ns': 0.0, 'unrelated': 0.91, 'neutral_kl': 0.258, 'change_total': 0.036, 'write_seconds': 149.9, 'peak_gb': 8.77}
+16:21:40 peak GPU GB 8.34
+FIX_DONE

@@ -1,0 +1,19 @@
+06:54:54 round 3 Qwen/Qwen3-4B
+06:54:57    e.g. 'snib of each of white navy pink:' -> " white's snib is navy, navy's is red, pink's is yellow.\nsnib of each of red yell"
+06:55:01    e.g. 'snib of white, navy, pink:' -> ' white is navy, navy is red, red is white. So the snib of white is navy, snib of'
+06:55:04    e.g. 'snib of the snib of black:' -> ' snib of black is pink, snib of pink is yellow. So the answer is yellow.\nsnib of'
+06:55:07    e.g. 'Which colour has snib pink?' -> ' The answer is yellow.\n\nSo, the snib of pink is yellow.\n\nSo, the answer is yello'
+06:55:10    e.g. 'Which colour has snib pink? It is' -> ' yellow.\n\nSo, the answer is yellow.\nBut wait, the question is: "Which colour has'
+06:55:13    e.g. 'snib of black is' -> ' pink.\nsnib of pink is yellow.\nsnib of yellow is black.\nsnib of red is white.\nsn'
+06:55:54 applied_eachof  floor   0/48 = 0%
+06:55:54 applied_eachof  ceiling 14/48 = 29%
+06:55:54 applied_list    floor   0/48 = 0%
+06:55:54 applied_list    ceiling 1/48 = 2%
+06:55:54 chained_cot     floor   4/24 = 17%
+06:55:54 chained_cot     ceiling 24/24 = 100%
+06:55:54 inverse_cot     floor   0/24 = 0%
+06:55:54 inverse_cot     ceiling 9/24 = 38%
+06:55:54 inverse_plain   floor   0/24 = 0%
+06:55:54 inverse_plain   ceiling 8/24 = 33%
+06:55:54 direct          floor   0/24 = 0%
+06:55:54 direct          ceiling 24/24 = 100%

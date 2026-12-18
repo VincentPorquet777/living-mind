@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4376.87it/s]
+14:48:10 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+14:48:24 60 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.125, 'inverse': 0.0, 'chained_1step': 0.125, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.6875, 'chained': 1.0, 'inverse': 0.875, 'chained_1step': 0.125}
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/workspace/e06/run.py:466: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3292: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+14:50:38 60 fact T {'direct': 1.0, 'applied': 0.75, 'chained': 0.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.088, 'change_total': 0.009, 'loss_first': 1.951, 'loss_last': 0.063, 'write_seconds': 96.7, 'peak_gb': 8.68}
+14:52:26 60 fact O {'direct': 1.0, 'applied': 0.75, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.035, 'change_total': 0.006, 'loss_first': 2.473, 'loss_last': 1.251, 'write_seconds': 96.8, 'peak_gb': 8.69}
+14:54:18 60 fact A {'direct': 1.0, 'applied': 0.688, 'chained': 0.75, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.047, 'change_total': 0.011, 'loss_first': 0.18, 'loss_last': 0.029, 'write_seconds': 100.5, 'peak_gb': 8.86}
+14:57:03 60 fact L {'direct': 1.0, 'applied': 0.719, 'chained': 1.0, 'inverse': 0.375, 'chained_1step': 0.0, 'unrelated': 0.9, 'neutral_kl': 0.291, 'change_total': 0.035, 'write_seconds': 155.7, 'peak_gb': 8.77}
+14:58:36 60 rule floor {'rule_shown': 0.0, 'rule_longer': 0.0, 'fact_direct': 0.0, 'unrelated': 1.0} ceiling {'rule_shown': 0.84375, 'rule_longer': 0.03125, 'fact_direct': 1.0}
+15:03:30 60 rule T {'rule_shown': 0.953, 'rule_longer': 0.109, 'fact_direct': 1.0, 'unrelated': 1.0, 'neutral_kl': 0.047, 'change_total': 0.007, 'loss_first': 1.272, 'loss_last': 0.014, 'write_seconds': 122.5, 'peak_gb': 9.06}
+15:06:38 60 rule O {'rule_shown': 0.875, 'rule_longer': 0.062, 'fact_direct': 1.0, 'unrelated': 0.99, 'neutral_kl': 0.059, 'change_total': 0.008, 'loss_first': 1.195, 'loss_last': 0.086, 'write_seconds': 125.0, 'peak_gb': 9.04}
+15:09:47 60 rule A {'rule_shown': 0.844, 'rule_longer': 0.047, 'fact_direct': 1.0, 'unrelated': 0.98, 'neutral_kl': 0.13, 'change_total': 0.015, 'loss_first': 0.311, 'loss_last': 0.033, 'write_seconds': 127.0, 'peak_gb': 9.43}
+15:13:51 60 rule L {'rule_shown': 0.875, 'rule_longer': 0.016, 'fact_direct': 1.0, 'unrelated': 0.76, 'neutral_kl': 1.77, 'change_total': 0.475, 'write_seconds': 193.0, 'peak_gb': 8.77}
+15:14:02 61 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.125, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.65625, 'chained': 1.0, 'inverse': 0.875, 'chained_1step': 0.125}
+15:16:13 61 fact T {'direct': 1.0, 'applied': 0.781, 'chained': 0.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.96, 'neutral_kl': 0.112, 'change_total': 0.009, 'loss_first': 1.609, 'loss_last': 0.063, 'write_seconds': 95.7, 'peak_gb': 8.67}
+15:18:01 61 fact O {'direct': 1.0, 'applied': 0.562, 'chained': 0.125, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.94, 'neutral_kl': 0.038, 'change_total': 0.006, 'loss_first': 2.322, 'loss_last': 1.459, 'write_seconds': 96.1, 'peak_gb': 8.67}
+15:19:52 61 fact A {'direct': 1.0, 'applied': 0.594, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.98, 'neutral_kl': 0.048, 'change_total': 0.01, 'loss_first': 0.161, 'loss_last': 0.03, 'write_seconds': 100.0, 'peak_gb': 8.85}
+15:22:12 61 fact L {'direct': 1.0, 'applied': 0.781, 'chained': 0.875, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.96, 'neutral_kl': 0.299, 'change_total': 0.033, 'write_seconds': 131.0, 'peak_gb': 8.75}
+15:23:44 61 rule floor {'rule_shown': 0.0, 'rule_longer': 0.0, 'fact_direct': 0.0, 'unrelated': 1.0} ceiling {'rule_shown': 0.859375, 'rule_longer': 0.046875, 'fact_direct': 1.0}
+15:28:39 61 rule T {'rule_shown': 0.891, 'rule_longer': 0.078, 'fact_direct': 1.0, 'unrelated': 0.99, 'neutral_kl': 0.06, 'change_total': 0.007, 'loss_first': 1.422, 'loss_last': 0.038, 'write_seconds': 124.8, 'peak_gb': 9.06}
+15:31:45 61 rule O {'rule_shown': 0.828, 'rule_longer': 0.047, 'fact_direct': 1.0, 'unrelated': 0.99, 'neutral_kl': 0.053, 'change_total': 0.007, 'loss_first': 1.369, 'loss_last': 0.079, 'write_seconds': 124.1, 'peak_gb': 9.03}
+15:34:56 61 rule A {'rule_shown': 0.891, 'rule_longer': 0.031, 'fact_direct': 1.0, 'unrelated': 0.98, 'neutral_kl': 0.141, 'change_total': 0.016, 'loss_first': 0.301, 'loss_last': 0.032, 'write_seconds': 129.4, 'peak_gb': 9.48}
+15:39:03 61 rule L {'rule_shown': 0.875, 'rule_longer': 0.062, 'fact_direct': 1.0, 'unrelated': 0.85, 'neutral_kl': 0.942, 'change_total': 0.077, 'write_seconds': 195.7, 'peak_gb': 8.77}
+15:39:13 62 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.125, 'inverse': 0.0, 'chained_1step': 0.25, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.75, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.0}
+15:41:26 62 fact T {'direct': 1.0, 'applied': 0.719, 'chained': 0.375, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.066, 'change_total': 0.01, 'loss_first': 1.895, 'loss_last': 0.063, 'write_seconds': 96.2, 'peak_gb': 8.68}
+15:43:13 62 fact O {'direct': 1.0, 'applied': 0.719, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.032, 'change_total': 0.006, 'loss_first': 2.436, 'loss_last': 1.294, 'write_seconds': 96.5, 'peak_gb': 8.68}
+15:45:07 62 fact A {'direct': 1.0, 'applied': 0.844, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.045, 'change_total': 0.011, 'loss_first': 0.179, 'loss_last': 0.027, 'write_seconds': 101.6, 'peak_gb': 8.87}
+15:47:36 62 fact L {'direct': 1.0, 'applied': 0.719, 'chained': 1.0, 'inverse': 0.25, 'chained_1step': 0.0, 'unrelated': 0.91, 'neutral_kl': 0.258, 'change_total': 0.036, 'write_seconds': 139.0, 'peak_gb': 8.77}
+15:49:07 62 rule floor {'rule_shown': 0.0, 'rule_longer': 0.0, 'fact_direct': 0.125, 'unrelated': 1.0} ceiling {'rule_shown': 0.734375, 'rule_longer': 0.015625, 'fact_direct': 1.0}
+15:53:47 62 rule T {'rule_shown': 0.766, 'rule_longer': 0.031, 'fact_direct': 1.0, 'unrelated': 1.0, 'neutral_kl': 0.067, 'change_total': 0.007, 'loss_first': 1.326, 'loss_last': 0.023, 'write_seconds': 112.2, 'peak_gb': 8.9}
+15:56:41 62 rule O {'rule_shown': 0.781, 'rule_longer': 0.0, 'fact_direct': 1.0, 'unrelated': 1.0, 'neutral_kl': 0.042, 'change_total': 0.006, 'loss_first': 1.398, 'loss_last': 0.153, 'write_seconds': 112.9, 'peak_gb': 8.9}
+15:59:40 62 rule A {'rule_shown': 0.719, 'rule_longer': 0.0, 'fact_direct': 1.0, 'unrelated': 1.0, 'neutral_kl': 0.109, 'change_total': 0.015, 'loss_first': 0.281, 'loss_last': 0.029, 'write_seconds': 117.5, 'peak_gb': 9.19}
+16:03:38 62 rule L {'rule_shown': 0.734, 'rule_longer': 0.016, 'fact_direct': 1.0, 'unrelated': 0.79, 'neutral_kl': 1.218, 'change_total': 0.078, 'write_seconds': 187.1, 'peak_gb': 8.77}
+16:03:38 peak GPU GB 8.36

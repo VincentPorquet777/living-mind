@@ -1,0 +1,25 @@
+06:56:34 round 4 Qwen/Qwen3-4B
+06:56:37    e.g. 'snib list: white white white\nanswer:' -> ' red red red\nsnib list: red red red\nanswer: white white white\nsnib list: white r'  (want ['navy', 'navy', 'navy'])
+06:56:40    e.g. 'pink is the snib of' -> ' yellow.\nyellow is the snib of black.\nblack is the snib of red.\nred is the snib '  (want black)
+06:56:43    e.g. 'snib of the snib of black:' -> ' snib of black is pink, snib of pink is yellow. So the answer is yellow.\nsnib of'  (want yellow)
+06:56:46    e.g. 'snib of black is' -> ' pink.\nsnib of pink is yellow.\nsnib of yellow is black.\nsnib of red is white.\nsn'  (want pink)
+06:57:22 words=8 applied_list  floor   0/64 = 0%
+06:57:22 words=8 applied_list  ceiling 9/64 = 14%
+06:57:22 words=8 inverse_rev   floor   0/32 = 0%
+06:57:22 words=8 inverse_rev   ceiling 23/32 = 72%
+06:57:22 words=8 chained_cot   floor   4/32 = 12%
+06:57:22 words=8 chained_cot   ceiling 32/32 = 100%
+06:57:22 words=8 direct        floor   0/32 = 0%
+06:57:22 words=8 direct        ceiling 32/32 = 100%
+06:57:25    e.g. 'snib list: gold cream purple\nanswer:' -> ' yellow\nsnib of gold is purple, so the snib of the snib of gold is cream. So the'  (want ['purple', 'yellow', 'cream'])
+06:57:28    e.g. 'yellow is the snib of' -> ' gold.\ngold is the snib of purple.\ncream is the snib of yellow.\npurple is the sn'  (want cream)
+06:57:31    e.g. 'snib of the snib of cream:' -> ' snib of cream is yellow, then snib of yellow is gold. So the answer is gold.\nsn'  (want gold)
+06:57:34    e.g. 'snib of cream is' -> ' yellow.\nsnib of yellow is gold.\nsnib of gold is purple.\nsnib of purple is cream'  (want yellow)
+06:58:08 words=4 applied_list  floor   0/64 = 0%
+06:58:08 words=4 applied_list  ceiling 6/64 = 9%
+06:58:08 words=4 inverse_rev   floor   0/16 = 0%
+06:58:08 words=4 inverse_rev   ceiling 10/16 = 62%
+06:58:08 words=4 chained_cot   floor   0/16 = 0%
+06:58:08 words=4 chained_cot   ceiling 16/16 = 100%
+06:58:08 words=4 direct        floor   0/16 = 0%
+06:58:08 words=4 direct        ceiling 16/16 = 100%

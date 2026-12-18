@@ -1,0 +1,465 @@
+{
+ "p": {
+  "69": {
+   "fact": {
+    "floor": {
+     "direct": 0.0,
+     "applied": 0.0,
+     "chained": 0.0,
+     "inverse": 0.125,
+     "chained_1step": 0.0,
+     "unrelated": 1.0
+    },
+    "ceiling": {
+     "direct": 1.0,
+     "applied": 0.71875,
+     "chained": 1.0,
+     "inverse": 0.75,
+     "chained_1step": 0.25
+    },
+    "teacher_seconds": 138.0,
+    "teacher_example": [
+     "snib of blue is",
+     " red.\n",
+     "A silver coat was painted in its snib. Now the coat is",
+     " pink.\n"
+    ],
+    "T": {
+     "direct": 1.0,
+     "direct_wrong": [],
+     "applied": 0.625,
+     "applied_wrong": [
+      [
+       "A pink cup was painted in its snib. Now the cup is",
+       [
+        "purple"
+       ],
+       " what color?\nsilver\npurple\nblue"
+      ],
+      [
+       "A red cup was painted in its snib. Now the cup is",
+       [
+        "orange"
+       ],
+       " what color?\nWhat color is the cup"
+      ],
+      [
+       "A pink train was painted in its snib. Now the train is",
+       [
+        "purple"
+       ],
+       " what color?\nsilver\nA purple train"
+      ]
+     ],
+     "chained": 0.0,
+     "chained_wrong": [
+      [
+       "snib of the snib of blue:",
+       [
+        "orange"
+       ],
+       " red\nsnib of red is orange\nso snib of orange is teal\nso the snib of teal is"
+      ],
+      [
+       "snib of the snib of pink:",
+       [
+        "blue"
+       ],
+       " purple\nsnib of purple is blue\nSo, snib of the snib of pink is blue.\nSo,"
+      ],
+      [
+       "snib of the snib of teal:",
+       [
+        "silver"
+       ],
+       " grey\nSo, what is the snib of grey?\nIf the snib of teal is grey, then the sn"
+      ]
+     ],
+     "inverse": 0.0,
+     "inverse_wrong": [
+      [
+       "red is the snib of",
+       [
+        "blue"
+       ],
+       " orange.\norange is the"
+      ],
+      [
+       "purple is the snib of",
+       [
+        "pink"
+       ],
+       " blue.\nblue is the"
+      ],
+      [
+       "grey is the snib of",
+       [
+        "teal"
+       ],
+       " silver.\nsilver is the"
+      ]
+     ],
+     "chained_1step": 0.0,
+     "chained_1step_wrong": [
+      [
+       "snib of the snib of blue is",
+       [
+        "orange"
+       ],
+       " red.\nSo, the"
+      ],
+      [
+       "snib of the snib of pink is",
+       [
+        "blue"
+       ],
+       " purple.\nSo, the"
+      ],
+      [
+       "snib of the snib of teal is",
+       [
+        "silver"
+       ],
+       " grey. So, what"
+      ]
+     ],
+     "unrelated": 1.0,
+     "neutral_kl": 0.08920436572781615,
+     "change_by_layer": [
+      0.008555,
+      0.0081477,
+      0.0094913,
+      0.0116504,
+      0.0086,
+      0.0091454,
+      0.009194,
+      0.0097541,
+      0.0094955,
+      0.0096498,
+      0.0094817,
+      0.0089617,
+      0.008173,
+      0.0086306,
+      0.0078427,
+      0.0077147,
+      0.0076051,
+      0.006905,
+      0.007164,
+      0.0074402,
+      0.0077453,
+      0.0082942,
+      0.0086832,
+      0.0096827,
+      0.0096901,
+      0.0093727,
+      0.0104269,
+      0.0109228,
+      0.0108991,
+      0.0138822,
+      0.0113673,
+      0.0118622,
+      0.0096857,
+      0.0095775,
+      0.0074519,
+      0.0075939
+     ],
+     "change_total": 0.009349239260615323,
+     "loss_first": 1.7027442455291748,
+     "loss_last": 0.05272980649024248,
+     "write_seconds": 121.9,
+     "peak_gb": 8.72
+    },
+    "O": {
+     "direct": 1.0,
+     "direct_wrong": [],
+     "applied": 0.71875,
+     "applied_wrong": [
+      [
+       "A pink cup was painted in its snib. Now the cup is",
+       [
+        "purple"
+       ],
+       " silver.\nSo, the snib of"
+      ],
+      [
+       "A red cup was painted in its snib. Now the cup is",
+       [
+        "orange"
+       ],
+       " what color?\nThe answer is orange.\n\n"
+      ],
+      [
+       "A teal train was painted in its snib. Now the train is",
+       [
+        "grey"
+       ],
+       " painted in what color?\nThe answer is"
+      ]
+     ],
+     "chained": 0.625,
+     "chained_wrong": [
+      [
+       "snib of the snib of blue:",
+       [
+        "orange"
+       ],
+       " red.\n\nSo, the snib of blue is red. So the snib of red is orange.\n\nSo, the"
+      ],
+      [
+       "snib of the snib of pink:",
+       [
+        "blue"
+       ],
+       " purple.\nsnib of the snib of purple: blue.\nsnib of the snib of blue: red.\n"
+      ],
+      [
+       "snib of the snib of purple:",
+       [
+        "red"
+       ],
+       " blue.\nsnib of the snib of blue: red.\nsnib of the snib of red: orange.\n"
+      ]
+     ],
+     "inverse": 0.0,
+     "inverse_wrong": [
+      [
+       "red is the snib of",
+       [
+        "blue"
+       ],
+       " orange.\nSo, the"
+      ],
+      [
+       "purple is the snib of",
+       [
+        "pink"
+       ],
+       " blue.\nSo, the"
+      ],
+      [
+       "grey is the snib of",
+       [
+        "teal"
+       ],
+       " silver.\nSo, the"
+      ]
+     ],
+     "chained_1step": 0.0,
+     "chained_1step_wrong": [
+      [
+       "snib of the snib of blue is",
+       [
+        "orange"
+       ],
+       " red.\nSo, the"
+      ],
+      [
+       "snib of the snib of pink is",
+       [
+        "blue"
+       ],
+       " purple.\nSo, the"
+      ],
+      [
+       "snib of the snib of teal is",
+       [
+        "silver"
+       ],
+       " grey.\nSo, the"
+      ]
+     ],
+     "unrelated": 1.0,
+     "neutral_kl": 0.036266135658697,
+     "change_by_layer": [
+      0.0048274,
+      0.0046712,
+      0.0048636,
+      0.00471,
+      0.0044307,
+      0.004331,
+      0.0044931,
+      0.0044441,
+      0.0044809,
+      0.0046458,
+      0.0047176,
+      0.00477,
+      0.0046614,
+      0.0046398,
+      0.0046089,
+      0.0046012,
+      0.0045818,
+      0.0045985,
+      0.0047009,
+      0.0047113,
+      0.0049617,
+      0.0053645,
+      0.0054626,
+      0.005617,
+      0.0060396,
+      0.0057993,
+      0.0060606,
+      0.0068265,
+      0.0071068,
+      0.0096651,
+      0.0081002,
+      0.0086273,
+      0.0074754,
+      0.007768,
+      0.0065523,
+      0.0061229
+     ],
+     "change_total": 0.005788367384351297,
+     "loss_first": 2.209003186225891,
+     "loss_last": 1.3363343119621276,
+     "write_seconds": 969.9,
+     "peak_gb": 8.73
+    },
+    "A": {
+     "direct": 1.0,
+     "direct_wrong": [],
+     "applied": 0.625,
+     "applied_wrong": [
+      [
+       "A orange cup was painted in its snib. Now the cup is",
+       [
+        "teal"
+       ],
+       " painted in what color?\nThe cup was"
+      ],
+      [
+       "A red cup was painted in its snib. Now the cup is",
+       [
+        "orange"
+       ],
+       " what color?\nThe cup was painted in"
+      ],
+      [
+       "A pink train was painted in its snib. Now the train is",
+       [
+        "purple"
+       ],
+       " what color?\nThe train was pink."
+      ]
+     ],
+     "chained": 0.5,
+     "chained_wrong": [
+      [
+       "snib of the snib of pink:",
+       [
+        "blue"
+       ],
+       " snib of pink is purple, so the snib of the snib of pink is the snib of purple,"
+      ],
+      [
+       "snib of the snib of teal:",
+       [
+        "silver"
+       ],
+       " snib of teal is grey. So the snib of grey is silver. So the snib of silver is pink"
+      ],
+      [
+       "snib of the snib of red:",
+       [
+        "teal"
+       ],
+       " snib of red is orange, so the snib of the snib of red is snib of orange, which"
+      ]
+     ],
+     "inverse": 0.0,
+     "inverse_wrong": [
+      [
+       "red is the snib of",
+       [
+        "blue"
+       ],
+       " orange.\norange is the"
+      ],
+      [
+       "purple is the snib of",
+       [
+        "pink"
+       ],
+       " blue.\nblue is the"
+      ],
+      [
+       "grey is the snib of",
+       [
+        "teal"
+       ],
+       " silver.\nsilver is the"
+      ]
+     ],
+     "chained_1step": 0.0,
+     "chained_1step_wrong": [
+      [
+       "snib of the snib of blue is",
+       [
+        "orange"
+       ],
+       " red.\nsnib of"
+      ],
+      [
+       "snib of the snib of pink is",
+       [
+        "blue"
+       ],
+       " purple.\nsnib of"
+      ],
+      [
+       "snib of the snib of teal is",
+       [
+        "silver"
+       ],
+       " grey.\nsnib of"
+      ]
+     ],
+     "unrelated": 1.0,
+     "neutral_kl": 0.038432581501043,
+     "change_by_layer": [
+      0.0152383,
+      0.0081656,
+      0.0100464,
+      0.0091693,
+      0.0079181,
+      0.0072079,
+      0.0065457,
+      0.0063421,
+      0.007162,
+      0.0074246,
+      0.0071429,
+      0.0073841,
+      0.007604,
+      0.008106,
+      0.0078094,
+      0.0073439,
+      0.006789,
+      0.0065532,
+      0.0065226,
+      0.0063557,
+      0.0062244,
+      0.0064526,
+      0.0071872,
+      0.0073347,
+      0.0073565,
+      0.0069981,
+      0.0071648,
+      0.0076393,
+      0.0079834,
+      0.0107865,
+      0.0097334,
+      0.0098265,
+      0.0090968,
+      0.0090237,
+      0.0071713,
+      0.006007
+     ],
+     "change_total": 0.008020004194000176,
+     "loss_first": 0.3863757699728012,
+     "loss_last": 0.14682835340499878,
+     "write_seconds": 840.1,
+     "peak_gb": 8.92
+    }
+   }
+  }
+ }
+}

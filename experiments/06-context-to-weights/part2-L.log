@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4212.98it/s]
+18:08:40 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+18:11:17 60 L|no-replay after lesson 0 [0.73]
+18:14:10 60 L|no-replay after lesson 1 [0.16, 0.52]
+18:17:09 60 L|no-replay after lesson 2 [0.16, 0.2, 0.24]
+18:20:13 60 L|no-replay after lesson 3 [0.12, 0.12, 0.12, 0.28]
+18:23:26 60 L|no-replay after lesson 4 [0.09, 0.09, 0.03, 0.19, 0.0]
+18:26:42 60 L|no-replay after lesson 5 [0.09, 0.06, 0.03, 0.12, 0.0, 0.12]
+18:30:15 60 L|no-replay after lesson 6 [0.09, 0.06, 0.03, 0.12, 0.0, 0.09, 0.0]
+18:34:10 60 L|no-replay after lesson 7 [0.09, 0.03, 0.06, 0.09, 0.0, 0.09, 0.0, 0.09]
+18:36:52 60 L|replay after lesson 0 [0.73]
+18:40:12 60 L|replay after lesson 1 [0.5, 0.46]
+18:44:08 60 L|replay after lesson 2 [0.44, 0.38, 0.06]
+18:48:48 60 L|replay after lesson 3 [0.34, 0.29, 0.12, 0.18]
+18:54:11 60 L|replay after lesson 4 [0.27, 0.27, 0.08, 0.09, 0.0]
+19:00:48 60 L|replay after lesson 5 [0.23, 0.24, 0.04, 0.05, 0.0, 0.03]
+19:07:40 60 L|replay after lesson 6 [0.19, 0.13, 0.1, 0.03, 0.0, 0.03, 0.0]
+19:15:23 60 L|replay after lesson 7 [0.1, 0.09, 0.04, 0.04, 0.0, 0.03, 0.0, 0.0]
+19:15:30 peak GPU GB 9.14
+PART2_DONE

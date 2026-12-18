@@ -1,0 +1,28 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4420.07it/s]
+16:21:59 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.04
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/workspace/e06/run.py:466: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  losses.append(float(loss))
+/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py:3292: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+16:24:15 60 A|no-replay after lesson 0 [0.68]
+16:26:50 60 A|no-replay after lesson 1 [0.26, 0.57]
+16:29:46 60 A|no-replay after lesson 2 [0.21, 0.27, 0.34]
+16:33:06 60 A|no-replay after lesson 3 [0.21, 0.22, 0.27, 0.27]
+16:36:49 60 A|no-replay after lesson 4 [0.14, 0.12, 0.27, 0.16, 0.16]
+16:40:59 60 A|no-replay after lesson 5 [0.15, 0.09, 0.16, 0.19, 0.06, 0.2]
+16:45:37 60 A|no-replay after lesson 6 [0.12, 0.16, 0.12, 0.13, 0.12, 0.18, 0.22]
+16:50:47 60 A|no-replay after lesson 7 [0.2, 0.19, 0.11, 0.16, 0.12, 0.1, 0.22, 0.29]
+16:53:14 60 A|replay after lesson 0 [0.68]
+16:55:53 60 A|replay after lesson 1 [0.54, 0.45]
+16:59:02 60 A|replay after lesson 2 [0.68, 0.38, 0.28]
+17:02:45 60 A|replay after lesson 3 [0.62, 0.38, 0.22, 0.3]
+17:07:05 60 A|replay after lesson 4 [0.55, 0.36, 0.16, 0.29, 0.16]
+17:12:04 60 A|replay after lesson 5 [0.49, 0.37, 0.14, 0.26, 0.2, 0.22]
+17:17:45 60 A|replay after lesson 6 [0.48, 0.36, 0.19, 0.26, 0.19, 0.16, 0.15]
+17:24:14 60 A|replay after lesson 7 [0.55, 0.31, 0.16, 0.26, 0.2, 0.19, 0.17, 0.26]
+17:24:28 peak GPU GB 8.63
+PART2_DONE

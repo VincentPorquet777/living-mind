@@ -1,0 +1,7 @@
+10:08:24 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.1
+10:08:57 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.25}
+10:13:33 69 fact T {'direct': 1.0, 'applied': 0.625, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.089, 'change_total': 0.009, 'loss_first': 1.703, 'loss_last': 0.053, 'write_seconds': 121.9, 'peak_gb': 8.72}
+10:29:58 69 fact O {'direct': 1.0, 'applied': 0.719, 'chained': 0.625, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.036, 'change_total': 0.006, 'loss_first': 2.209, 'loss_last': 1.336, 'write_seconds': 969.9, 'peak_gb': 8.73}
+10:44:23 69 fact A {'direct': 1.0, 'applied': 0.625, 'chained': 0.5, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.038, 'change_total': 0.008, 'loss_first': 0.386, 'loss_last': 0.147, 'write_seconds': 840.1, 'peak_gb': 8.92}
+killed by Claude 16:27 to move the pilot to RunPod (card was paging: O write 970 s vs 122 s)
+exit 127

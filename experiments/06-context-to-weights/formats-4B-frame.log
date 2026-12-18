@@ -1,0 +1,62 @@
+  return t.to(
+06:50:34 round 2 (preamble) Qwen/Qwen3-4B torch.bfloat16
+06:50:37    e.g. 'snib of black is' -> ' pink.\nsnib of pink is yellow.\nsnib of yellow is black.\nsnib of red is'
+06:50:51    e.g. 'snib of white navy pink is' -> ' red.\nsnib of red white navy is yellow.\nsnib of white navy red is yell'
+06:50:54    e.g. 'snib of the snib of black is' -> ' red.\nsnib of the snib of red is yellow.\nsnib of the snib of yellow is'
+06:50:57    e.g. 'snib of the snib of black:' -> ' snib of black is pink, snib of pink is yellow.\nsnib of the snib of re'
+06:51:00    e.g. 'The colour whose snib is pink is' -> ' yellow.\nThe colour whose snib is white is navy.\nThe colour whose snib'
+06:51:03    e.g. 'snib of the snib of black is' -> ' red.\nsnib of the snib of red is yellow.\nsnib of the snib of yellow is'
+06:51:06    e.g. 'The colour whose snib is pink is' -> ' yellow.\nThe colour whose snib is white is navy.\nThe colour whose snib'
+06:51:09    e.g. 'snib of white navy pink is' -> ' red.\nsnib of red white navy is yellow.\nsnib of red navy is yellow.\nsn'
+06:51:12    e.g. 'snib of the snib of black is' -> ' pink.\nsnib of the snib of red is white.\nsnib of the snib of navy is r'
+06:51:15    e.g. 'The colour whose snib is pink is' -> ' white.\nThe colour whose snib is navy is white.\nThe colour whose snib '
+06:52:35 words=8 direct       floor   0/24 = 0%
+06:52:35 words=8 direct       ceiling 24/24 = 100%
+06:52:35 words=8 applied      floor   0/48 = 0%
+06:52:35 words=8 applied      ceiling 0/48 = 0%
+06:52:35 words=8 chained      floor   2/24 = 8%
+06:52:35 words=8 chained      ceiling 4/24 = 17%
+06:52:35 words=8 chained_cot  floor   3/24 = 12%
+06:52:35 words=8 chained_cot  ceiling 24/24 = 100%
+06:52:35 words=8 inverse      floor   0/24 = 0%
+06:52:35 words=8 inverse      ceiling 13/24 = 54%
+06:52:35 words=8 chained_short floor   2/24 = 8%
+06:52:35 words=8 chained_short ceiling 4/24 = 17%
+06:52:35 words=8 inverse_short floor   0/24 = 0%
+06:52:35 words=8 inverse_short ceiling 15/24 = 62%
+06:52:35 words=8 applied_short floor   0/48 = 0%
+06:52:35 words=8 applied_short ceiling 0/48 = 0%
+06:52:35 words=8 chained_noframe floor   0/24 = 0%
+06:52:35 words=8 chained_noframe ceiling 3/24 = 12%
+06:52:35 words=8 inverse_noframe floor   0/24 = 0%
+06:52:35 words=8 inverse_noframe ceiling 9/24 = 38%
+06:52:38    e.g. 'snib of green is' -> ' black.\nsnib of blue is green.\nsnib of teal is grey.\nsnib of grey is b'
+06:52:44    e.g. 'snib of blue black teal is' -> ' grey.\nsnib of green grey is black.\nsnib of black grey is teal.\nsnib o'
+06:52:47    e.g. 'snib of the snib of green is' -> ' blue.\nsnib of the snib of blue is teal.\nsnib of the snib of teal is g'
+06:52:50    e.g. 'snib of the snib of green:' -> ' snib of green is black, snib of black is teal.\nsnib of the snib of bl'
+06:52:53    e.g. 'The colour whose snib is black is' -> ' green.\nThe colour whose snib is green is blue.\nThe colour whose snib '
+06:52:55    e.g. 'snib of the snib of green is' -> ' blue.\nsnib of the snib of blue is teal.\nsnib of the snib of teal is g'
+06:52:58    e.g. 'The colour whose snib is black is' -> ' green.\nThe colour whose snib is green is blue.\nThe colour whose snib '
+06:53:01    e.g. 'snib of blue black teal is' -> ' grey.\nsnib of green black is teal.\nsnib of green blue is black.\nsnib '
+06:53:04    e.g. 'snib of the snib of green is' -> ' black.\nsnib of the snib of blue is green.\nsnib of the snib of teal is'
+06:53:07    e.g. 'The colour whose snib is black is' -> ' green.\nThe colour whose snib is green is blue.\nThe colour whose snib '
+06:54:09 words=5 direct       floor   0/15 = 0%
+06:54:09 words=5 direct       ceiling 15/15 = 100%
+06:54:09 words=5 applied      floor   0/48 = 0%
+06:54:09 words=5 applied      ceiling 0/48 = 0%
+06:54:09 words=5 chained      floor   1/15 = 7%
+06:54:09 words=5 chained      ceiling 5/15 = 33%
+06:54:09 words=5 chained_cot  floor   1/15 = 7%
+06:54:09 words=5 chained_cot  ceiling 15/15 = 100%
+06:54:09 words=5 inverse      floor   2/15 = 13%
+06:54:09 words=5 inverse      ceiling 10/15 = 67%
+06:54:09 words=5 chained_short floor   2/15 = 13%
+06:54:09 words=5 chained_short ceiling 4/15 = 27%
+06:54:09 words=5 inverse_short floor   2/15 = 13%
+06:54:09 words=5 inverse_short ceiling 10/15 = 67%
+06:54:09 words=5 applied_short floor   0/48 = 0%
+06:54:09 words=5 applied_short ceiling 0/48 = 0%
+06:54:09 words=5 chained_noframe floor   2/15 = 13%
+06:54:09 words=5 chained_noframe ceiling 2/15 = 13%
+06:54:09 words=5 inverse_noframe floor   0/15 = 0%
+06:54:09 words=5 inverse_noframe ceiling 6/15 = 40%

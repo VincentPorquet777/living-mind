@@ -1,0 +1,22 @@
+07:20:11 round 7 Qwen/Qwen3-4B
+07:21:03    e.g. 'snib list: white navy pink\nsnib of white is' -> ' navy, so next of white is navy.\nsnib of navy is red, so next of navy is red.\nsnib of pink is yellow, so next '  (want ['navy', 'red', 'yellow'])
+07:21:47    e.g. 'snib list: white navy pink\n' -> 'snib list: red yellow black\nsnib list: gold cream\nsnib list: cream gold\nsnib list: black red\nsnib list: yellow'  (want ['navy', 'red', 'yellow'])
+07:21:51    e.g. 'Which colour has snib pink? snib of' -> ' pink is yellow.\n\nWhich colour has snib yellow? snib of yellow is black.\n\nWhich colour has snib black? snib of'  (want black)
+07:21:55    e.g. 'Which colour has snib pink?' -> ' The answer is yellow.\n\nSo, the snib of pink is yellow.\n\nSo, the answer is yellow.\n\nWait, but the question is:'  (want black)
+07:21:59    e.g. 'pink is the snib of' -> ' yellow.\nyellow is the snib of black.\nblack is the snib of red.\nred is the snib of navy.\nnavy is the snib of w'  (want black)
+07:22:03    e.g. 'snib of the snib of black:' -> ' snib of black is pink, snib of pink is yellow. So yellow.\nsnib of the snib of red: snib of red is white, snib'  (want yellow)
+07:22:07    e.g. 'snib of black is' -> ' pink.\nsnib of pink is yellow.\nsnib of yellow is black.\nsnib of red is white.\nsnib of white is navy.\nsnib of n'  (want pink)
+07:27:34 applied_started  floor   1/64 = 2%
+07:27:34 applied_started  ceiling 7/64 = 11%
+07:27:34 applied_bare     floor   0/64 = 0%
+07:27:34 applied_bare     ceiling 3/64 = 5%
+07:27:34 inverse_started  floor   0/32 = 0%
+07:27:34 inverse_started  ceiling 0/32 = 0%
+07:27:34 inverse_question floor   0/32 = 0%
+07:27:34 inverse_question ceiling 0/32 = 0%
+07:27:34 inverse_rev      floor   0/32 = 0%
+07:27:34 inverse_rev      ceiling 23/32 = 72%
+07:27:34 chained_cot      floor   0/32 = 0%
+07:27:34 chained_cot      ceiling 32/32 = 100%
+07:27:34 direct           floor   0/32 = 0%
+07:27:34 direct           ceiling 32/32 = 100%

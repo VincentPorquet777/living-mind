@@ -1,0 +1,11 @@
+07:40:27 model Qwen/Qwen3-4B bfloat16 layers 36 targets ['gate_proj', 'up_proj', 'down_proj'] GPU GB 8.1
+07:40:31 general questions: 121 of 145 answered by the bare model; keeping 100
+07:40:45 69 fact floor {'direct': 0.0, 'applied': 0.0, 'chained': 0.0, 'inverse': 0.125, 'chained_1step': 0.0, 'unrelated': 1.0} ceiling {'direct': 1.0, 'applied': 0.71875, 'chained': 1.0, 'inverse': 0.75, 'chained_1step': 0.25}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  losses.append(float(loss))
+07:43:21 69 fact T {'direct': 1.0, 'applied': 0.719, 'chained': 0.0, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 0.99, 'neutral_kl': 0.076, 'change_total': 0.009, 'loss_first': 1.677, 'loss_last': 0.073, 'write_seconds': 122.3}
+07:45:34 69 fact O {'direct': 1.0, 'applied': 0.625, 'chained': 0.5, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.038, 'change_total': 0.006, 'loss_first': 2.209, 'loss_last': 1.329, 'write_seconds': 123.1}
+07:47:51 69 fact A {'direct': 1.0, 'applied': 0.469, 'chained': 0.375, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 1.0, 'neutral_kl': 0.038, 'change_total': 0.008, 'loss_first': 0.385, 'loss_last': 0.149, 'write_seconds': 127.0}
+07:53:20 69 fact L {'direct': 1.0, 'applied': 0.688, 'chained': 0.875, 'inverse': 0.0, 'chained_1step': 0.0, 'unrelated': 0.93, 'neutral_kl': 0.171, 'change_total': 0.018, 'write_seconds': 320.4}
+08:02:18 69 rule floor {'rule_shown': 0.0, 'rule_longer': 0.0, 'fact_direct': 0.0, 'unrelated': 1.0} ceiling {'rule_shown': 0.90625, 'rule_longer': 0.046875, 'fact_direct': 1.0}

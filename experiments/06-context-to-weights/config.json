@@ -1,0 +1,35 @@
+{
+ "frozen": "2026-12-18 16:50 UTC, after the seed-69 pilot (pilot-*.log, formats-*.log). No tuning after this.",
+ "settings": {
+  "model": "Qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "n_words": 8,
+  "n_probes": 256,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "target_modules": [
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "lr": 0.0002,
+  "steps": 200,
+  "batch": 8,
+  "a_out_weight": 0.015,
+  "topk": 64,
+  "ridge_alpha": 0.1,
+  "l_rank": 64,
+  "l_max_rows": 4096,
+  "replay_per_lesson": 64,
+  "part2_lessons": 8
+ },
+ "chosen_on_pilot": {
+  "model": "Qwen3-1.7B failed the in-context ceiling (applied 0%, chained/inverse <50% with every wording); Qwen3-4B used, bf16, frozen.",
+  "wording": "fixed preamble FRAME in lessons.py shown to every run; 7 wording rounds logged in formats-*.log",
+  "ridge_alpha": "L on the fact lesson, seed 69, same pod: 0.01 -> direct 1.00 applied 0.69; 0.1 -> 1.00/0.69; 1 -> 1.00/0.66; 10 -> 0.62/0.00. Rule set beforehand: best direct+applied, ties by least damage; 0.01 and 0.1 tie, 0.1 does less damage (unrelated 0.85 vs 0.82).",
+  "a_out_weight": "0.015: output term about 17% of A's starting loss (0.1 made it 57%; the brief asks for a small weight)",
+  "T_O_A_steps_lr": "200 steps, lr 2e-4, batch 8, LoRA r16 alpha32 on MLP gate/up/down: every method reached 100% direct on the pilot, so not tuned further"
+ },
+ "hardware": "RunPod RTX 3090 and RTX 3090 Ti (24 GB); the local RTX 3080 10 GB spilled into system memory with the 4B model",
+ "not_run": "H (Doc-to-LoRA compiler): not attempted, to keep inside the budget"
+}

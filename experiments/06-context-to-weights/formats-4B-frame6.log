@@ -1,0 +1,16 @@
+07:04:41 round 6 Qwen/Qwen3-4B
+07:05:18    e.g. 'snib of each of white white white:' -> ' white.\nsnib of each of red red red: red.\nsnib of each of yellow yellow yellow: yellow.\nsnib of each of black '  (want ['navy', 'navy', 'navy'])
+07:05:22    e.g. 'pink is the snib of' -> ' yellow.\nyellow is the snib of black.\nblack is the snib of pink.\nred is the snib of navy.\nnavy is the snib of '  (want black)
+07:05:26    e.g. 'snib of the snib of black:' -> ' snib of black is pink, snib of pink is yellow.\nsnib of the snib of red: snib of red is white, snib of white i'  (want yellow)
+07:05:31    e.g. 'snib of the snib of black is' -> ' red.\nsnib of the snib of red is yellow.\nsnib of the snib of yellow is black.\nsnib of the snib of pink is whit'  (want yellow)
+07:05:35    e.g. 'snib of black is' -> ' pink.\nsnib of pink is yellow.\nsnib of yellow is black.\nsnib of red is white.\nsnib of white is navy.\nsnib of n'  (want pink)
+07:08:02 applied_each  floor   0/64 = 0%
+07:08:02 applied_each  ceiling 13/64 = 20%
+07:08:02 inverse_rev   floor   0/32 = 0%
+07:08:02 inverse_rev   ceiling 24/32 = 75%
+07:08:02 chained_cot   floor   3/32 = 9%
+07:08:02 chained_cot   ceiling 32/32 = 100%
+07:08:02 chained_1step floor   1/32 = 3%
+07:08:02 chained_1step ceiling 2/32 = 6%
+07:08:02 direct        floor   0/32 = 0%
+07:08:02 direct        ceiling 32/32 = 100%

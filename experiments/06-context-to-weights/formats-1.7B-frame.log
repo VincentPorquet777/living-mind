@@ -1,0 +1,31 @@
+06:46:08 round 2 (preamble) Qwen/Qwen3-1.7B torch.float32
+06:46:11    e.g. 'snib of black is' -> ' pink.\nsnib of navy is red.\nsnib of yellow is black.\nsnib of pink is y'
+06:46:14    e.g. 'snib of white navy pink is' -> ' black.\nsnib of black navy is white.\nsnib of navy is red.\nsnib of red '
+06:46:16    e.g. 'snib of the snib of black is' -> ' red.\nsnib of the snib of red is black.\nsnib of the snib of navy is wh'
+06:46:18    e.g. 'snib of the snib of black:' -> ' is white.\nsnib of the snib of red: is white.\nsnib of the snib of navy'
+06:46:21    e.g. 'The colour whose snib is pink is' -> ' yellow.\nThe colour whose snib is black is navy.\nThe colour whose snib'
+06:46:44 words=8 direct       floor   0/24 = 0%
+06:46:44 words=8 direct       ceiling 24/24 = 100%
+06:46:44 words=8 applied      floor   0/48 = 0%
+06:46:44 words=8 applied      ceiling 0/48 = 0%
+06:46:44 words=8 chained      floor   0/24 = 0%
+06:46:44 words=8 chained      ceiling 4/24 = 17%
+06:46:44 words=8 chained_cot  floor   1/24 = 4%
+06:46:44 words=8 chained_cot  ceiling 4/24 = 17%
+06:46:44 words=8 inverse      floor   3/24 = 12%
+06:46:44 words=8 inverse      ceiling 7/24 = 29%
+06:46:46    e.g. 'snib of green is' -> ' black.\nsnib of blue is green.\nsnib of teal is grey.\nsnib of grey is b'
+06:46:49    e.g. 'snib of blue black teal is' -> ' grey.\nsnib of grey is blue.\nsnib of black is teal.\nsnib of teal is gr'
+06:46:51    e.g. 'snib of the snib of green is' -> ' grey.\nsnib of the snib of blue is black.\nsnib of the snib of teal is '
+06:46:53    e.g. 'snib of the snib of green:' -> ' black.\nsnib of the snib of blue: green.\nsnib of the snib of teal: gre'
+06:46:55    e.g. 'The colour whose snib is black is' -> ' grey.\nThe colour whose snib is teal is blue.\nThe colour whose snib is'
+06:47:17 words=5 direct       floor   0/15 = 0%
+06:47:17 words=5 direct       ceiling 15/15 = 100%
+06:47:17 words=5 applied      floor   0/48 = 0%
+06:47:17 words=5 applied      ceiling 0/48 = 0%
+06:47:17 words=5 chained      floor   0/15 = 0%
+06:47:17 words=5 chained      ceiling 2/15 = 13%
+06:47:17 words=5 chained_cot  floor   2/15 = 13%
+06:47:17 words=5 chained_cot  ceiling 7/15 = 47%
+06:47:17 words=5 inverse      floor   1/15 = 7%
+06:47:17 words=5 inverse      ceiling 7/15 = 47%
