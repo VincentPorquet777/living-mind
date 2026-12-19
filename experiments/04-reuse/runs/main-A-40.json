@@ -1,0 +1,2912 @@
+{
+ "arm": "A",
+ "seed": 40,
+ "skills": [
+  {
+   "skill": "tursa",
+   "brick": "zarn",
+   "final": "swap_first_two",
+   "cost": 32,
+   "cost_text": "32",
+   "carried": 32,
+   "tries": [
+    {
+     "layer": "tursa",
+     "drip": 8,
+     "replay_pool": 128,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.96875,
+     "outcome": "set_aside",
+     "sleep_steps": 1020,
+     "steps_run": 1020,
+     "best_wake_acc": 0.46875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.40625,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.40625,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.40625,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.375,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.40625,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.375,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.375,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 600,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 620,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 640,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 660,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 680,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 700,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 720,
+       "acc": 0.46875,
+       "loss": 0.0
+      },
+      {
+       "step": 740,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 760,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 780,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 800,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 820,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 840,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 860,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 880,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 900,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 920,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 940,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 960,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 980,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 1000,
+       "acc": 0.4375,
+       "loss": 0.0
+      },
+      {
+       "step": 1020,
+       "acc": 0.4375,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.3671875,
+     "fresh_work_acc": 1.0,
+     "seconds": 248.8,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 16,
+     "replay_pool": 128,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.96875,
+     "outcome": "resolved",
+     "sleep_steps": 460,
+     "steps_run": 480,
+     "best_wake_acc": 0.9375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.59375,
+       "loss": 0.0003
+      },
+      {
+       "step": 300,
+       "acc": 0.65625,
+       "loss": 0.0015
+      },
+      {
+       "step": 320,
+       "acc": 0.53125,
+       "loss": 0.0002
+      },
+      {
+       "step": 340,
+       "acc": 0.59375,
+       "loss": 0.0008
+      },
+      {
+       "step": 360,
+       "acc": 0.5,
+       "loss": 0.0005
+      },
+      {
+       "step": 380,
+       "acc": 0.40625,
+       "loss": 0.0016
+      },
+      {
+       "step": 400,
+       "acc": 0.6875,
+       "loss": 0.0013
+      },
+      {
+       "step": 420,
+       "acc": 0.84375,
+       "loss": 0.0003
+      },
+      {
+       "step": 440,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 460,
+       "acc": 0.9375,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.9375,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.7265625,
+     "fresh_work_acc": 1.0,
+     "seconds": 111.1,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 32,
+     "replay_pool": 128,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.96875,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 1.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 1.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.96875,
+       "loss": 0.1794
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.9765625,
+     "fresh_work_acc": 1.0,
+     "seconds": 64.8,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.9765625,
+   "fresh_work_acc": 1.0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.96875,
+   "position": 1
+  },
+  {
+   "skill": "kluma",
+   "brick": "mip",
+   "final": "swap_first_two",
+   "cost": 64,
+   "cost_text": "64",
+   "carried": 64,
+   "tries": [
+    {
+     "layer": "kluma",
+     "drip": 8,
+     "replay_pool": 160,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 580,
+     "steps_run": 580,
+     "best_wake_acc": 0.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.0,
+       "loss": 0.0002
+      },
+      {
+       "step": 300,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 340,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 360,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 380,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 400,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 440,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 460,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.0,
+       "loss": 0.0002
+      },
+      {
+       "step": 520,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 560,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.0,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.0078125,
+     "fresh_work_acc": 0.0078125,
+     "seconds": 138.7,
+     "success": false
+    },
+    {
+     "layer": "kluma",
+     "drip": 16,
+     "replay_pool": 160,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 660,
+     "steps_run": 660,
+     "best_wake_acc": 0.125,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.03125,
+       "loss": 0.0038
+      },
+      {
+       "step": 300,
+       "acc": 0.09375,
+       "loss": 0.0179
+      },
+      {
+       "step": 320,
+       "acc": 0.09375,
+       "loss": 0.0004
+      },
+      {
+       "step": 340,
+       "acc": 0.0625,
+       "loss": 0.0007
+      },
+      {
+       "step": 360,
+       "acc": 0.125,
+       "loss": 0.0003
+      },
+      {
+       "step": 380,
+       "acc": 0.09375,
+       "loss": 0.0003
+      },
+      {
+       "step": 400,
+       "acc": 0.09375,
+       "loss": 0.0001
+      },
+      {
+       "step": 420,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 440,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 460,
+       "acc": 0.09375,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.09375,
+       "loss": 0.0001
+      },
+      {
+       "step": 500,
+       "acc": 0.09375,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.09375,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.09375,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 600,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 620,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 640,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 660,
+       "acc": 0.125,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.015625,
+     "fresh_work_acc": 0.015625,
+     "seconds": 157.8,
+     "success": false
+    },
+    {
+     "layer": "kluma",
+     "drip": 32,
+     "replay_pool": 160,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 580,
+     "steps_run": 580,
+     "best_wake_acc": 0.53125,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.53125,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 340,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 360,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 380,
+       "acc": 0.5,
+       "loss": 0.0001
+      },
+      {
+       "step": 400,
+       "acc": 0.4375,
+       "loss": 0.0001
+      },
+      {
+       "step": 420,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 440,
+       "acc": 0.46875,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 500,
+       "acc": 0.46875,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.5,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.5,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.5,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.53125,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.4921875,
+     "fresh_work_acc": 0.5,
+     "seconds": 138.4,
+     "success": false
+    },
+    {
+     "layer": "kluma",
+     "drip": 64,
+     "replay_pool": 160,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "resolved",
+     "sleep_steps": 340,
+     "steps_run": 360,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 340,
+       "acc": 0.90625,
+       "loss": 0.0001
+      },
+      {
+       "step": 360,
+       "acc": 0.90625,
+       "loss": 0.0001
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.8359375,
+     "fresh_work_acc": 0.8359375,
+     "seconds": 80.2,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.8359375,
+   "fresh_work_acc": 0.8359375,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "position": 2
+  },
+  {
+   "skill": "hask",
+   "brick": "zarn",
+   "final": "swap_ends",
+   "cost": 8,
+   "cost_text": "8",
+   "carried": 8,
+   "tries": [
+    {
+     "layer": "hask",
+     "drip": 8,
+     "replay_pool": 224,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.125,
+     "surprise_work_acc": 0.28125,
+     "outcome": "set_aside",
+     "sleep_steps": 900,
+     "steps_run": 900,
+     "best_wake_acc": 0.9375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.78125,
+       "loss": 0.0018
+      },
+      {
+       "step": 300,
+       "acc": 0.8125,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.8125,
+       "loss": 0.0111
+      },
+      {
+       "step": 340,
+       "acc": 0.8125,
+       "loss": 0.0026
+      },
+      {
+       "step": 360,
+       "acc": 0.90625,
+       "loss": 0.0004
+      },
+      {
+       "step": 380,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 400,
+       "acc": 0.75,
+       "loss": 0.0092
+      },
+      {
+       "step": 420,
+       "acc": 0.34375,
+       "loss": 0.0312
+      },
+      {
+       "step": 440,
+       "acc": 0.5,
+       "loss": 0.0004
+      },
+      {
+       "step": 460,
+       "acc": 0.53125,
+       "loss": 0.0016
+      },
+      {
+       "step": 480,
+       "acc": 0.65625,
+       "loss": 0.005
+      },
+      {
+       "step": 500,
+       "acc": 0.65625,
+       "loss": 0.0436
+      },
+      {
+       "step": 520,
+       "acc": 0.59375,
+       "loss": 0.0006
+      },
+      {
+       "step": 540,
+       "acc": 0.46875,
+       "loss": 0.0318
+      },
+      {
+       "step": 560,
+       "acc": 0.625,
+       "loss": 0.0283
+      },
+      {
+       "step": 580,
+       "acc": 0.75,
+       "loss": 0.0036
+      },
+      {
+       "step": 600,
+       "acc": 0.9375,
+       "loss": 0.0003
+      },
+      {
+       "step": 620,
+       "acc": 0.8125,
+       "loss": 0.0141
+      },
+      {
+       "step": 640,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 660,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 680,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 700,
+       "acc": 0.90625,
+       "loss": 0.004
+      },
+      {
+       "step": 720,
+       "acc": 0.75,
+       "loss": 0.0
+      },
+      {
+       "step": 740,
+       "acc": 0.84375,
+       "loss": 0.0017
+      },
+      {
+       "step": 760,
+       "acc": 0.875,
+       "loss": 0.0
+      },
+      {
+       "step": 780,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 800,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 820,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 840,
+       "acc": 0.78125,
+       "loss": 0.0
+      },
+      {
+       "step": 860,
+       "acc": 0.8125,
+       "loss": 0.0001
+      },
+      {
+       "step": 880,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 900,
+       "acc": 0.90625,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.8671875,
+     "fresh_work_acc": 0.9921875,
+     "seconds": 218.9,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.8671875,
+   "fresh_work_acc": 0.9921875,
+   "surprise_acc": 0.125,
+   "surprise_work_acc": 0.28125,
+   "position": 3
+  },
+  {
+   "skill": "brelo",
+   "brick": "zarn",
+   "final": "repeat_first",
+   "cost": 8,
+   "cost_text": "8",
+   "carried": 8,
+   "tries": [
+    {
+     "layer": "brelo",
+     "drip": 8,
+     "replay_pool": 232,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.96875,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 1.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 1.0,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 1.0,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 1.0,
+     "fresh_work_acc": 1.0,
+     "seconds": 64.9,
+     "success": true
+    }
+   ],
+   "fresh_acc": 1.0,
+   "fresh_work_acc": 1.0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.96875,
+   "position": 4
+  },
+  {
+   "skill": "gonif",
+   "brick": "zarn",
+   "final": "swap_last_two",
+   "cost": 32,
+   "cost_text": "32",
+   "carried": 32,
+   "tries": [
+    {
+     "layer": "gonif",
+     "drip": 8,
+     "replay_pool": 240,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "set_aside",
+     "sleep_steps": 620,
+     "steps_run": 620,
+     "best_wake_acc": 0.21875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.09375,
+       "loss": 0.0014
+      },
+      {
+       "step": 300,
+       "acc": 0.125,
+       "loss": 0.0024
+      },
+      {
+       "step": 320,
+       "acc": 0.21875,
+       "loss": 0.0007
+      },
+      {
+       "step": 340,
+       "acc": 0.1875,
+       "loss": 0.0003
+      },
+      {
+       "step": 360,
+       "acc": 0.09375,
+       "loss": 0.0117
+      },
+      {
+       "step": 380,
+       "acc": 0.15625,
+       "loss": 0.0002
+      },
+      {
+       "step": 400,
+       "acc": 0.09375,
+       "loss": 0.0105
+      },
+      {
+       "step": 420,
+       "acc": 0.125,
+       "loss": 0.0008
+      },
+      {
+       "step": 440,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 460,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 500,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.125,
+       "loss": 0.0001
+      },
+      {
+       "step": 540,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 600,
+       "acc": 0.125,
+       "loss": 0.0
+      },
+      {
+       "step": 620,
+       "acc": 0.125,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.109375,
+     "fresh_work_acc": 1.0,
+     "seconds": 150.9,
+     "success": false
+    },
+    {
+     "layer": "gonif",
+     "drip": 16,
+     "replay_pool": 240,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "set_aside",
+     "sleep_steps": 1120,
+     "steps_run": 1120,
+     "best_wake_acc": 0.6875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.5,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.53125,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.53125,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.5625,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.5625,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.5625,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.59375,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.59375,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.59375,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 600,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 620,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 640,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 660,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 680,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 700,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 720,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 740,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 760,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 780,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 800,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 820,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 840,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 860,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 880,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 900,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 920,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 940,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 960,
+       "acc": 0.65625,
+       "loss": 0.0
+      },
+      {
+       "step": 980,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1000,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1020,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1040,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1060,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1080,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1100,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 1120,
+       "acc": 0.6875,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.59375,
+     "fresh_work_acc": 1.0,
+     "seconds": 276.6,
+     "success": false
+    },
+    {
+     "layer": "gonif",
+     "drip": 32,
+     "replay_pool": 240,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "resolved",
+     "sleep_steps": 460,
+     "steps_run": 480,
+     "best_wake_acc": 0.9375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.90625,
+       "loss": 0.0017
+      },
+      {
+       "step": 300,
+       "acc": 0.6875,
+       "loss": 0.0056
+      },
+      {
+       "step": 320,
+       "acc": 0.6875,
+       "loss": 0.0087
+      },
+      {
+       "step": 340,
+       "acc": 0.9375,
+       "loss": 0.0003
+      },
+      {
+       "step": 360,
+       "acc": 0.8125,
+       "loss": 0.013
+      },
+      {
+       "step": 380,
+       "acc": 0.6875,
+       "loss": 0.024
+      },
+      {
+       "step": 400,
+       "acc": 0.8125,
+       "loss": 0.0124
+      },
+      {
+       "step": 420,
+       "acc": 0.9375,
+       "loss": 0.0011
+      },
+      {
+       "step": 440,
+       "acc": 0.84375,
+       "loss": 0.0225
+      },
+      {
+       "step": 460,
+       "acc": 0.9375,
+       "loss": 0.0195
+      },
+      {
+       "step": 480,
+       "acc": 0.90625,
+       "loss": 0.0013
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.875,
+     "fresh_work_acc": 1.0,
+     "seconds": 110.8,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.875,
+   "fresh_work_acc": 1.0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 1.0,
+   "position": 5
+  },
+  {
+   "skill": "rufen",
+   "brick": "mip",
+   "final": "swap_last_two",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "rufen",
+     "drip": 8,
+     "replay_pool": 272,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 720,
+     "steps_run": 720,
+     "best_wake_acc": 0.75,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.71875,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.71875,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.71875,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.71875,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.75,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.75,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.71875,
+       "loss": 0.0001
+      },
+      {
+       "step": 500,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.71875,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.46875,
+       "loss": 0.0003
+      },
+      {
+       "step": 560,
+       "acc": 0.75,
+       "loss": 0.0205
+      },
+      {
+       "step": 580,
+       "acc": 0.40625,
+       "loss": 0.0006
+      },
+      {
+       "step": 600,
+       "acc": 0.59375,
+       "loss": 0.0003
+      },
+      {
+       "step": 620,
+       "acc": 0.59375,
+       "loss": 0.0001
+      },
+      {
+       "step": 640,
+       "acc": 0.53125,
+       "loss": 0.0
+      },
+      {
+       "step": 660,
+       "acc": 0.4375,
+       "loss": 0.0214
+      },
+      {
+       "step": 680,
+       "acc": 0.3125,
+       "loss": 0.0727
+      },
+      {
+       "step": 700,
+       "acc": 0.15625,
+       "loss": 0.0956
+      },
+      {
+       "step": 720,
+       "acc": 0.21875,
+       "loss": 0.0359
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.3359375,
+     "fresh_work_acc": 0.5390625,
+     "seconds": 177.4,
+     "success": false
+    },
+    {
+     "layer": "rufen",
+     "drip": 16,
+     "replay_pool": 272,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 0.96875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.96875,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.96875,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.8671875,
+     "fresh_work_acc": 0.9296875,
+     "seconds": 65.1,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.8671875,
+   "fresh_work_acc": 0.9296875,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "position": 6
+  },
+  {
+   "skill": "pelk",
+   "brick": "zarn",
+   "final": "first_to_end",
+   "cost": 8,
+   "cost_text": "8",
+   "carried": 8,
+   "tries": [
+    {
+     "layer": "pelk",
+     "drip": 8,
+     "replay_pool": 288,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.15625,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 0.9375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.90625,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.9375,
+       "loss": 0.0001
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.8515625,
+     "fresh_work_acc": 1.0,
+     "seconds": 65.9,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.8515625,
+   "fresh_work_acc": 1.0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.15625,
+   "position": 7
+  },
+  {
+   "skill": "vimo",
+   "brick": "zarn",
+   "final": "last_to_front",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "vimo",
+     "drip": 8,
+     "replay_pool": 296,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "set_aside",
+     "sleep_steps": 860,
+     "steps_run": 860,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.53125,
+       "loss": 0.006
+      },
+      {
+       "step": 300,
+       "acc": 0.59375,
+       "loss": 0.0017
+      },
+      {
+       "step": 320,
+       "acc": 0.5,
+       "loss": 0.0263
+      },
+      {
+       "step": 340,
+       "acc": 0.46875,
+       "loss": 0.038
+      },
+      {
+       "step": 360,
+       "acc": 0.75,
+       "loss": 0.0006
+      },
+      {
+       "step": 380,
+       "acc": 0.6875,
+       "loss": 0.0003
+      },
+      {
+       "step": 400,
+       "acc": 0.71875,
+       "loss": 0.0018
+      },
+      {
+       "step": 420,
+       "acc": 0.5625,
+       "loss": 0.0005
+      },
+      {
+       "step": 440,
+       "acc": 0.65625,
+       "loss": 0.0008
+      },
+      {
+       "step": 460,
+       "acc": 0.8125,
+       "loss": 0.0002
+      },
+      {
+       "step": 480,
+       "acc": 0.75,
+       "loss": 0.0003
+      },
+      {
+       "step": 500,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 520,
+       "acc": 0.78125,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.875,
+       "loss": 0.0006
+      },
+      {
+       "step": 560,
+       "acc": 0.90625,
+       "loss": 0.0566
+      },
+      {
+       "step": 580,
+       "acc": 0.78125,
+       "loss": 0.0093
+      },
+      {
+       "step": 600,
+       "acc": 0.75,
+       "loss": 0.0002
+      },
+      {
+       "step": 620,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 640,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 660,
+       "acc": 0.71875,
+       "loss": 0.0001
+      },
+      {
+       "step": 680,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 700,
+       "acc": 0.78125,
+       "loss": 0.0002
+      },
+      {
+       "step": 720,
+       "acc": 0.75,
+       "loss": 0.0406
+      },
+      {
+       "step": 740,
+       "acc": 0.65625,
+       "loss": 0.0005
+      },
+      {
+       "step": 760,
+       "acc": 0.71875,
+       "loss": 0.0034
+      },
+      {
+       "step": 780,
+       "acc": 0.6875,
+       "loss": 0.0001
+      },
+      {
+       "step": 800,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 820,
+       "acc": 0.5,
+       "loss": 0.0
+      },
+      {
+       "step": 840,
+       "acc": 0.625,
+       "loss": 0.0
+      },
+      {
+       "step": 860,
+       "acc": 0.78125,
+       "loss": 0.0001
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.7578125,
+     "fresh_work_acc": 1.0,
+     "seconds": 211.0,
+     "success": false
+    },
+    {
+     "layer": "vimo",
+     "drip": 16,
+     "replay_pool": 296,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "resolved",
+     "sleep_steps": 300,
+     "steps_run": 320,
+     "best_wake_acc": 0.96875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.875,
+       "loss": 0.0005
+      },
+      {
+       "step": 300,
+       "acc": 0.96875,
+       "loss": 0.0014
+      },
+      {
+       "step": 320,
+       "acc": 0.90625,
+       "loss": 0.0003
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.859375,
+     "fresh_work_acc": 0.96875,
+     "seconds": 70.2,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.859375,
+   "fresh_work_acc": 0.96875,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 1.0,
+   "position": 8
+  },
+  {
+   "skill": "nidel",
+   "brick": "mip",
+   "final": "repeat_first",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "nidel",
+     "drip": 8,
+     "replay_pool": 312,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 680,
+     "steps_run": 680,
+     "best_wake_acc": 1.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.875,
+       "loss": 0.0474
+      },
+      {
+       "step": 300,
+       "acc": 0.875,
+       "loss": 0.0003
+      },
+      {
+       "step": 320,
+       "acc": 0.96875,
+       "loss": 0.0001
+      },
+      {
+       "step": 340,
+       "acc": 0.6875,
+       "loss": 0.0035
+      },
+      {
+       "step": 360,
+       "acc": 0.75,
+       "loss": 0.0239
+      },
+      {
+       "step": 380,
+       "acc": 1.0,
+       "loss": 0.0039
+      },
+      {
+       "step": 400,
+       "acc": 0.59375,
+       "loss": 0.0016
+      },
+      {
+       "step": 420,
+       "acc": 0.84375,
+       "loss": 0.0022
+      },
+      {
+       "step": 440,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 460,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 480,
+       "acc": 0.75,
+       "loss": 0.0002
+      },
+      {
+       "step": 500,
+       "acc": 0.9375,
+       "loss": 0.0151
+      },
+      {
+       "step": 520,
+       "acc": 0.75,
+       "loss": 0.0094
+      },
+      {
+       "step": 540,
+       "acc": 1.0,
+       "loss": 0.0001
+      },
+      {
+       "step": 560,
+       "acc": 0.78125,
+       "loss": 0.0014
+      },
+      {
+       "step": 580,
+       "acc": 0.75,
+       "loss": 0.0002
+      },
+      {
+       "step": 600,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 620,
+       "acc": 0.75,
+       "loss": 0.0259
+      },
+      {
+       "step": 640,
+       "acc": 0.8125,
+       "loss": 0.0001
+      },
+      {
+       "step": 660,
+       "acc": 0.59375,
+       "loss": 0.0319
+      },
+      {
+       "step": 680,
+       "acc": 0.75,
+       "loss": 0.1132
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.734375,
+     "fresh_work_acc": 0.75,
+     "seconds": 156.7,
+     "success": false
+    },
+    {
+     "layer": "nidel",
+     "drip": 16,
+     "replay_pool": 312,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 1.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.9375,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 1.0,
+       "loss": 0.0001
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.9453125,
+     "fresh_work_acc": 0.9921875,
+     "seconds": 64.8,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.9453125,
+   "fresh_work_acc": 0.9921875,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "position": 9
+  },
+  {
+   "skill": "dovo",
+   "brick": "mip",
+   "final": "first_to_end",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "dovo",
+     "drip": 8,
+     "replay_pool": 328,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.875,
+     "outcome": "set_aside",
+     "sleep_steps": 860,
+     "steps_run": 860,
+     "best_wake_acc": 0.8125,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.6875,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.46875,
+       "loss": 0.0001
+      },
+      {
+       "step": 360,
+       "acc": 0.46875,
+       "loss": 0.0013
+      },
+      {
+       "step": 380,
+       "acc": 0.625,
+       "loss": 0.0579
+      },
+      {
+       "step": 400,
+       "acc": 0.34375,
+       "loss": 0.0814
+      },
+      {
+       "step": 420,
+       "acc": 0.34375,
+       "loss": 0.0183
+      },
+      {
+       "step": 440,
+       "acc": 0.5,
+       "loss": 0.001
+      },
+      {
+       "step": 460,
+       "acc": 0.59375,
+       "loss": 0.0022
+      },
+      {
+       "step": 480,
+       "acc": 0.625,
+       "loss": 0.0066
+      },
+      {
+       "step": 500,
+       "acc": 0.5625,
+       "loss": 0.0014
+      },
+      {
+       "step": 520,
+       "acc": 0.4375,
+       "loss": 0.004
+      },
+      {
+       "step": 540,
+       "acc": 0.53125,
+       "loss": 0.054
+      },
+      {
+       "step": 560,
+       "acc": 0.8125,
+       "loss": 0.011
+      },
+      {
+       "step": 580,
+       "acc": 0.71875,
+       "loss": 0.0002
+      },
+      {
+       "step": 600,
+       "acc": 0.5625,
+       "loss": 0.0466
+      },
+      {
+       "step": 620,
+       "acc": 0.40625,
+       "loss": 0.0532
+      },
+      {
+       "step": 640,
+       "acc": 0.625,
+       "loss": 0.0073
+      },
+      {
+       "step": 660,
+       "acc": 0.6875,
+       "loss": 0.0002
+      },
+      {
+       "step": 680,
+       "acc": 0.65625,
+       "loss": 0.0001
+      },
+      {
+       "step": 700,
+       "acc": 0.6875,
+       "loss": 0.0001
+      },
+      {
+       "step": 720,
+       "acc": 0.65625,
+       "loss": 0.0003
+      },
+      {
+       "step": 740,
+       "acc": 0.5625,
+       "loss": 0.0004
+      },
+      {
+       "step": 760,
+       "acc": 0.53125,
+       "loss": 0.0001
+      },
+      {
+       "step": 780,
+       "acc": 0.625,
+       "loss": 0.0006
+      },
+      {
+       "step": 800,
+       "acc": 0.6875,
+       "loss": 0.0008
+      },
+      {
+       "step": 820,
+       "acc": 0.53125,
+       "loss": 0.0006
+      },
+      {
+       "step": 840,
+       "acc": 0.53125,
+       "loss": 0.0001
+      },
+      {
+       "step": 860,
+       "acc": 0.46875,
+       "loss": 0.0007
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.5234375,
+     "fresh_work_acc": 0.9296875,
+     "seconds": 208.5,
+     "success": false
+    },
+    {
+     "layer": "dovo",
+     "drip": 16,
+     "replay_pool": 328,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.875,
+     "outcome": "set_aside",
+     "sleep_steps": 580,
+     "steps_run": 580,
+     "best_wake_acc": 0.84375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 300,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 420,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 500,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.84375,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.9375,
+     "fresh_work_acc": 0.984375,
+     "seconds": 136.0,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.9375,
+   "fresh_work_acc": 0.984375,
+   "surprise_acc": 0.03125,
+   "surprise_work_acc": 0.875,
+   "position": 10
+  },
+  {
+   "skill": "sefin",
+   "brick": "mip",
+   "final": "last_to_front",
+   "cost": 32,
+   "cost_text": "32",
+   "carried": 32,
+   "tries": [
+    {
+     "layer": "sefin",
+     "drip": 8,
+     "replay_pool": 344,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "set_aside",
+     "sleep_steps": 640,
+     "steps_run": 640,
+     "best_wake_acc": 0.9375,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.8125,
+       "loss": 0.0084
+      },
+      {
+       "step": 300,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.8125,
+       "loss": 0.0005
+      },
+      {
+       "step": 340,
+       "acc": 0.9375,
+       "loss": 0.0001
+      },
+      {
+       "step": 360,
+       "acc": 0.625,
+       "loss": 0.1226
+      },
+      {
+       "step": 380,
+       "acc": 0.625,
+       "loss": 0.0246
+      },
+      {
+       "step": 400,
+       "acc": 0.71875,
+       "loss": 0.0296
+      },
+      {
+       "step": 420,
+       "acc": 0.59375,
+       "loss": 0.0009
+      },
+      {
+       "step": 440,
+       "acc": 0.4375,
+       "loss": 0.0015
+      },
+      {
+       "step": 460,
+       "acc": 0.59375,
+       "loss": 0.0024
+      },
+      {
+       "step": 480,
+       "acc": 0.84375,
+       "loss": 0.0004
+      },
+      {
+       "step": 500,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 520,
+       "acc": 0.75,
+       "loss": 0.0024
+      },
+      {
+       "step": 540,
+       "acc": 0.71875,
+       "loss": 0.0001
+      },
+      {
+       "step": 560,
+       "acc": 0.78125,
+       "loss": 0.0001
+      },
+      {
+       "step": 580,
+       "acc": 0.8125,
+       "loss": 0.0008
+      },
+      {
+       "step": 600,
+       "acc": 0.71875,
+       "loss": 0.0007
+      },
+      {
+       "step": 620,
+       "acc": 0.71875,
+       "loss": 0.0001
+      },
+      {
+       "step": 640,
+       "acc": 0.75,
+       "loss": 0.0001
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.7578125,
+     "fresh_work_acc": 0.984375,
+     "seconds": 153.4,
+     "success": false
+    },
+    {
+     "layer": "sefin",
+     "drip": 16,
+     "replay_pool": 344,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "set_aside",
+     "sleep_steps": 800,
+     "steps_run": 800,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.8125,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.875,
+       "loss": 0.0003
+      },
+      {
+       "step": 320,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 340,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 380,
+       "acc": 0.875,
+       "loss": 0.0002
+      },
+      {
+       "step": 400,
+       "acc": 0.875,
+       "loss": 0.0002
+      },
+      {
+       "step": 420,
+       "acc": 0.875,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.78125,
+       "loss": 0.0205
+      },
+      {
+       "step": 460,
+       "acc": 0.6875,
+       "loss": 0.0442
+      },
+      {
+       "step": 480,
+       "acc": 0.6875,
+       "loss": 0.0287
+      },
+      {
+       "step": 500,
+       "acc": 0.90625,
+       "loss": 0.0013
+      },
+      {
+       "step": 520,
+       "acc": 0.875,
+       "loss": 0.0007
+      },
+      {
+       "step": 540,
+       "acc": 0.8125,
+       "loss": 0.0007
+      },
+      {
+       "step": 560,
+       "acc": 0.71875,
+       "loss": 0.0013
+      },
+      {
+       "step": 580,
+       "acc": 0.8125,
+       "loss": 0.0071
+      },
+      {
+       "step": 600,
+       "acc": 0.78125,
+       "loss": 0.0034
+      },
+      {
+       "step": 620,
+       "acc": 0.65625,
+       "loss": 0.0039
+      },
+      {
+       "step": 640,
+       "acc": 0.84375,
+       "loss": 0.0002
+      },
+      {
+       "step": 660,
+       "acc": 0.78125,
+       "loss": 0.0006
+      },
+      {
+       "step": 680,
+       "acc": 0.90625,
+       "loss": 0.0132
+      },
+      {
+       "step": 700,
+       "acc": 0.875,
+       "loss": 0.0044
+      },
+      {
+       "step": 720,
+       "acc": 0.78125,
+       "loss": 0.0001
+      },
+      {
+       "step": 740,
+       "acc": 0.8125,
+       "loss": 0.0006
+      },
+      {
+       "step": 760,
+       "acc": 0.78125,
+       "loss": 0.0006
+      },
+      {
+       "step": 780,
+       "acc": 0.78125,
+       "loss": 0.0003
+      },
+      {
+       "step": 800,
+       "acc": 0.8125,
+       "loss": 0.0079
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.65625,
+     "fresh_work_acc": 1.0,
+     "seconds": 192.5,
+     "success": false
+    },
+    {
+     "layer": "sefin",
+     "drip": 32,
+     "replay_pool": 344,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 1.0,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 1.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 1.0,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 1.0,
+       "loss": 0.0003
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.984375,
+     "fresh_work_acc": 0.984375,
+     "seconds": 66.9,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.984375,
+   "fresh_work_acc": 0.984375,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 1.0,
+   "position": 11
+  },
+  {
+   "skill": "jopa",
+   "brick": "mip",
+   "final": "swap_ends",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "jopa",
+     "drip": 8,
+     "replay_pool": 376,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.96875,
+     "outcome": "set_aside",
+     "sleep_steps": 600,
+     "steps_run": 600,
+     "best_wake_acc": 0.875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.78125,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.875,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.71875,
+       "loss": 0.0004
+      },
+      {
+       "step": 340,
+       "acc": 0.25,
+       "loss": 0.0381
+      },
+      {
+       "step": 360,
+       "acc": 0.21875,
+       "loss": 0.0098
+      },
+      {
+       "step": 380,
+       "acc": 0.34375,
+       "loss": 0.0013
+      },
+      {
+       "step": 400,
+       "acc": 0.25,
+       "loss": 0.0033
+      },
+      {
+       "step": 420,
+       "acc": 0.28125,
+       "loss": 0.0197
+      },
+      {
+       "step": 440,
+       "acc": 0.28125,
+       "loss": 0.0016
+      },
+      {
+       "step": 460,
+       "acc": 0.25,
+       "loss": 0.0012
+      },
+      {
+       "step": 480,
+       "acc": 0.25,
+       "loss": 0.0111
+      },
+      {
+       "step": 500,
+       "acc": 0.21875,
+       "loss": 0.0002
+      },
+      {
+       "step": 520,
+       "acc": 0.25,
+       "loss": 0.0004
+      },
+      {
+       "step": 540,
+       "acc": 0.25,
+       "loss": 0.0004
+      },
+      {
+       "step": 560,
+       "acc": 0.21875,
+       "loss": 0.0001
+      },
+      {
+       "step": 580,
+       "acc": 0.28125,
+       "loss": 0.0185
+      },
+      {
+       "step": 600,
+       "acc": 0.28125,
+       "loss": 0.0009
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.296875,
+     "fresh_work_acc": 0.9921875,
+     "seconds": 143.4,
+     "success": false
+    },
+    {
+     "layer": "jopa",
+     "drip": 16,
+     "replay_pool": 376,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.96875,
+     "outcome": "resolved",
+     "sleep_steps": 400,
+     "steps_run": 420,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.90625,
+       "loss": 0.0016
+      },
+      {
+       "step": 320,
+       "acc": 0.8125,
+       "loss": 0.0005
+      },
+      {
+       "step": 340,
+       "acc": 0.875,
+       "loss": 0.0025
+      },
+      {
+       "step": 360,
+       "acc": 0.84375,
+       "loss": 0.0065
+      },
+      {
+       "step": 380,
+       "acc": 0.8125,
+       "loss": 0.0024
+      },
+      {
+       "step": 400,
+       "acc": 0.90625,
+       "loss": 0.0003
+      },
+      {
+       "step": 420,
+       "acc": 0.90625,
+       "loss": 0.0015
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.84375,
+     "fresh_work_acc": 0.9453125,
+     "seconds": 98.5,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.84375,
+   "fresh_work_acc": 0.9453125,
+   "surprise_acc": 0.03125,
+   "surprise_work_acc": 0.96875,
+   "position": 12
+  }
+ ],
+ "bricks": [
+  {
+   "layer": "zarn",
+   "drip": 64,
+   "replay_pool": 0,
+   "replay_per_batch": 0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": null,
+   "outcome": "resolved",
+   "sleep_steps": 60,
+   "steps_run": 80,
+   "best_wake_acc": 1.0,
+   "checks": [
+    {
+     "step": 20,
+     "acc": 0.0,
+     "loss": 1.0631
+    },
+    {
+     "step": 40,
+     "acc": 0.78125,
+     "loss": 0.0638
+    },
+    {
+     "step": 60,
+     "acc": 0.9375,
+     "loss": 0.0055
+    },
+    {
+     "step": 80,
+     "acc": 1.0,
+     "loss": 0.0007
+    }
+   ],
+   "train_acc": 1.0,
+   "fresh_acc": 0.953125,
+   "fresh_work_acc": null,
+   "seconds": 21.9
+  },
+  {
+   "layer": "mip",
+   "drip": 64,
+   "replay_pool": 64,
+   "replay_per_batch": 2,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "outcome": "resolved",
+   "sleep_steps": 60,
+   "steps_run": 80,
+   "best_wake_acc": 1.0,
+   "checks": [
+    {
+     "step": 20,
+     "acc": 0.1875,
+     "loss": 0.1702
+    },
+    {
+     "step": 40,
+     "acc": 0.8125,
+     "loss": 0.0058
+    },
+    {
+     "step": 60,
+     "acc": 1.0,
+     "loss": 0.0029
+    },
+    {
+     "step": 80,
+     "acc": 0.9375,
+     "loss": 0.0064
+    }
+   ],
+   "train_acc": 1.0,
+   "fresh_acc": 0.9453125,
+   "fresh_work_acc": 1.0,
+   "seconds": 25.2
+  }
+ ],
+ "order": [
+  "tursa",
+  "kluma",
+  "hask",
+  "brelo",
+  "gonif",
+  "rufen",
+  "pelk",
+  "vimo",
+  "nidel",
+  "dovo",
+  "sefin",
+  "jopa"
+ ],
+ "kept_at_end": {
+  "zarn": {
+   "acc": 1.0,
+   "work_acc": null
+  },
+  "mip": {
+   "acc": 0.9375,
+   "work_acc": 1.0
+  },
+  "tursa": {
+   "acc": 1.0,
+   "work_acc": 1.0
+  },
+  "kluma": {
+   "acc": 0.9453125,
+   "work_acc": 0.96875
+  },
+  "hask": {
+   "acc": 0.109375,
+   "work_acc": 0.9921875
+  },
+  "brelo": {
+   "acc": 0.703125,
+   "work_acc": 1.0
+  },
+  "gonif": {
+   "acc": 0.703125,
+   "work_acc": 1.0
+  },
+  "rufen": {
+   "acc": 0.5078125,
+   "work_acc": 0.8828125
+  },
+  "pelk": {
+   "acc": 0.4296875,
+   "work_acc": 1.0
+  },
+  "vimo": {
+   "acc": 0.3828125,
+   "work_acc": 0.9921875
+  },
+  "nidel": {
+   "acc": 0.6640625,
+   "work_acc": 0.9765625
+  },
+  "dovo": {
+   "acc": 0.609375,
+   "work_acc": 0.9765625
+  },
+  "sefin": {
+   "acc": 0.046875,
+   "work_acc": 0.0625
+  },
+  "jopa": {
+   "acc": 0.84375,
+   "work_acc": 0.9453125
+  }
+ },
+ "done": true,
+ "seconds_this_session": 3662.3
+}

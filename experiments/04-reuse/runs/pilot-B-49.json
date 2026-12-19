@@ -1,0 +1,358 @@
+{
+ "arm": "B",
+ "seed": 49,
+ "skills": [
+  {
+   "skill": "tursa",
+   "brick": "zarn",
+   "final": "swap_first_two",
+   "cost": 64,
+   "cost_text": "64",
+   "carried": 64,
+   "tries": [
+    {
+     "layer": "tursa",
+     "drip": 8,
+     "replay_pool": 0,
+     "replay_per_batch": 0,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 580,
+     "steps_run": 580,
+     "best_wake_acc": 0.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.0,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.0,
+     "fresh_work_acc": 0.0,
+     "seconds": 130.4,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 16,
+     "replay_pool": 0,
+     "replay_per_batch": 0,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 580,
+     "steps_run": 580,
+     "best_wake_acc": 0.0,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.0,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.0,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.0078125,
+     "fresh_work_acc": 0.0078125,
+     "seconds": 133.5,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 32,
+     "replay_pool": 0,
+     "replay_per_batch": 0,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 600,
+     "steps_run": 600,
+     "best_wake_acc": 0.28125,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.25,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.28125,
+       "loss": 0.0001
+      },
+      {
+       "step": 320,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 340,
+       "acc": 0.25,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.25,
+       "loss": 0.0
+      },
+      {
+       "step": 480,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 500,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 520,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 540,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 560,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 580,
+       "acc": 0.28125,
+       "loss": 0.0
+      },
+      {
+       "step": 600,
+       "acc": 0.28125,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.234375,
+     "fresh_work_acc": 0.234375,
+     "seconds": 133.5,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 64,
+     "replay_pool": 0,
+     "replay_per_batch": 0,
+     "surprise_acc": 0.0,
+     "surprise_work_acc": 0.0,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 0.96875,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.96875,
+       "loss": 0.0001
+      },
+      {
+       "step": 300,
+       "acc": 0.96875,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.953125,
+     "fresh_work_acc": 0.953125,
+     "seconds": 63.2,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.953125,
+   "fresh_work_acc": 0.953125,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "position": 1
+  }
+ ],
+ "bricks": [],
+ "order": [
+  "tursa"
+ ],
+ "done": true,
+ "seconds_this_session": 473.2
+}

@@ -1,0 +1,44 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:46:17 GPU NVIDIA GeForce RTX 5090, free VRAM 31.1 of 33.7 GB; mode run arm C
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<06:52,  1.33s/it]Loading weights:  76%|███████▌  | 236/311 [00:01<00:00, 228.08it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 205.68it/s]
+22:49:11     C seed 40 tursa drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 164.9 s)
+22:51:42     C seed 40 tursa drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 150.3 s)
+22:54:06     C seed 40 tursa drip  32: set_aside at 580 (fresh 0.12, work 0.12, train 1.00, surprise 0.00/0.00, 143.9 s)
+22:55:16     C seed 40 tursa drip  64: resolved at 280 (fresh 1.00, work 1.00, train 1.00, surprise 0.00/0.00, 70.9 s)
+22:55:21   C seed 40 #1 tursa: cost 64
+22:57:53     C seed 40 kluma drip   8: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 151.9 s)
+23:00:34     C seed 40 kluma drip  16: set_aside at 600 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 160.9 s)
+23:03:01     C seed 40 kluma drip  32: set_aside at 580 (fresh 0.12, work 0.12, train 1.00, surprise 0.00/0.00, 146.7 s)
+23:06:17     C seed 40 kluma drip  64: set_aside at 780 (fresh 0.77, work 0.77, train 1.00, surprise 0.00/0.00, 195.8 s)
+23:07:28     C seed 40 kluma drip 128: resolved at 280 (fresh 0.99, work 0.99, train 1.00, surprise 0.00/0.00, 71.4 s)
+23:07:33   C seed 40 #2 kluma: cost 128
+23:09:59     C seed 40 hask  drip   8: set_aside at 580 (fresh 0.14, work 0.91, train 1.00, surprise 0.00/0.06, 146.4 s)
+23:11:35     C seed 40 hask  drip  16: resolved at 360 (fresh 0.91, work 1.00, train 1.00, surprise 0.00/0.06, 96.1 s)
+23:11:40   C seed 40 #3 hask: cost 16
+23:13:42     C seed 40 brelo drip   8: resolved at 460 (fresh 0.98, work 0.98, train 1.00, surprise 0.00/0.97, 122.2 s)
+23:13:47   C seed 40 #4 brelo: cost 8
+23:17:20     C seed 40 gonif drip   8: set_aside at 800 (fresh 0.09, work 1.00, train 1.00, surprise 0.00/0.81, 213.1 s)
+23:19:59     C seed 40 gonif drip  16: set_aside at 620 (fresh 0.41, work 0.95, train 1.00, surprise 0.00/0.81, 158.5 s)
+23:21:10     C seed 40 gonif drip  32: resolved at 280 (fresh 0.96, work 1.00, train 1.00, surprise 0.00/0.81, 71.8 s)
+23:21:15   C seed 40 #5 gonif: cost 32
+23:22:45     C seed 40 rufen drip   8: resolved at 340 (fresh 0.84, work 1.00, train 1.00, surprise 0.00/0.00, 90.0 s)
+23:22:50   C seed 40 #6 rufen: cost 8
+23:24:30     C seed 40 pelk  drip   8: resolved at 400 (fresh 0.91, work 1.00, train 1.00, surprise 0.00/1.00, 100.1 s)
+23:24:33   C seed 40 #7 pelk: cost 8
+23:27:23     C seed 40 vimo  drip   8: set_aside at 680 (fresh 0.26, work 1.00, train 1.00, surprise 0.00/1.00, 169.7 s)
+23:28:34     C seed 40 vimo  drip  16: resolved at 280 (fresh 0.89, work 1.00, train 1.00, surprise 0.00/1.00, 71.3 s)
+23:28:39   C seed 40 #8 vimo: cost 16
+23:30:00     C seed 40 nidel drip   8: resolved at 320 (fresh 0.96, work 1.00, train 1.00, surprise 0.00/0.00, 80.6 s)
+23:30:04   C seed 40 #9 nidel: cost 8
+23:32:49     C seed 40 dovo  drip   8: set_aside at 640 (fresh 0.64, work 0.99, train 1.00, surprise 0.00/0.00, 164.5 s)
+23:35:17     C seed 40 dovo  drip  16: set_aside at 580 (fresh 0.72, work 0.98, train 1.00, surprise 0.00/0.00, 147.7 s)
+23:37:47     C seed 40 dovo  drip  32: set_aside at 580 (fresh 0.71, work 1.00, train 1.00, surprise 0.00/0.00, 150.3 s)
+23:39:17     C seed 40 dovo  drip  64: resolved at 340 (fresh 0.93, work 1.00, train 1.00, surprise 0.00/0.00, 89.8 s)
+23:39:21   C seed 40 #10 dovo: cost 64
+23:40:40     C seed 40 sefin drip   8: resolved at 320 (fresh 0.66, work 0.99, train 1.00, surprise 0.00/0.00, 78.7 s)
+23:42:25     C seed 40 sefin drip  16: resolved at 420 (fresh 0.74, work 0.99, train 1.00, surprise 0.00/0.00, 105.2 s)
+23:43:38     C seed 40 sefin drip  32: resolved at 280 (fresh 0.91, work 1.00, train 1.00, surprise 0.00/0.00, 73.1 s)
+23:43:43   C seed 40 #11 sefin: cost 32
+23:45:23     C seed 40 jopa  drip   8: resolved at 380 (fresh 0.91, work 1.00, train 1.00, surprise 0.03/1.00, 100.5 s)
+23:45:29   C seed 40 #12 jopa: cost 8
+23:46:06 C seed 40 finished in 59.8 min

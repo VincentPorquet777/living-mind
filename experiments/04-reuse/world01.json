@@ -1,0 +1,58 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "vocab_size": 12,
+ "train_lens": [
+  4,
+  5
+ ],
+ "long_lens": [
+  6,
+  7
+ ],
+ "n_drip": 64,
+ "n_wake": 32,
+ "n_test": 128,
+ "n_long": 64,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "lora_dropout": 0.0,
+ "target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "lr": 0.0002,
+ "batch": 8,
+ "replay_frac": 0.25,
+ "check_every": 20,
+ "wake_acc": 0.9,
+ "patience_checks": 15,
+ "max_steps": 1500,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "pilot_seed": 999,
+ "vocab_words": [
+  "red",
+  "blue",
+  "green",
+  "gold",
+  "pink",
+  "grey",
+  "black",
+  "white",
+  "purple",
+  "orange",
+  "brown",
+  "silver"
+ ],
+ "frozen_at": "2026-12-17 after pilot seed 999 (8 words: zarn 40 steps -> harder; 12 words len 4-5: zarn 60, cold dovo set aside at 320 with 0%)"
+}

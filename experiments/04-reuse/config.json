@@ -1,0 +1,54 @@
+{
+ "frozen": "2026-12-18 after the seed-49 pilot; nothing changed from the pilot settings",
+ "settings": {
+  "finals": [
+   "first_to_end",
+   "last_to_front",
+   "swap_first_two",
+   "swap_last_two",
+   "swap_ends",
+   "repeat_first"
+  ],
+  "sizes": [
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "success_acc": 0.8,
+  "n_fresh": 128,
+  "min_steps": 300,
+  "max_steps": 1500,
+  "skip_early_checks": true,
+  "brick_drip": 64,
+  "seeds": [
+   40,
+   41,
+   42
+  ],
+  "pilot_seed": 49,
+  "arm_b_seeds": [
+   40,
+   41,
+   42
+  ],
+  "max_train_words": 5
+ },
+ "cuts": "none: estimate fits 6 h of wall clock with 5 runs in parallel on one rented RTX 5090",
+ "hardware": "pilot on the local RTX 3080; main run on a rented RunPod RTX 5090 (5 runs at once; two 4090 pods on one host had a dead GPU and the A40 and 3090 were sold out)",
+ "names": {
+  "zarn+first_to_end": "pelk",
+  "mip+first_to_end": "dovo",
+  "zarn+last_to_front": "vimo",
+  "mip+last_to_front": "sefin",
+  "zarn+swap_first_two": "tursa",
+  "mip+swap_first_two": "kluma",
+  "zarn+swap_last_two": "gonif",
+  "mip+swap_last_two": "rufen",
+  "zarn+swap_ends": "hask",
+  "mip+swap_ends": "jopa",
+  "zarn+repeat_first": "brelo",
+  "mip+repeat_first": "nidel"
+ }
+}

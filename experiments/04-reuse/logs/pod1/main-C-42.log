@@ -1,0 +1,41 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:46:17 GPU NVIDIA GeForce RTX 5090, free VRAM 31.1 of 33.7 GB; mode run arm C
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<04:25,  1.17it/s]Loading weights:  56%|█████▋    | 175/311 [00:00<00:00, 249.72it/s]Loading weights:  89%|████████▉ | 278/311 [00:01<00:00, 254.77it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 203.63it/s]
+22:49:07     C seed 42 nidel drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 160.8 s)
+22:51:33     C seed 42 nidel drip  16: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 145.8 s)
+22:53:57     C seed 42 nidel drip  32: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 144.7 s)
+22:56:20     C seed 42 nidel drip  64: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 142.2 s)
+22:59:06     C seed 42 nidel drip 128: set_aside at 660 (fresh 0.95, work 0.95, train 1.00, surprise 0.00/0.00, 166.0 s)
+22:59:10   C seed 42 #1 nidel: cost 128
+23:01:37     C seed 42 jopa  drip   8: set_aside at 580 (fresh 0.06, work 0.43, train 1.00, surprise 0.00/0.50, 147.2 s)
+23:04:24     C seed 42 jopa  drip  16: set_aside at 640 (fresh 0.11, work 0.48, train 1.00, surprise 0.00/0.50, 166.4 s)
+23:07:40     C seed 42 jopa  drip  32: set_aside at 760 (fresh 0.55, work 0.61, train 1.00, surprise 0.00/0.50, 196.3 s)
+23:10:31     C seed 42 jopa  drip  64: set_aside at 660 (fresh 0.80, work 0.80, train 1.00, surprise 0.00/0.50, 170.8 s)
+23:11:46     C seed 42 jopa  drip 128: resolved at 280 (fresh 0.98, work 0.98, train 1.00, surprise 0.00/0.50, 74.6 s)
+23:11:51   C seed 42 #2 jopa: cost 128
+23:14:40     C seed 42 rufen drip   8: set_aside at 640 (fresh 0.32, work 0.98, train 1.00, surprise 0.00/0.97, 169.7 s)
+23:16:38     C seed 42 rufen drip  16: resolved at 440 (fresh 0.82, work 0.95, train 1.00, surprise 0.00/0.97, 117.2 s)
+23:16:43   C seed 42 #3 rufen: cost 16
+23:19:33     C seed 42 vimo  drip   8: set_aside at 660 (fresh 0.23, work 0.24, train 1.00, surprise 0.00/0.00, 170.3 s)
+23:22:18     C seed 42 vimo  drip  16: set_aside at 640 (fresh 0.85, work 0.87, train 1.00, surprise 0.00/0.00, 165.0 s)
+23:22:23   C seed 42 #4 vimo: cost 16
+23:28:10     C seed 42 tursa drip   8: set_aside at 1360 (fresh 0.63, work 0.87, train 1.00, surprise 0.00/0.00, 347.1 s)
+23:29:38     C seed 42 tursa drip  16: resolved at 360 (fresh 0.77, work 0.91, train 1.00, surprise 0.00/0.00, 88.2 s)
+23:30:46     C seed 42 tursa drip  32: resolved at 280 (fresh 1.00, work 1.00, train 1.00, surprise 0.00/0.00, 68.5 s)
+23:30:51   C seed 42 #5 tursa: cost 32
+23:33:02     C seed 42 sefin drip   8: resolved at 520 (fresh 0.89, work 0.98, train 1.00, surprise 0.00/0.00, 130.7 s)
+23:33:06   C seed 42 #6 sefin: cost 8
+23:34:59     C seed 42 kluma drip   8: resolved at 440 (fresh 0.91, work 0.99, train 1.00, surprise 0.00/0.97, 113.0 s)
+23:35:04   C seed 42 #7 kluma: cost 8
+23:36:14     C seed 42 gonif drip   8: resolved at 280 (fresh 0.96, work 1.00, train 1.00, surprise 0.00/0.00, 70.3 s)
+23:36:19   C seed 42 #8 gonif: cost 8
+23:38:52     C seed 42 pelk  drip   8: set_aside at 600 (fresh 0.70, work 1.00, train 1.00, surprise 0.00/1.00, 153.3 s)
+23:41:18     C seed 42 pelk  drip  16: set_aside at 580 (fresh 0.88, work 0.97, train 1.00, surprise 0.00/1.00, 145.9 s)
+23:41:23   C seed 42 #9 pelk: cost 16
+23:42:34     C seed 42 brelo drip   8: resolved at 280 (fresh 0.98, work 1.00, train 1.00, surprise 0.00/1.00, 70.5 s)
+23:42:38   C seed 42 #10 brelo: cost 8
+23:44:52     C seed 42 dovo  drip   8: resolved at 520 (fresh 0.88, work 0.98, train 1.00, surprise 0.00/0.00, 133.5 s)
+23:44:58   C seed 42 #11 dovo: cost 8
+23:48:57     C seed 42 hask  drip   8: resolved at 780 (fresh 0.88, work 1.00, train 1.00, surprise 0.00/0.00, 238.7 s)
+23:49:02   C seed 42 #12 hask: cost 8
+23:49:44 C seed 42 finished in 63.5 min

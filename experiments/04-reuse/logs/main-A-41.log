@@ -1,0 +1,43 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+23:59:16 GPU NVIDIA GeForce RTX 5090, free VRAM 32.5 of 33.7 GB; mode run arm A
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<03:24,  1.51it/s]Loading weights:  88%|████████▊ | 274/311 [00:00<00:00, 486.00it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 396.35it/s]
+23:59:46   A seed 41 brick zarn: resolved at 60, fresh 0.98
+00:00:27   A seed 41 brick mip: resolved at 120, fresh 0.99
+00:02:43     A seed 41 sefin drip   8: set_aside at 580 (fresh 0.00, work 0.03, train 1.00, surprise 0.00/0.00, 136.3 s)
+00:05:06     A seed 41 sefin drip  16: set_aside at 600 (fresh 0.31, work 0.37, train 1.00, surprise 0.00/0.00, 143.2 s)
+00:06:12     A seed 41 sefin drip  32: resolved at 280 (fresh 0.93, work 0.98, train 1.00, surprise 0.00/0.00, 65.9 s)
+00:06:12   A seed 41 #1 sefin: cost 32
+00:10:00     A seed 41 gonif drip   8: set_aside at 940 (fresh 0.52, work 1.00, train 1.00, surprise 0.00/0.00, 228.1 s)
+00:12:28     A seed 41 gonif drip  16: set_aside at 620 (fresh 0.79, work 0.99, train 1.00, surprise 0.00/0.00, 147.8 s)
+00:13:45     A seed 41 gonif drip  32: resolved at 320 (fresh 0.98, work 1.00, train 1.00, surprise 0.00/0.00, 76.9 s)
+00:13:45   A seed 41 #2 gonif: cost 32
+00:16:18     A seed 41 jopa  drip   8: set_aside at 640 (fresh 0.45, work 0.87, train 1.00, surprise 0.06/0.00, 152.5 s)
+00:18:40     A seed 41 jopa  drip  16: set_aside at 580 (fresh 0.67, work 0.90, train 1.00, surprise 0.06/0.00, 141.7 s)
+00:20:20     A seed 41 jopa  drip  32: resolved at 420 (fresh 0.94, work 0.99, train 1.00, surprise 0.06/0.00, 100.0 s)
+00:20:20   A seed 41 #3 jopa: cost 32
+00:24:52     A seed 41 dovo  drip   8: set_aside at 1100 (fresh 0.68, work 0.97, train 1.00, surprise 0.00/0.97, 272.1 s)
+00:26:43     A seed 41 dovo  drip  16: resolved at 460 (fresh 0.88, work 0.98, train 1.00, surprise 0.00/0.97, 110.7 s)
+00:26:43   A seed 41 #4 dovo: cost 16
+00:30:18     A seed 41 rufen drip   8: set_aside at 880 (fresh 0.91, work 1.00, train 1.00, surprise 0.00/1.00, 215.2 s)
+00:30:18   A seed 41 #5 rufen: cost 8
+00:32:36     A seed 41 tursa drip   8: set_aside at 580 (fresh 0.12, work 1.00, train 1.00, surprise 0.00/0.00, 137.8 s)
+00:34:12     A seed 41 tursa drip  16: resolved at 400 (fresh 0.84, work 1.00, train 1.00, surprise 0.00/0.00, 95.9 s)
+00:34:12   A seed 41 #6 tursa: cost 16
+00:37:04     A seed 41 brelo drip   8: set_aside at 740 (fresh 0.72, work 1.00, train 1.00, surprise 0.00/0.03, 172.2 s)
+00:38:11     A seed 41 brelo drip  16: resolved at 280 (fresh 0.99, work 1.00, train 1.00, surprise 0.00/0.03, 66.6 s)
+00:38:11   A seed 41 #7 brelo: cost 16
+00:40:56     A seed 41 pelk  drip   8: set_aside at 680 (fresh 0.65, work 0.98, train 1.00, surprise 0.00/1.00, 165.2 s)
+00:42:04     A seed 41 pelk  drip  16: resolved at 280 (fresh 0.90, work 1.00, train 1.00, surprise 0.00/1.00, 67.5 s)
+00:42:04   A seed 41 #8 pelk: cost 16
+00:44:51     A seed 41 hask  drip   8: set_aside at 700 (fresh 0.43, work 0.96, train 1.00, surprise 0.06/1.00, 166.9 s)
+00:46:11     A seed 41 hask  drip  16: resolved at 340 (fresh 0.88, work 1.00, train 1.00, surprise 0.06/1.00, 80.3 s)
+00:46:11   A seed 41 #9 hask: cost 16
+00:47:58     A seed 41 nidel drip   8: resolved at 460 (fresh 0.95, work 1.00, train 1.00, surprise 0.00/0.00, 107.1 s)
+00:47:58   A seed 41 #10 nidel: cost 8
+00:50:24     A seed 41 kluma drip   8: set_aside at 620 (fresh 0.74, work 0.99, train 1.00, surprise 0.00/0.00, 145.4 s)
+00:53:20     A seed 41 kluma drip  16: set_aside at 740 (fresh 0.78, work 0.92, train 1.00, surprise 0.00/0.00, 176.1 s)
+00:54:46     A seed 41 kluma drip  32: resolved at 360 (fresh 0.88, work 0.98, train 1.00, surprise 0.00/0.00, 86.0 s)
+00:54:46   A seed 41 #11 kluma: cost 32
+00:56:45     A seed 41 vimo  drip   8: resolved at 480 (fresh 0.84, work 1.00, train 1.00, surprise 0.00/0.00, 119.2 s)
+00:56:45   A seed 41 #12 vimo: cost 8
+00:57:21 A seed 41 finished in 58.1 min

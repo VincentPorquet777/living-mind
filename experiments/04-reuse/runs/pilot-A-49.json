@@ -1,0 +1,296 @@
+{
+ "arm": "A",
+ "seed": 49,
+ "skills": [
+  {
+   "skill": "tursa",
+   "brick": "zarn",
+   "final": "swap_first_two",
+   "cost": 16,
+   "cost_text": "16",
+   "carried": 16,
+   "tries": [
+    {
+     "layer": "tursa",
+     "drip": 8,
+     "replay_pool": 128,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.0,
+     "outcome": "set_aside",
+     "sleep_steps": 820,
+     "steps_run": 820,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 320,
+       "acc": 0.84375,
+       "loss": 0.0003
+      },
+      {
+       "step": 340,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 360,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 380,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 400,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 420,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 440,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 460,
+       "acc": 0.8125,
+       "loss": 0.02
+      },
+      {
+       "step": 480,
+       "acc": 0.84375,
+       "loss": 0.0044
+      },
+      {
+       "step": 500,
+       "acc": 0.71875,
+       "loss": 0.0846
+      },
+      {
+       "step": 520,
+       "acc": 0.90625,
+       "loss": 0.031
+      },
+      {
+       "step": 540,
+       "acc": 0.71875,
+       "loss": 0.0051
+      },
+      {
+       "step": 560,
+       "acc": 0.6875,
+       "loss": 0.0001
+      },
+      {
+       "step": 580,
+       "acc": 0.71875,
+       "loss": 0.0002
+      },
+      {
+       "step": 600,
+       "acc": 0.8125,
+       "loss": 0.0007
+      },
+      {
+       "step": 620,
+       "acc": 0.75,
+       "loss": 0.0002
+      },
+      {
+       "step": 640,
+       "acc": 0.75,
+       "loss": 0.0
+      },
+      {
+       "step": 660,
+       "acc": 0.875,
+       "loss": 0.0
+      },
+      {
+       "step": 680,
+       "acc": 0.8125,
+       "loss": 0.0002
+      },
+      {
+       "step": 700,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 720,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 740,
+       "acc": 0.84375,
+       "loss": 0.0001
+      },
+      {
+       "step": 760,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 780,
+       "acc": 0.84375,
+       "loss": 0.0
+      },
+      {
+       "step": 800,
+       "acc": 0.8125,
+       "loss": 0.0
+      },
+      {
+       "step": 820,
+       "acc": 0.375,
+       "loss": 0.0835
+      }
+     ],
+     "train_acc": 0.5,
+     "fresh_acc": 0.390625,
+     "fresh_work_acc": 0.7421875,
+     "seconds": 193.3,
+     "success": false
+    },
+    {
+     "layer": "tursa",
+     "drip": 16,
+     "replay_pool": 128,
+     "replay_per_batch": 2,
+     "surprise_acc": 0.03125,
+     "surprise_work_acc": 0.0,
+     "outcome": "resolved",
+     "sleep_steps": 280,
+     "steps_run": 300,
+     "best_wake_acc": 0.90625,
+     "checks": [
+      {
+       "step": 280,
+       "acc": 0.90625,
+       "loss": 0.0
+      },
+      {
+       "step": 300,
+       "acc": 0.90625,
+       "loss": 0.0
+      }
+     ],
+     "train_acc": 1.0,
+     "fresh_acc": 0.8671875,
+     "fresh_work_acc": 1.0,
+     "seconds": 62.5,
+     "success": true
+    }
+   ],
+   "fresh_acc": 0.8671875,
+   "fresh_work_acc": 1.0,
+   "surprise_acc": 0.03125,
+   "surprise_work_acc": 0.0,
+   "position": 1
+  }
+ ],
+ "bricks": [
+  {
+   "layer": "zarn",
+   "drip": 64,
+   "replay_pool": 0,
+   "replay_per_batch": 0,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": null,
+   "outcome": "resolved",
+   "sleep_steps": 60,
+   "steps_run": 80,
+   "best_wake_acc": 1.0,
+   "checks": [
+    {
+     "step": 20,
+     "acc": 0.0,
+     "loss": 0.9709
+    },
+    {
+     "step": 40,
+     "acc": 0.71875,
+     "loss": 0.0532
+    },
+    {
+     "step": 60,
+     "acc": 1.0,
+     "loss": 0.0022
+    },
+    {
+     "step": 80,
+     "acc": 1.0,
+     "loss": 0.0012
+    }
+   ],
+   "train_acc": 1.0,
+   "fresh_acc": 0.9765625,
+   "fresh_work_acc": null,
+   "seconds": 21.1
+  },
+  {
+   "layer": "mip",
+   "drip": 64,
+   "replay_pool": 64,
+   "replay_per_batch": 2,
+   "surprise_acc": 0.0,
+   "surprise_work_acc": 0.0,
+   "outcome": "resolved",
+   "sleep_steps": 20,
+   "steps_run": 40,
+   "best_wake_acc": 0.96875,
+   "checks": [
+    {
+     "step": 20,
+     "acc": 0.9375,
+     "loss": 0.0475
+    },
+    {
+     "step": 40,
+     "acc": 0.96875,
+     "loss": 0.0027
+    }
+   ],
+   "train_acc": 0.96875,
+   "fresh_acc": 0.9453125,
+   "fresh_work_acc": 1.0,
+   "seconds": 16.7
+  }
+ ],
+ "order": [
+  "tursa"
+ ],
+ "kept_at_end": {
+  "zarn": {
+   "acc": 0.984375,
+   "work_acc": null
+  },
+  "mip": {
+   "acc": 0.9765625,
+   "work_acc": 1.0
+  },
+  "tursa": {
+   "acc": 0.8671875,
+   "work_acc": 1.0
+  }
+ },
+ "done": true,
+ "seconds_this_session": 311.3
+}

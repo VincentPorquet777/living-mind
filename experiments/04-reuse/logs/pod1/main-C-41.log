@@ -1,0 +1,42 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:46:17 GPU NVIDIA GeForce RTX 5090, free VRAM 31.6 of 33.7 GB; mode run arm C
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<06:18,  1.22s/it]Loading weights:  70%|███████   | 219/311 [00:01<00:00, 229.26it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 199.72it/s]
+22:49:13     C seed 41 sefin drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 167.0 s)
+22:51:47     C seed 41 sefin drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 153.2 s)
+22:54:19     C seed 41 sefin drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 152.2 s)
+22:57:25     C seed 41 sefin drip  64: set_aside at 700 (fresh 0.09, work 0.09, train 1.00, surprise 0.00/0.00, 185.8 s)
+22:58:43     C seed 41 sefin drip 128: resolved at 280 (fresh 0.93, work 0.93, train 1.00, surprise 0.00/0.00, 78.9 s)
+22:58:48   C seed 41 #1 sefin: cost 128
+23:01:48     C seed 41 gonif drip   8: set_aside at 720 (fresh 0.02, work 0.14, train 1.00, surprise 0.00/0.00, 179.7 s)
+23:05:47     C seed 41 gonif drip  16: set_aside at 940 (fresh 0.70, work 0.99, train 1.00, surprise 0.00/0.00, 239.3 s)
+23:07:58     C seed 41 gonif drip  32: resolved at 500 (fresh 0.95, work 0.99, train 1.00, surprise 0.00/0.00, 130.6 s)
+23:08:03   C seed 41 #2 gonif: cost 32
+23:10:44     C seed 41 jopa  drip   8: set_aside at 620 (fresh 0.59, work 0.99, train 1.00, surprise 0.00/1.00, 161.1 s)
+23:13:45     C seed 41 jopa  drip  16: set_aside at 680 (fresh 0.78, work 0.99, train 1.00, surprise 0.00/1.00, 180.8 s)
+23:14:59     C seed 41 jopa  drip  32: resolved at 280 (fresh 0.79, work 0.86, train 0.97, surprise 0.00/1.00, 74.0 s)
+23:16:28     C seed 41 jopa  drip  64: resolved at 340 (fresh 0.99, work 0.99, train 1.00, surprise 0.00/1.00, 89.6 s)
+23:16:33   C seed 41 #3 jopa: cost 64
+23:19:00     C seed 41 dovo  drip   8: set_aside at 580 (fresh 0.78, work 1.00, train 1.00, surprise 0.00/1.00, 147.1 s)
+23:21:43     C seed 41 dovo  drip  16: resolved at 620 (fresh 0.77, work 1.00, train 1.00, surprise 0.00/1.00, 163.2 s)
+23:22:55     C seed 41 dovo  drip  32: resolved at 280 (fresh 0.91, work 1.00, train 1.00, surprise 0.00/1.00, 71.4 s)
+23:23:00   C seed 41 #4 dovo: cost 32
+23:25:23     C seed 41 rufen drip   8: resolved at 540 (fresh 0.89, work 0.99, train 1.00, surprise 0.00/1.00, 143.0 s)
+23:25:27   C seed 41 #5 rufen: cost 8
+23:26:38     C seed 41 tursa drip   8: resolved at 280 (fresh 0.94, work 1.00, train 1.00, surprise 0.00/0.00, 71.0 s)
+23:26:43   C seed 41 #6 tursa: cost 8
+23:28:57     C seed 41 brelo drip   8: resolved at 520 (fresh 0.95, work 1.00, train 1.00, surprise 0.00/0.41, 134.0 s)
+23:29:02   C seed 41 #7 brelo: cost 8
+23:31:34     C seed 41 pelk  drip   8: set_aside at 600 (fresh 0.47, work 0.84, train 1.00, surprise 0.00/0.00, 152.0 s)
+23:32:50     C seed 41 pelk  drip  16: resolved at 300 (fresh 0.81, work 0.99, train 1.00, surprise 0.00/0.00, 76.0 s)
+23:32:55   C seed 41 #8 pelk: cost 16
+23:34:15     C seed 41 hask  drip   8: resolved at 320 (fresh 0.94, work 0.98, train 1.00, surprise 0.00/0.91, 80.5 s)
+23:34:20   C seed 41 #9 hask: cost 8
+23:35:37     C seed 41 nidel drip   8: resolved at 300 (fresh 0.97, work 1.00, train 1.00, surprise 0.00/0.00, 76.6 s)
+23:35:41   C seed 41 #10 nidel: cost 8
+23:39:13     C seed 41 kluma drip   8: set_aside at 840 (fresh 0.70, work 1.00, train 1.00, surprise 0.00/1.00, 212.0 s)
+23:40:52     C seed 41 kluma drip  16: resolved at 400 (fresh 0.88, work 0.97, train 1.00, surprise 0.00/1.00, 98.6 s)
+23:40:56   C seed 41 #11 kluma: cost 16
+23:45:57     C seed 41 vimo  drip   8: set_aside at 1140 (fresh 0.73, work 0.99, train 1.00, surprise 0.00/0.00, 301.8 s)
+23:47:20     C seed 41 vimo  drip  16: resolved at 280 (fresh 0.91, work 0.99, train 1.00, surprise 0.00/0.00, 82.7 s)
+23:47:25   C seed 41 #12 vimo: cost 16
+23:47:58 C seed 41 finished in 61.7 min

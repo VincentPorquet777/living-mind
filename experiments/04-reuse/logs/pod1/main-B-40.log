@@ -1,0 +1,93 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:46:17 GPU NVIDIA GeForce RTX 5090, free VRAM 33.1 of 33.7 GB; mode run arm B
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<06:44,  1.30s/it]Loading weights:  80%|███████▉  | 248/311 [00:01<00:00, 244.37it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 215.80it/s]
+22:49:12     B seed 40 tursa drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 165.7 s)
+22:51:43     B seed 40 tursa drip  16: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 150.7 s)
+22:54:25     B seed 40 tursa drip  32: set_aside at 620 (fresh 0.16, work 0.16, train 1.00, surprise 0.00/0.00, 162.6 s)
+22:55:39     B seed 40 tursa drip  64: resolved at 280 (fresh 0.99, work 0.99, train 1.00, surprise 0.00/0.00, 73.2 s)
+22:55:39   B seed 40 tursa: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:10,  4.41it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1128.60it/s]
+22:58:12     B seed 40 kluma drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 151.7 s)
+23:00:43     B seed 40 kluma drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 151.5 s)
+23:03:10     B seed 40 kluma drip  32: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 146.6 s)
+23:05:32     B seed 40 kluma drip  64: set_aside at 580 (fresh 0.02, work 0.02, train 1.00, surprise 0.00/0.00, 142.1 s)
+23:07:49     B seed 40 kluma drip 128: resolved at 520 (fresh 0.88, work 0.88, train 1.00, surprise 0.00/0.00, 136.5 s)
+23:07:49   B seed 40 kluma: cost 128
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:03,  4.90it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1211.43it/s]
+23:10:20     B seed 40 hask  drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 150.0 s)
+23:12:42     B seed 40 hask  drip  16: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 141.8 s)
+23:15:29     B seed 40 hask  drip  32: set_aside at 660 (fresh 0.05, work 0.05, train 1.00, surprise 0.00/0.00, 166.4 s)
+23:17:56     B seed 40 hask  drip  64: set_aside at 580 (fresh 0.90, work 0.91, train 1.00, surprise 0.00/0.00, 147.7 s)
+23:17:56   B seed 40 hask: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:01,  5.07it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1388.74it/s]
+23:20:22     B seed 40 brelo drip   8: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 144.4 s)
+23:22:44     B seed 40 brelo drip  16: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 142.0 s)
+23:26:09     B seed 40 brelo drip  32: set_aside at 820 (fresh 0.05, work 0.05, train 1.00, surprise 0.00/0.00, 205.1 s)
+23:27:18     B seed 40 brelo drip  64: resolved at 280 (fresh 0.98, work 0.98, train 1.00, surprise 0.00/0.00, 68.8 s)
+23:27:18   B seed 40 brelo: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:03,  4.91it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1452.20it/s]
+23:29:50     B seed 40 gonif drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 150.2 s)
+23:32:18     B seed 40 gonif drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 147.6 s)
+23:38:12     B seed 40 gonif drip  32: set_aside at 1340 (fresh 0.35, work 0.41, train 1.00, surprise 0.00/0.00, 353.6 s)
+23:39:23     B seed 40 gonif drip  64: resolved at 280 (fresh 0.97, work 0.98, train 1.00, surprise 0.00/0.00, 70.9 s)
+23:39:23   B seed 40 gonif: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:03,  4.91it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1211.21it/s]
+Traceback (most recent call last):
+  File "/workspace/04/run.py", line 365, in <module>
+    main()
+  File "/workspace/04/run.py", line 361, in main
+    run_arm(lab, a.arm, seed, "main")
+  File "/workspace/04/run.py", line 280, in run_arm
+    model = lab.fresh_model(seed)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/04/sleeplib.py", line 122, in fresh_model
+    base = AutoModelForCausalLM.from_pretrained(self.cfg["model"], dtype=torch.float32).to(self.dev)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3792, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1384, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 965, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1370, in convert
+    return t.to(
+           ^^^^^
+RuntimeError: CUDA driver error: unknown error
+try 1 failed
+Traceback (most recent call last):
+  File "/workspace/04/run.py", line 365, in <module>
+    main()
+  File "/workspace/04/run.py", line 353, in main
+    f, t = torch.cuda.mem_get_info()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/memory.py", line 839, in mem_get_info
+    device = torch.cuda.current_device()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1148, in current_device
+    _lazy_init()
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero.
+try 2 failed
+Traceback (most recent call last):
+  File "/workspace/04/run.py", line 365, in <module>
+    main()
+  File "/workspace/04/run.py", line 353, in main
+    f, t = torch.cuda.mem_get_info()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/memory.py", line 839, in mem_get_info
+    device = torch.cuda.current_device()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1148, in current_device
+    _lazy_init()
+  File "/workspace/env/lib/python3.12/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero.
+try 3 failed

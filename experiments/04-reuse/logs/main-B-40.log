@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+23:59:16 GPU NVIDIA GeForce RTX 5090, free VRAM 31.0 of 33.7 GB; mode run arm B
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<03:11,  1.62it/s]Loading weights:  83%|████████▎ | 258/311 [00:00<00:00, 481.06it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 407.51it/s]
+00:01:44     B seed 40 rufen drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 140.3 s)
+00:04:01     B seed 40 rufen drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 136.9 s)
+00:06:18     B seed 40 rufen drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 137.6 s)
+00:08:40     B seed 40 rufen drip  64: set_aside at 580 (fresh 0.03, work 0.03, train 1.00, surprise 0.00/0.00, 142.2 s)
+00:11:04     B seed 40 rufen drip 128: set_aside at 600 (fresh 0.65, work 0.65, train 1.00, surprise 0.00/0.00, 143.8 s)
+00:11:04   B seed 40 rufen: cost more than 128
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:02,  4.96it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1288.45it/s]
+00:13:24     B seed 40 pelk  drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 138.5 s)
+00:15:42     B seed 40 pelk  drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 137.4 s)
+00:18:14     B seed 40 pelk  drip  32: set_aside at 620 (fresh 0.27, work 0.29, train 1.00, surprise 0.00/0.00, 152.8 s)
+00:19:20     B seed 40 pelk  drip  64: resolved at 280 (fresh 0.90, work 0.91, train 1.00, surprise 0.00/0.00, 66.0 s)
+00:19:20   B seed 40 pelk: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:59,  5.24it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1515.07it/s]
+00:21:41     B seed 40 vimo  drip   8: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 139.2 s)
+00:24:00     B seed 40 vimo  drip  16: set_aside at 580 (fresh 0.01, work 0.01, train 1.00, surprise 0.00/0.00, 139.1 s)
+00:26:19     B seed 40 vimo  drip  32: set_aside at 580 (fresh 0.12, work 0.13, train 1.00, surprise 0.00/0.00, 138.7 s)
+00:27:26     B seed 40 vimo  drip  64: resolved at 280 (fresh 0.95, work 0.95, train 1.00, surprise 0.00/0.00, 67.1 s)
+00:27:26   B seed 40 vimo: cost 64
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:01,  5.02it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1455.94it/s]
+00:29:41     B seed 40 nidel drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 132.7 s)
+00:31:54     B seed 40 nidel drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 133.5 s)
+00:34:10     B seed 40 nidel drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 136.4 s)
+00:36:24     B seed 40 nidel drip  64: set_aside at 580 (fresh 0.16, work 0.16, train 1.00, surprise 0.00/0.00, 133.7 s)
+00:37:29     B seed 40 nidel drip 128: resolved at 280 (fresh 1.00, work 1.00, train 1.00, surprise 0.00/0.00, 64.8 s)
+00:37:29   B seed 40 nidel: cost 128
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:59,  5.25it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1474.53it/s]
+00:39:51     B seed 40 dovo  drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 140.3 s)
+00:42:19     B seed 40 dovo  drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 147.8 s)
+00:44:42     B seed 40 dovo  drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 143.2 s)
+00:47:04     B seed 40 dovo  drip  64: set_aside at 580 (fresh 0.02, work 0.02, train 1.00, surprise 0.00/0.00, 142.3 s)
+00:49:25     B seed 40 dovo  drip 128: set_aside at 580 (fresh 0.84, work 0.87, train 1.00, surprise 0.00/0.00, 140.5 s)
+00:49:25   B seed 40 dovo: cost 128
+Could not reach the Hub ([Errno 101] Network is unreachable). Using cached commit hash for 'Qwen/Qwen3-0.6B'.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:00,  5.14it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1528.06it/s]
+00:51:54     B seed 40 sefin drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 143.7 s)
+00:54:13     B seed 40 sefin drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 139.3 s)
+00:56:32     B seed 40 sefin drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 138.7 s)
+00:58:50     B seed 40 sefin drip  64: set_aside at 580 (fresh 0.04, work 0.04, train 1.00, surprise 0.00/0.00, 137.8 s)
+00:59:57     B seed 40 sefin drip 128: resolved at 280 (fresh 0.96, work 0.96, train 1.00, surprise 0.00/0.00, 67.4 s)
+00:59:57   B seed 40 sefin: cost 128
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:59,  5.19it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1263.43it/s]
+01:02:07     B seed 40 jopa  drip   8: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 127.6 s)
+01:04:11     B seed 40 jopa  drip  16: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 124.4 s)
+01:06:20     B seed 40 jopa  drip  32: set_aside at 580 (fresh 0.00, work 0.00, train 1.00, surprise 0.00/0.00, 128.8 s)
+01:08:50     B seed 40 jopa  drip  64: set_aside at 680 (fresh 0.05, work 0.05, train 1.00, surprise 0.00/0.00, 149.7 s)
+01:09:52     B seed 40 jopa  drip 128: resolved at 280 (fresh 0.94, work 0.94, train 1.00, surprise 0.00/0.00, 62.4 s)
+01:09:52   B seed 40 jopa: cost 128
+01:09:52 B seed 40 finished in 70.6 min
